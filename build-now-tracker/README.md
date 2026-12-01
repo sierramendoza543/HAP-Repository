@@ -1,0 +1,52 @@
+# Build Now Tracker (pilot: Shelton, CT)
+
+Shows where housing applications stall in a town, and why, with every number linked to a quote in
+a source document. Built for the Build Now Act (Section 213 of the 21st Century ROAD to Housing
+Act) focus towns in Connecticut's 4th District. Today it has real data for **Shelton** only.
+
+## Run it
+
+```bash
+npm install
+npm run dev          # http://localhost:3320
+npm test             # scoring math, statistics, parser tests
+npm run build        # production build (also type-checks)
+```
+
+## What is real, and where it comes from
+
+| Page | Data | Source |
+|---|---|---|
+| Portfolio, town overview | Build Now status, score, grant change, homes vs. the line | The research team's entitlement spreadsheet (`data/entitlement.json`, built by `scripts/build-scoreboard.ts`). Score math in `src/lib/score.ts`. |
+| Pipeline, phases, projects, analysis, evidence | Shelton Planning & Zoning Commission applications, hearings, votes, concerns | Minutes posted at shelton-ct.gov, collected by `scripts/collect-shelton.ts` and parsed by `scripts/build-projects.ts` |
+
+Not built yet: Zoning Board of Appeals parsing, appeals (court), permits, completions, other towns.
+
+## Rebuilding the data
+
+```bash
+npm run build:scoreboard -- "<path to the .xlsx>"   # scoreboards
+npm run collect:shelton -- 2020 2026                 # download minutes (polite, resumable, OCRs scans)
+node --experimental-strip-types --no-warnings scripts/build-projects.ts   # events, projects, evidence
+```
+
+The collector needs `pdftotext`, `pdfinfo`, `pdftoppm` (poppler) and `tesseract` on the PATH.
+Downloaded PDFs go in `work/` (git-ignored, large). The evidence viewer serves them from there; if
+a file is missing it redirects to the original on shelton-ct.gov.
+
+## How the evidence guarantee works
+
+Every event, unit count and "concern" stores a verbatim quote. `build-projects.ts` checks that each
+quote appears word for word in the document's extracted text and records the page. The evidence
+page then opens the real PDF and highlights it. For scanned PDFs the text comes from OCR, so the
+viewer shows the page but cannot highlight; compare by eye.
+
+## Known limits
+
+- Concerns are detected by keyword matching on commissioners' sentences. Treat them as leads.
+- Unit counts are read from the application heading; they can differ from the final approved size.
+- Durations run from the first minutes that mention an application, not the filing date.
+- Several records can belong to one building (initial approval, final plans, modifications).
+- The score is an estimate from public data, not HUD's official calculation.
+
+See `CHECKPOINTS.md` for the build log and self-review.

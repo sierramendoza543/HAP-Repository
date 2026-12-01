@@ -8,7 +8,7 @@
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import type { Evidence, EventAction, Outcome, PipelineEvent, Project, ReasonQuote, SourceDocument } from "../src/lib/types.ts";
-import { norm, pageOfQuote, quoteInText, segment, type Item } from "./lib/segment.ts";
+import { headerDate, norm, pageOfQuote, quoteInText, segment, type Item } from "./lib/segment.ts";
 import { eventsFromItem, type CandidateEvent } from "./lib/events.ts";
 import { addressOf, findUnits, looksLikeHousing, nameOf, typeOf } from "./lib/housing.ts";
 import { findReasons } from "./lib/reasons.ts";
@@ -25,6 +25,24 @@ const annPath = "data/shelton/annotations.json";
 const ann: Record<string, Annotation> = existsSync(annPath) ? JSON.parse(readFileSync(annPath, "utf8")) : {};
 
 const docs: SourceDocument[] = JSON.parse(readFileSync("data/shelton/documents.json", "utf8"));
+// The date printed in the minutes beats the file name (file names contain typos, e.g. 03272027 for March 27, 2024).
+let dateFixes = 0;
+for (const d of docs) {
+  const tp = `work/shelton/text/${d.id}.txt`;
+  if (!existsSync(tp)) continue;
+  if (d.dateFromName === undefined) d.dateFromName = d.date;
+  const h = d.kind === "Minutes" ? headerDate(readFileSync(tp, "utf8")) : null;
+  if (h && h !== d.date) dateFixes++;
+  if (h) {
+    d.date = h;
+    d.dateSource = "header";
+  } else {
+    d.date = d.dateFromName ?? null;
+    d.dateSource = "filename";
+  }
+}
+writeFileSync("data/shelton/documents.json", JSON.stringify(docs, null, 1));
+console.log(`document dates taken from the header and different from the file name: ${dateFixes}`);
 const docById = new Map(docs.map((d) => [d.id, d]));
 const textCache = new Map<string, string>();
 const textOf = (id: string) => {
@@ -88,9 +106,9 @@ for (const [key, blocks] of groups) {
   const first = blocks.find((b) => !/^continuation of/i.test(b.item.heading)) ?? blocks[0];
   if (/^applications for certificate of zoning compliance/i.test(first.item.heading)) continue;
   const quickUnits = findUnits(`${first.item.heading} ${first.item.body.slice(0, 1800)}`);
-  const isPolicy = !quickUnits && !addressOf(first.item.heading) && !/affordable district/i.test(first.item.heading) && /^proposal of|text amendment|\bamend\w*\b[^.]{0,80}\bregulations\b|\bregulations\b[^.]{0,80}\bamend/i.test(first.item.heading);
+  const isPolicy = !quickUnits && !addressOf(first.item.heading) && !/affordable district/i.test(first.item.heading) && /^proposal of|text (amendment|change)|\bamend\w*\b[^.]{0,80}\bregulations\b|\bregulations\b[^.]{0,80}\bamend/i.test(first.item.heading);
   const HOUSING_POLICY = /accessory|dwelling|residential|affordable|housing|multi-?family|apartment|in-law|8-30g|density|lot size|\bunits?\b/i;
-  const housing = a.housing ?? (isPolicy ? HOUSING_POLICY.test(`${first.item.heading} ${first.item.body.slice(0, 1200)}`) : blocks.some((b) => looksLikeHousing(b.item.heading, b.item.body.slice(0, 1500))));
+  const housing = a.housing ?? (isPolicy ? HOUSING_POLICY.test(`${first.item.heading} ${first.item.body.slice(0, 1200)}`) : looksLikeHousing(first.item.heading, first.item.body.slice(0, 1500)));
   if (!housing) continue;
   const board = docById.get(first.docId)!.board;
   const appNumber = first.events[0].appNumber;
@@ -156,6 +174,9 @@ for (const [key, blocks] of groups) {
     flags.push("no decision found in the minutes collected");
   }
   if (units === null) flags.push("no unit count found in minutes");
+  if (/\bfinal\b.{0,30}\bplans?\b/i.test(first.item.heading)) flags.push("final plans for an earlier approval, not a new project");
+  if (/modification of (an )?approved|major modification|minor modification|amendment to the statement/i.test(first.item.heading)) flags.push("modification of an earlier approval");
+  if (/^(appl(ication|\.)?\s*#)/i.test(name || "") && !address) flags.push("application heading could not be parsed; details may be wrong");
   if (a.note) flags.push(a.note);
 
   // Dates

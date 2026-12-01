@@ -1,44 +1,55 @@
 [
  {
-  "key": "pzc:24-30",
+  "key": "pzc:20-15",
   "board": "Planning & Zoning Commission",
-  "appNumber": "24-30",
-  "name": "Application #24-30, Steve Bellis for Stephen Shapiro, proposal to amend the Shel",
+  "appNumber": "20-15",
+  "name": "Application #20-15. Vista Apartments LLC., applying for a Zoning Regulations Tex",
   "address": null,
   "type": "Multifamily (5+)",
-  "units": 5,
-  "unitsEvidence": "EV-00401",
+  "units": null,
+  "unitsEvidence": null,
   "affordableNote": null,
   "outcome": "Unknown",
-  "firstDate": "2024-01-22",
+  "firstDate": "2020-07-15",
   "decisionDate": null,
   "daysToDecision": null,
-  "hearingSessions": 6,
-  "continuances": 5,
+  "hearingSessions": 1,
+  "continuances": 0,
   "events": [
-   "E-00181",
-   "E-00182",
-   "E-00183",
-   "E-00184",
-   "E-00185",
-   "E-00186",
-   "E-00187",
-   "E-00188"
+   "E-00431",
+   "E-00432"
   ],
-  "reasons": [
-   {
-    "code": "Incomplete or procedural",
-    "who": "commission",
-    "evidence": "EV-00420"
-   },
-   {
-    "code": "Incomplete or procedural",
-    "who": "commission",
-    "evidence": "EV-00421"
-   }
-  ],
+  "reasons": [],
   "flags": [
-   "no decision found in the minutes collected"
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:21-13",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-13",
+  "name": "5.3 Accessory Warehousing and Storage",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2021-06-08",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00408",
+   "E-00409",
+   "E-00410"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
   ]
  },
  {
@@ -58,7 +69,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00253"
+   "E-00220"
   ],
   "reasons": [],
   "flags": [
@@ -83,7 +94,7 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00248"
+   "E-00215"
   ],
   "reasons": [],
   "flags": [
@@ -108,23 +119,65 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00215",
-   "E-00216",
-   "E-00217",
-   "E-00218",
-   "E-00219",
-   "E-00220",
-   "E-00221"
+   "E-00189",
+   "E-00190",
+   "E-00191",
+   "E-00192",
+   "E-00193",
+   "E-00194",
+   "E-00195"
   ],
   "reasons": [
    {
     "code": "Affordable housing",
     "who": "commission",
-    "evidence": "EV-00495"
+    "evidence": "EV-00467"
    }
   ],
   "flags": [
    "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:24-30",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-30",
+  "name": "Application #24-30, Steve Bellis for Stephen Shapiro, proposal to amend the Shel",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 5,
+  "unitsEvidence": "EV-00373",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-11-13",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 6,
+  "continuances": 5,
+  "events": [
+   "E-00156",
+   "E-00157",
+   "E-00158",
+   "E-00159",
+   "E-00160",
+   "E-00161",
+   "E-00162",
+   "E-00163"
+  ],
+  "reasons": [
+   {
+    "code": "Incomplete or procedural",
+    "who": "commission",
+    "evidence": "EV-00393"
+   },
+   {
+    "code": "Incomplete or procedural",
+    "who": "commission",
+    "evidence": "EV-00394"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
   ]
  },
  {
@@ -137,19 +190,20 @@
   "units": null,
   "unitsEvidence": null,
   "affordableNote": null,
-  "outcome": "Unknown",
+  "outcome": "Approved",
   "firstDate": "2025-08-13",
-  "decisionDate": null,
-  "daysToDecision": null,
-  "hearingSessions": 2,
+  "decisionDate": "2025-08-27",
+  "daysToDecision": 14,
+  "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00136",
-   "E-00137"
+   "E-00110",
+   "E-00111",
+   "E-00112",
+   "E-00113"
   ],
   "reasons": [],
   "flags": [
-   "no decision found in the minutes collected",
    "no unit count found in minutes"
   ]
  }

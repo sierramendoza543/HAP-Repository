@@ -113,8 +113,9 @@ export function motionsOf(body: string): Motion[] {
   for (const m of body.matchAll(new RegExp(`Motion made by (${NAME}), seconded by (${NAME}),? to ([^]*?)(?:\\.\\s|\\.$)`, "gi"))) {
     found.push({ index: m.index ?? 0, end: (m.index ?? 0) + m[0].length, action: m[3].trim(), text: m[0].trim() });
   }
-  // Format B (2025 style): "A Motion to approve the Resolution was made by Comm. X, seconded by Comm. Y."
-  for (const m of body.matchAll(/An? Motion to ([^]*?) was made by ([^,]{2,60}), seconded by ((?:Comm\.|Chair\w*|Vice[- ]Chair\w*|Alderman|Mr\.|Ms\.)?\s*[A-Z][A-Za-z'-]+)\./gi)) {
+  // Format B/C: "A Motion to approve the Resolution was made by Comm. X, seconded by Comm. Y." or
+  // "Motion to Approve made by Comm. X, seconded by Comm. Y."
+  for (const m of body.matchAll(new RegExp(`(?:An?\\s+)?Motion to ([^]*?)\\s+(?:was\\s+)?(?:made\\s+)?by ([^,]{2,60}), seconded by (${NAME})\\.`, "gi"))) {
     found.push({ index: m.index ?? 0, end: (m.index ?? 0) + m[0].length, action: m[1].trim(), text: m[0].trim() });
   }
   found.sort((a, b) => a.index - b.index);
@@ -145,4 +146,13 @@ export function pageOfQuote(text: string, quote: string): number | null {
 
 export function quoteInText(text: string, quote: string): boolean {
   return norm(text).includes(norm(quote));
+}
+
+const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+
+/** The meeting date printed near the top of the minutes, e.g. "Wednesday, September 13, 2023". */
+export function headerDate(text: string): string | null {
+  const m = text.slice(0, 1500).match(/(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),?\s+(20\d{2})/i);
+  if (!m) return null;
+  return `${m[3]}-${String(MONTHS.indexOf(m[1].toLowerCase()) + 1).padStart(2, "0")}-${m[2].padStart(2, "0")}`;
 }

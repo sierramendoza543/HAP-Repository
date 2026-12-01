@@ -24,8 +24,14 @@ export const hadHearing = (evs: PipelineEvent[]) => evs.some((e) => HEARING.has(
 export const hearingClosed = (evs: PipelineEvent[]) => evs.some((e) => e.action === "hearing_closed" && e.vote?.result !== "failed");
 export const decided = (p: Project) => p.outcome === "Approved" || p.outcome === "Denied" || p.outcome === "Withdrawn";
 
-/** Projects that go through the full application → hearing → decision path (everything except ADU / in-law requests). */
-export const isFullProcess = (p: Project) => p.type !== "ADU / in-law";
+/** Final-plan records are a second approval for a building the commission already approved. */
+export const isFinalPlans = (p: Project) => p.flags.some((f) => f.startsWith("final plans"));
+
+/**
+ * Applications that seek a new approval through the hearing process. Excludes ADU / in-law requests
+ * (approved administratively at meetings) and final-plan records (already approved earlier).
+ */
+export const isFullProcess = (p: Project) => p.type !== "ADU / in-law" && !isFinalPlans(p);
 
 export function funnel(projects: Project[], events: PipelineEvent[]): Stage[] {
   const by = eventsByProject(events);

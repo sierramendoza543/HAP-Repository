@@ -17,7 +17,10 @@ export interface SourceDocument {
   town: string;
   board: Board;
   kind: "Minutes" | "Agenda" | "Legal notice" | "Dataset";
-  date: string | null; // ISO yyyy-mm-dd, from the file name
+  /** ISO yyyy-mm-dd. The meeting date printed in the document header wins over the file name. */
+  date: string | null;
+  dateFromName?: string | null;
+  dateSource?: "header" | "filename";
   title: string;
   url: string; // original location
   sha256: string;

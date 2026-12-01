@@ -8,8 +8,12 @@ function readJson<T>(rel: string): T {
   return JSON.parse(readFileSync(path.join(DATA, rel), "utf8")) as T;
 }
 
+/** In development, re-read the files every time so rebuilt data shows up without a restart. */
+const useCache = process.env.NODE_ENV === "production";
+
 let boards: Scoreboard[] | null = null;
 export function getScoreboards(): Scoreboard[] {
+  if (!useCache) return readJson<Scoreboard[]>("scoreboards.json");
   return (boards ??= readJson<Scoreboard[]>("scoreboards.json"));
 }
 export function getScoreboard(town: string): Scoreboard | undefined {
@@ -37,8 +41,10 @@ export function getEntitlementMeta(): EntitlementMeta {
 const cache = new Map<string, unknown>();
 function townFile<T>(town: string, name: string, fallback: T): T {
   const rel = `${town}/${name}.json`;
-  if (!cache.has(rel)) cache.set(rel, existsSync(path.join(DATA, rel)) ? readJson<T>(rel) : fallback);
-  return cache.get(rel) as T;
+  if (useCache && cache.has(rel)) return cache.get(rel) as T;
+  const value = existsSync(path.join(DATA, rel)) ? readJson<T>(rel) : fallback;
+  if (useCache) cache.set(rel, value);
+  return value;
 }
 
 export const getProjects = (town: string) => townFile<Project[]>(town, "projects", []);

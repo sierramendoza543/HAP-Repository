@@ -3,6 +3,31 @@
 Honest log of the autonomous build. Each entry: what exists, how I checked it, what is weak.
 Newest first. Branch: `build-now-tracker`. Plan: `../plans/build-phases-shelton.md`.
 
+## CP4: Audit-driven fixes
+I audited my own output the way a reviewer would: sampled 27 projects (two random draws) and
+checked outcome, units and dates against the minutes text. **First draw (12 projects) and second
+draw (15 projects) found real errors; I fixed them and added regression tests (27 tests pass).**
+
+| Problem found | Why | Fix |
+|---|---|---|
+| A decision date in 2027 | File name typo (`03272027` for March 27, 2024) | The date printed in the minutes header now wins over the file name. 37 of ~170 minutes differed from their file names; one "2024-01-22" file is really the 2025 meeting. |
+| A 96-unit conversion (25-16) shown as "Unknown" | Third motion wording: "Motion to Approve made by Comm. X, seconded by Y." | Parser now handles four wordings (incl. "Motion to Deny without Prejudice by ..."). |
+| 24-34 (56-unit 8-30g application) "Unknown" | Same cause | Now correctly Denied without prejudice, 2025-08-13 (commission said it was moot: it had already approved 16 single-family homes on the parcel). |
+| A lot split "for medical and professional offices" counted as housing | Housing test ran on every meeting's heading, and a truncated heading slipped through | Judged on the application's first, fullest heading; office/commercial words now exclude. |
+| Missing unit counts for "six (6) lot Subdivision", "4 single family lots" | Regex did not handle parentheses or lots | Fixed, with tests. |
+| Text amendments counted as projects | "text change" wording not covered | Routed to the policy list. |
+| Approval rate inflated | Final site plans for an earlier approval are approved the same night and count as a second "application" | Excluded from the headline funnel; flagged on their project page; listed on the Pipeline page. |
+| Pages showed stale numbers | My data layer cached JSON in memory in dev | Cache only in production. |
+
+**Honest accuracy statement (from the 27-project hand audit, before these fixes):** roughly 1 in 5
+sampled projects had at least one wrong field (outcome, units, or whether it is housing at all).
+After the fixes I re-checked the specific failures but have **not** re-sampled a fresh random
+set, so I do not yet have a clean accuracy number. That is the next audit.
+
+**Still weak:** about 20% of projects still have no decision in the minutes (unknown whether that
+is a parser miss or the decision falling outside the collected period); the final-plan filter is a
+text rule, not a judgement; ZBA not parsed.
+
 ## CP3: Real UI on real data, with a working evidence viewer
 **Built:** Pipeline page (funnel computed from the data), nine phase pages (live charts for
 Application, Hearing, Decision, Rules, Reviews; honest "not collected yet" for the rest), Projects

@@ -3,9 +3,11 @@ import type { ProjectType } from "../../src/lib/types.ts";
 
 const STRONG = /residential|dwelling|apartment|in-law|accessory dwelling|\bADU\b|multi-?family|town ?house|condominium|subdivi|single[- ]family|two[- ]family|affordable housing|8-30g|\bhousing\b/i;
 const UNITS_ONLY = /\b\d+\s*(?:residential\s+)?units?\b/i;
-const NOT_HOUSING = /storage|self[- ]storage|hotel|medical office|retail|restaurant|\bsign\b|gas station|car wash|warehouse|bank\b|daycare|child ?care|school|church/i;
+const NOT_HOUSING = /storage|self[- ]storage|hotel|medical|professional offices?|\boffices?\b|retail|restaurant|\bsign\b|gas station|car wash|warehouse|industrial|bank\b|daycare|child ?care|school|church|commercial|brewery|manufactur/i;
 
 export function looksLikeHousing(heading: string, bodyStart: string): boolean {
+  // A subdivision or lot split "for offices" is not housing.
+  if (NOT_HOUSING.test(heading) && !/residential|dwelling|apartment|town ?house|single[- ]family|in-law|\bunits?\b/i.test(heading)) return false;
   if (/\bfor an? (monument |wall |projecting )?sign\b|\bfacade\b|\bawnings?\b/i.test(heading)) return false;
   const h = `${heading} ${bodyStart}`;
   if (STRONG.test(heading)) return true;
@@ -29,7 +31,7 @@ const FILL = "(?:[a-z-]+\\s+){0,3}";
  * added ("20 townhouses and 20 one-bedroom units" = 40). Otherwise the largest figure wins.
  */
 export function findUnits(text: string): UnitsFound | null {
-  const one = new RegExp(`(\\d{1,4})[\\s-]+${FILL}${KIND}\\b`, "gi");
+  const one = new RegExp(`(?:\\(\\s*)?(\\d{1,4})(?:\\s*\\))?[\\s-]+${FILL}${KIND}\\b`, "gi");
   const hits: Array<{ n: number; index: number; end: number }> = [];
   for (const m of text.matchAll(one)) {
     const n = Number(m[1]);
@@ -37,7 +39,7 @@ export function findUnits(text: string): UnitsFound | null {
     const ctx = text.slice(Math.max(0, index - 6), index + m[0].length + 8);
     if (!n || n > 2000) continue;
     if (/parking|spaces|sq\.? ?ft|square|acre|feet|storage|office|bays?|\bfloor/i.test(ctx)) continue;
-    if (/^\d+\s+(?:[a-z-]+\s+){0,3}lots?\b/i.test(m[0]) && !/subdivi|resubdivi|lot (split|subdivision)/i.test(ctx)) continue;
+    if (/lots?\b/i.test(m[0]) && !/subdivi|resubdivi|lot (split|subdivision)/i.test(text)) continue;
     hits.push({ n, index, end: index + m[0].length });
   }
   if (!hits.length) {
@@ -70,9 +72,10 @@ export function typeOf(heading: string, body: string, units: number | null): Pro
   const b = body.slice(0, 1500).toLowerCase();
   if (/in-law|accessory dwelling|\badu\b/.test(h) || /for an in-law/.test(b)) return "ADU / in-law";
   if (/subdivi/.test(h)) return "Lot split / subdivision";
+  const near = `${h} ${b.slice(0, 400)}`;
   if (units !== null) return units >= 5 ? "Multifamily (5+)" : units >= 2 ? "2–4 units" : "Single-family";
-  if (/multi-?family|apartment/.test(h + b)) return "Multifamily (5+)";
-  if (/single[- ]family/.test(h + b)) return "Single-family";
+  if (/multi-?family|apartment/.test(near)) return "Multifamily (5+)";
+  if (/single[- ]family/.test(h)) return "Single-family";
   return "Housing, type unclear";
 }
 

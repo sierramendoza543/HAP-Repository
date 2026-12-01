@@ -82,3 +82,19 @@ test("reasons: sentence splitting keeps 'Comm.' with the speaker and finds the c
   assert.ok(found.includes("Noise / nuisance/commission"));
   assert.ok(found.includes("Density / scale/commission"));
 });
+
+test("headerDate reads the meeting date printed in the minutes, not the file name", async () => {
+  const { headerDate } = await import("./lib/segment.ts");
+  const text = "SHELTON PLANNING AND ZONING COMMISSION\nSPECIAL MEETING MINUTES\nWednesday, March 27, 2024\nShelton City Hall";
+  assert.equal(headerDate(text), "2024-03-27");
+  assert.equal(headerDate("no date here"), null);
+});
+
+test("motions: 'Motion to Deny without Prejudice by Comm. X, seconded by Comm. Y.' and 'Motion to Approve made by ...'", () => {
+  const a = motionsOf("Motion to Deny without Prejudice by Comm. Oppel, seconded by Comm. Cristiano. In a roll call vote ... Motion passed 6 to 0.");
+  assert.equal(a.length, 1);
+  assert.equal(classifyMotion(a[0].action), "denied");
+  assert.equal(a[0].yes, 6);
+  const b = motionsOf("Motion to Approve made by Comm. Kelly, seconded by Comm. Matto. In a roll call vote taken by Chair Harger. Motion passed 6 to 0.");
+  assert.equal(classifyMotion(b[0].action), "approved");
+});

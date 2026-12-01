@@ -1,11 +1,14 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getEntitlementMeta, getScoreboard } from "@/lib/data";
+import { getEntitlementMeta, getEvents, getProjects, getScoreboard } from "@/lib/data";
+import { findings } from "@/lib/findings";
+import { funnel } from "@/lib/stats";
 import { TOWNS, getTown } from "@/lib/towns";
 import { growthForHgir } from "@/lib/score";
 import { int, pct, score, usd } from "@/lib/format";
 import { PageHead, StatusChip } from "@/components/ui";
 import GrowthBars from "@/components/GrowthBars";
+import { FunnelBand } from "@/components/viz";
 
 export function generateStaticParams() {
   return TOWNS.map((t) => ({ town: t.id }));
@@ -20,6 +23,9 @@ export default async function TownOverview({ params }: { params: Promise<{ town:
   const needed = b.growthPrior !== null ? growthForHgir(b.growthPrior, b.cutoff) : null;
   const dollars = b.cdbgBonus ? usd(b.cdbgBonus, true) : b.cdbgPenalty ? usd(-b.cdbgPenalty) : "n/a";
   const gap = b.homesVsLine;
+  const projects = t.pipeline ? getProjects(town) : [];
+  const events = t.pipeline ? getEvents(town) : [];
+  const fs = t.pipeline ? findings(town, projects, events).slice(0, 3) : [];
   return (
     <>
       <PageHead
@@ -94,6 +100,32 @@ export default async function TownOverview({ params }: { params: Promise<{ town:
           </div>
         </div>
       </div>
+
+      {t.pipeline && (
+        <div className="row r2" style={{ marginTop: 16 }}>
+          <div className="card">
+            <div className="ch">
+              Why? Where housing applications stop <span className="r"><Link href={`/town/${town}/pipeline`}>Open the full pipeline →</Link></span>
+            </div>
+            <div className="cb">
+              <FunnelBand stages={funnel(projects, events)} town={town} />
+            </div>
+          </div>
+          <div className="card">
+            <div className="ch">What the data says</div>
+            <div className="cb" style={{ padding: "4px 16px" }}>
+              {fs.map((f, i) => (
+                <div className="li" key={i}>
+                  {f.text}
+                </div>
+              ))}
+              <p className="sm mut" style={{ marginBottom: 0 }}>
+                From the commission’s minutes. These counts describe applications, not completed homes, so they are not directly comparable with the growth numbers above.
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
 
       <div className="card" style={{ marginTop: 16 }}>
         <div className="ch">

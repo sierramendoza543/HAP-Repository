@@ -34,6 +34,11 @@ test("funnel stages are nested and exclude ADU requests", () => {
   assert.ok(f[3].keys.every((k) => f[2].keys.includes(k)));
 });
 
+test("final-plan records are excluded from the full-process cohort", () => {
+  const projects = [P({ key: "a", outcome: "Approved" }), P({ key: "b", outcome: "Approved", flags: ["final plans for an earlier approval, not a new project"] })];
+  assert.equal(funnel(projects, [])[0].keys.length, 1);
+});
+
 test("a failed motion to close the hearing does not count as closed", () => {
   assert.equal(hearingClosed([E("a", "hearing_opened"), E("a", "hearing_closed", "failed")]), false);
   assert.equal(hearingClosed([E("a", "hearing_closed", "passed")]), true);

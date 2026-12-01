@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { getEvents, getPolicy, getProjects } from "@/lib/data";
 import { findings } from "@/lib/findings";
 import { PHASES } from "@/lib/phases";
-import { funnel, isFullProcess } from "@/lib/stats";
+import { funnel, isFinalPlans, isFullProcess } from "@/lib/stats";
 import { getTown } from "@/lib/towns";
 import { NotReady, PageHead } from "@/components/ui";
 import { FunnelBand } from "@/components/viz";
@@ -28,7 +28,8 @@ export default async function Pipeline({ params }: { params: Promise<{ town: str
   const dates = cohort.map((p) => p.firstDate).filter(Boolean) as string[];
   const first = dates.sort()[0];
   const last = dates[dates.length - 1];
-  const adu = projects.length - cohort.length;
+  const adu = projects.filter((p) => p.type === "ADU / in-law").length;
+  const finals = projects.filter(isFinalPlans).length;
   return (
     <>
       <PageHead
@@ -71,7 +72,7 @@ export default async function Pipeline({ params }: { params: Promise<{ town: str
         </div>
       </div>
       <p className="sm mut">
-        Not shown here: {adu} accessory-unit (in-law / ADU) requests, which are approved at commission meetings without a hearing, and{" "}
+        Not counted above: {adu} accessory-unit (in-law / ADU) requests (approved at commission meetings without a hearing), {finals} final-plan records (second approvals for buildings the commission had already approved) and{" "}
         {getPolicy(town).length} zoning text amendments (see the Rules phase). Stages after the decision (appeal, permit, built) have no data yet.
       </p>
     </>
