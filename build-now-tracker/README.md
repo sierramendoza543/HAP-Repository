@@ -27,7 +27,8 @@ Not built yet: Zoning Board of Appeals parsing, appeals (court), permits, comple
 ```bash
 npm run build:scoreboard -- "<path to the .xlsx>"   # scoreboards
 npm run collect:shelton -- 2020 2026                 # download minutes (polite, resumable, OCRs scans)
-node --experimental-strip-types --no-warnings scripts/build-projects.ts   # events, projects, evidence
+npm run build:projects                               # events, projects, evidence
+npm run crawl                                        # with `npm run dev` running: checks every page
 ```
 
 The collector needs `pdftotext`, `pdfinfo`, `pdftoppm` (poppler) and `tesseract` on the PATH.

@@ -23,7 +23,9 @@ export default async function ProjectPage({ params }: { params: Promise<{ town: 
   const docs = new Map(getDocuments(town).map((d) => [d.id, d]));
   const actions = events.map((e) => e.action);
   const decisionBad = p.outcome === "Denied" || p.outcome === "Withdrawn";
-  const reasons = p.reasons.map((r) => ({ ...r, e: ev.get(r.evidence) })).filter((r) => r.e);
+  const reasonsAll = p.reasons.map((r) => ({ ...r, e: ev.get(r.evidence) })).filter((r) => r.e);
+  const reasons = reasonsAll.filter((r) => r.stance !== "support");
+  const supports = reasonsAll.filter((r) => r.stance === "support");
   const usedDocs = [...new Set(events.map((e) => e.docId))].map((id) => docs.get(id)).filter(Boolean);
   return (
     <>
@@ -82,6 +84,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ town: 
           <div className="ch">Concerns on the record <span className="r"><span className="chip c-amber">auto-detected</span></span></div>
           <div className="cb" style={{ padding: "4px 16px" }}>
             {reasons.length === 0 && <p className="mut">None detected in the minutes.</p>}
+            {supports.length > 0 && <div className="sm mut" style={{ padding: "6px 0" }}>Board findings that supported approval are listed in their own card below.</div>}
             {reasons.slice(0, 12).map((r, i) => (
               <div className="li" key={i}>
                 <b>{r.code}</b> <span className="sm mut">· {r.who}</span>
@@ -91,6 +94,20 @@ export default async function ProjectPage({ params }: { params: Promise<{ town: 
             ))}
           </div>
         </div>
+        {supports.length > 0 && (
+          <div className="card">
+            <div className="ch">Board findings that supported approval</div>
+            <div className="cb" style={{ padding: "4px 16px" }}>
+              {supports.map((r, i) => (
+                <div className="li" key={i}>
+                  <b>{r.code}</b>
+                  <div style={{ marginTop: 6, padding: "8px 10px", background: "var(--hl)", borderRadius: 4 }}>“{r.e!.quote}”</div>
+                  <div className="sm" style={{ marginTop: 4 }}><EvLink town={town} id={r.evidence}>View in the minutes →</EvLink></div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
         <div className="card">
           <div className="ch">Source documents</div>
           <table>

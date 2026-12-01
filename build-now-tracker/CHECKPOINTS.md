@@ -3,6 +3,60 @@
 Honest log of the autonomous build. Each entry: what exists, how I checked it, what is weak.
 Newest first. Branch: `build-now-tracker`. Plan: `../plans/build-phases-shelton.md`.
 
+## CP5: Full corpus, ZBA, fresh audit (final state of this build session)
+**Data:** 527 Shelton documents collected, 0 failed after one retry (the town's server returned
+transient HTTP 500s on 11 files the first time). 270 P&Z minutes, 24 ZBA minutes, plus agendas
+and legal notices. Text extracted for all; scanned files OCR'd. Built: **100 housing applications
+and requests** (96 P&Z, 4 ZBA), 7 zoning text amendments, 450 events, 1,013 quotes (all verified
+word for word against document text). 29 unit tests pass; production build passes; a crawl of 700
+pages found no broken pages and no "NaN"/"undefined" text.
+
+**What the Shelton data says (65 full-process applications, Jan 2020 to Aug 2026):**
+- 54 (83%) reached a public hearing; 45 have a recorded decision.
+- Of 45 decided: **34 approved (76%), 3 denied (7%), 8 withdrawn (18%).** Shelton rarely denies.
+- **46% (25 of 54) of applications that reached a hearing were continued at least once.**
+- Median 74 days from first appearance in the minutes to decision (36 applications).
+- 16 applications have no decision in the minutes.
+- So in the minutes data, friction shows up as continuances and withdrawals, not denials. That is a
+  *hypothesis worth testing*, not a conclusion: Shelton is a Stick town with slow *growth*, and the
+  likelier gap may be between approval and building (permit and completion data are not collected
+  yet). I have no evidence on that gap.
+
+**Fresh random audit (14 P&Z projects, new seed, after the CP4 fixes) plus all ZBA records:**
+- 8 of 14 fully verified correct against the minutes (outcome, units, dates).
+- 1 clear error: a re-subdivision of a *commercial* lot counted as housing with "3 units" (fixed,
+  with a test). Not re-sampled after the fix.
+- 2 could not be verified as housing from the heading alone ("type unclear").
+- 4 have outcome "Unknown". Three of those are real: continued indefinitely at the applicant's
+  request (fixed to show as a continuance), or the final vote is recorded under a heading without
+  the application number. I did not find a wrong *outcome* among the ones that have one.
+- **Read this as: decided outcomes look reliable; coverage of decisions is the weak spot (about a
+  quarter of applications are "Unknown").** Sample is small (n=14), so treat any accuracy figure
+  as rough.
+
+**Known gaps (be skeptical of anything that depends on these):**
+- **ZBA coverage is thin.** Only 24 ZBA minutes files are online for 2020-2026 (the board meets
+  monthly, so roughly 80 would be expected), and only 4 housing items were found. Small-lot
+  variances are probably under-counted. ZBA legal notices and agendas are not parsed.
+- No data after the decision: appeals, permits, completions (the plan's phases 6 to 8).
+- Unit counts come from the application heading; they can change before approval. Lot splits count
+  lots, not homes.
+- Several records can describe one building (initial approval, final plans, modifications). Final
+  plans are excluded from the headline numbers; modifications are not.
+- Concern detection is keyword matching (a lead generator, not a measurement).
+- Durations start at the first minutes that mention an application, not the filing date.
+- Only Shelton. Other towns' pages say "not built yet".
+- Not checked: mobile layout, accessibility beyond basics, performance with large data.
+- The score is an estimate from public data, not HUD's official run, and I did not read the
+  enacted statute text.
+- Process caveat: the "5 hours" is wall-clock for me; I cannot measure it precisely. I stopped
+  when the data was complete, the audit was done and the build was clean.
+
+**Suggested next steps, in order:** (1) a second, larger hand audit (30 or more projects) to get a
+real accuracy number; (2) parse ZBA agendas and legal notices to fill the ZBA gap; (3) add permit
+data (OpenGov portal or records request) and parcel-year comparison for phases 7 and 8; (4) repeat
+for Norwalk, which has an open site and a meeting hub.
+
 ## CP4: Audit-driven fixes
 I audited my own output the way a reviewer would: sampled 27 projects (two random draws) and
 checked outcome, units and dates against the minutes text. **First draw (12 projects) and second
@@ -21,8 +75,7 @@ draw (15 projects) found real errors; I fixed them and added regression tests (2
 
 **Honest accuracy statement (from the 27-project hand audit, before these fixes):** roughly 1 in 5
 sampled projects had at least one wrong field (outcome, units, or whether it is housing at all).
-After the fixes I re-checked the specific failures but have **not** re-sampled a fresh random
-set, so I do not yet have a clean accuracy number. That is the next audit.
+After the fixes I re-sampled a fresh random set; see CP5 for the result.
 
 **Still weak:** about 20% of projects still have no decision in the minutes (unknown whether that
 is a parser miss or the decision falling outside the collected period); the final-plan filter is a

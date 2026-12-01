@@ -98,3 +98,37 @@ test("motions: 'Motion to Deny without Prejudice by Comm. X, seconded by Comm. Y
   const b = motionsOf("Motion to Approve made by Comm. Kelly, seconded by Comm. Matto. In a roll call vote taken by Chair Harger. Motion passed 6 to 0.");
   assert.equal(classifyMotion(b[0].action), "approved");
 });
+
+test("ZBA: decision paragraph, request paragraph and continuance marker (excerpts from Shelton ZBA minutes, June 2026)", async () => {
+  const { zbaDecisions, zbaRequests, zbaContinued, zbaLooksLikeHousing } = await import("./lib/zba.ts");
+  const text = [
+    "COMM. J. JONES:",
+    "#0626-04, 0 Waverly Road, Kenneth Jr. and Elizabeth Burns of 121 West Beach Drive, Stratford, CT,",
+    "06615, Applicants and Owners, for the following 2 variances to Section 24.2, Schedule B: 1) to reduce the",
+    "lot frontage from the minimum requirement of 135' to 25' in order to create a single-family residence subdivision in an R-1",
+    "zone.",
+    "",
+    "#0626-02 27 Margaret Drive",
+    "(HEARING CONTINUED UNTIL NEXT MEETING)",
+    "Later that evening, during the discussion portion of the meeting, upon motion made by Vice-Chairman B. Vasser and seconded by",
+    "Comm. P. Cavallaro, the Board unanimously voted that “In the application #0626-04, 0 Waverly Road, Kenneth Jr. and Elizabeth",
+    "Burns, for the following 2 variances in order to create a single-family residence subdivision, the variances in the application were",
+    "approved.",
+    "Inasmuch as the applicant’s plan to construct an access driveway is optimal for the neighborhood and city;",
+  ].join("\n");
+  const req = zbaRequests(text);
+  assert.equal(req.find((r) => r.appNo === "0626-04")?.request.includes("single-family residence subdivision"), true);
+  const dec = zbaDecisions(text);
+  assert.equal(dec.length, 1);
+  assert.deepEqual([dec[0].appNo, dec[0].verb], ["0626-04", "approved"]);
+  assert.ok(dec[0].findings[0].startsWith("Inasmuch as"));
+  assert.deepEqual(zbaContinued(text), ["0626-02"]);
+  assert.equal(zbaLooksLikeHousing("to create a single-family residence subdivision"), true);
+  assert.equal(zbaLooksLikeHousing("to construct an additional garage and reduce the rear setback"), false);
+});
+
+test("a continuance-request letter is a continuance; a commercial re-subdivision is not housing", () => {
+  assert.equal(classifyMotion("accept the letter requesting a continuance for Appl. #20-27"), "hearing_continued");
+  assert.equal(looksLikeHousing("Appl. #26-10 for a Re-subdivision of Lot 3; creating lots 3A and 3B with lot 3B being the building identified as #779 Bridgeport Avenue.", ""), false);
+  assert.equal(looksLikeHousing("Appl. #22-16 for a Subdivision in a R-2 zone for 9 building lots.", ""), true);
+});

@@ -24,6 +24,7 @@ export function classifyMotion(action: string): Action {
   if (/move the resolution for discussion/.test(a)) return "other";
   if (/\b(deny|denial|disapprove)/.test(a)) return "denied";
   if (/close the public hearing|close the hearing/.test(a)) return "hearing_closed";
+  if (/(letter|request)\w*[^.]{0,40}continuance|continuance[^.]{0,40}(letter|request)/.test(a)) return "hearing_continued";
   if (/continue the public hearing|continue the hearing|continue (this|the) (application|hearing)/.test(a)) return "hearing_continued";
   if (/accept for review/.test(a) && /(set|schedule).*(public )?hearing/.test(a)) return "hearing_set";
   if (/accept for review/.test(a)) return "filed";

@@ -6,6 +6,8 @@ const UNITS_ONLY = /\b\d+\s*(?:residential\s+)?units?\b/i;
 const NOT_HOUSING = /storage|self[- ]storage|hotel|medical|professional offices?|\boffices?\b|retail|restaurant|\bsign\b|gas station|car wash|warehouse|industrial|bank\b|daycare|child ?care|school|church|commercial|brewery|manufactur/i;
 
 export function looksLikeHousing(heading: string, bodyStart: string): boolean {
+  // A re-subdivision of an existing commercial lot ("creating lots 3A and 3B") is not housing.
+  if (/re-?subdivi/i.test(heading) && !/residential|dwelling|apartment|town ?house|single[- ]family|\bhomes?\b|\bhouses?\b|\bR-\d|\bunits?\b/i.test(heading)) return false;
   // A subdivision or lot split "for offices" is not housing.
   if (NOT_HOUSING.test(heading) && !/residential|dwelling|apartment|town ?house|single[- ]family|in-law|\bunits?\b/i.test(heading)) return false;
   if (/\bfor an? (monument |wall |projecting )?sign\b|\bfacade\b|\bawnings?\b/i.test(heading)) return false;

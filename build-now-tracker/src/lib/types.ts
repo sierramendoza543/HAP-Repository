@@ -109,6 +109,8 @@ export interface ReasonQuote {
   code: string; // from the reason codebook
   who: "commission" | "public" | "staff";
   evidence: string; // evidence id
+  /** "support" marks a board finding that supported approval (for example a stated hardship). Default is a concern. */
+  stance?: "concern" | "support";
 }
 
 export interface Project {

@@ -35,7 +35,7 @@ export default async function Pipeline({ params }: { params: Promise<{ town: str
       <PageHead
         crumbs={[["Portfolio", "/"], [t.name, `/town/${town}`], ["Pipeline"]]}
         title="Housing pipeline"
-        sub={`${t.name} Planning & Zoning Commission · ${cohort.length} housing applications on record, ${first} to ${last}`}
+        sub={`${t.name} Planning & Zoning Commission and Zoning Board of Appeals · ${cohort.length} housing applications on record, ${first} to ${last}`}
       />
       <div className="stp">
         {PHASES.map((p) => (
@@ -50,7 +50,7 @@ export default async function Pipeline({ params }: { params: Promise<{ town: str
 
       <div className="card" style={{ marginBottom: 16 }}>
         <div className="ch">
-          Where applications stop <span className="r">Hearing and decision data come from the commission’s minutes</span>
+          Where applications stop <span className="r">Hearing and decision data come from the boards’ minutes</span>
         </div>
         <div className="cb">
           <FunnelBand stages={stages} town={town} />

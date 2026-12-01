@@ -69,6 +69,7 @@ export default async function Projects({ params, searchParams }: { params: Promi
             <tr>
               {th("firstDate", "First on record")}
               {th("name", "Project")}
+              {th("board", "Board")}
               {th("type", "Type")}
               {th("units", "Homes")}
               {th("outcome", "Outcome")}
@@ -81,6 +82,7 @@ export default async function Projects({ params, searchParams }: { params: Promi
               <tr key={p.key}>
                 <td>{p.firstDate}</td>
                 <td><Link href={`/town/${town}/projects/${projectSlug(p.key)}`}>{p.name.slice(0, 90)}</Link>{p.appNumber && <span className="mut sm"> · #{p.appNumber}</span>}</td>
+                <td className="sm">{p.board === "Zoning Board of Appeals" ? "ZBA" : "P&Z"}</td>
                 <td>{p.type}</td>
                 <td>{p.units === null ? <span className="mut">unknown</span> : int(p.units)}</td>
                 <td><span className={`chip ${OUT_CLASS[p.outcome]}`}>{p.outcome}</span></td>

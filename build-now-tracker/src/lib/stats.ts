@@ -100,6 +100,7 @@ export function reasonTally(projects: Project[]): ReasonTally[] {
   const m = new Map<string, ReasonTally>();
   for (const p of projects) {
     for (const r of p.reasons) {
+      if (r.stance === "support") continue;
       const k = `${r.code}|${r.who}`;
       const t = m.get(k) ?? { code: r.code, who: r.who, projects: [], evidence: [] };
       if (!t.projects.includes(p.key)) t.projects.push(p.key);

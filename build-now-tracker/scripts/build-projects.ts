@@ -12,6 +12,7 @@ import { headerDate, norm, pageOfQuote, quoteInText, segment, type Item } from "
 import { eventsFromItem, type CandidateEvent } from "./lib/events.ts";
 import { addressOf, findUnits, looksLikeHousing, nameOf, typeOf } from "./lib/housing.ts";
 import { findReasons } from "./lib/reasons.ts";
+import { zbaContinued, zbaDecisions, zbaLooksLikeHousing, zbaRequests } from "./lib/zba.ts";
 
 interface Annotation {
   housing?: boolean; // force in or out
@@ -76,12 +77,38 @@ interface Block {
 }
 const groups = new Map<string, Block[]>();
 for (const d of docs) {
-  if (d.kind !== "Minutes" || !d.date || !existsSync(`work/shelton/text/${d.id}.txt`)) continue;
-  const key = d.id.includes("-zba-") ? "zba" : "pzc";
+  if (d.kind !== "Minutes" || !d.date || d.id.includes("-zba-") || !existsSync(`work/shelton/text/${d.id}.txt`)) continue;
+  const key = "pzc";
   for (const item of segment(textOf(d.id))) {
     const events = eventsFromItem(item, { id: d.id, date: d.date, board: d.board, key });
     if (!events.length) continue;
     const appKey = events[0].appKey;
+    (groups.get(appKey) ?? groups.set(appKey, []).get(appKey)!).push({ docId: d.id, date: d.date, item, events });
+  }
+}
+
+// ---- ZBA transcripts: requests, decisions, continuances ---------------------------------------
+const zbaFindings = new Map<string, Array<{ docId: string; quote: string; verb: string }>>();
+for (const d of docs) {
+  if (d.kind !== "Minutes" || !d.date || !d.id.includes("-zba-") || !existsSync(`work/shelton/text/${d.id}.txt`)) continue;
+  const text = textOf(d.id);
+  const reqs = new Map(zbaRequests(text).map((r) => [r.appNo, r.request]));
+  const decs = zbaDecisions(text);
+  const cont = zbaContinued(text);
+  const nos = new Set([...reqs.keys(), ...decs.map((x) => x.appNo), ...cont]);
+  for (const appNo of nos) {
+    const dec = decs.find((x) => x.appNo === appNo);
+    const request = reqs.get(appNo) ?? (dec ? norm(dec.quote.replace(/^.*?In the application/i, "In the application")) : "");
+    if (!zbaLooksLikeHousing(request)) continue;
+    const appKey = `zba:${appNo}`;
+    const base = { docId: d.id, date: d.date, board: d.board, appKey, appNumber: appNo, heading: request, page: 1, section: "ZBA" };
+    const events: CandidateEvent[] = [{ ...base, action: "hearing_session", motionText: "", voteText: null, result: null, yes: null, no: null }];
+    if (cont.includes(appNo)) events.push({ ...base, action: "hearing_continued", motionText: "(HEARING CONTINUED UNTIL NEXT MEETING)", voteText: null, result: "passed", yes: null, no: null });
+    if (dec) {
+      events.push({ ...base, action: dec.verb === "other" || dec.verb === "tabled" ? "tabled" : dec.verb, motionText: dec.quote, voteText: dec.vote, result: "passed", yes: null, no: null });
+      for (const f of dec.findings) (zbaFindings.get(appKey) ?? zbaFindings.set(appKey, []).get(appKey)!).push({ docId: d.id, quote: f, verb: dec.verb });
+    }
+    const item: Item = { section: "ZBA", number: "", heading: request, body: `${request} ${dec ? dec.quote : ""}`, page: 1, motions: [] };
     (groups.get(appKey) ?? groups.set(appKey, []).get(appKey)!).push({ docId: d.id, date: d.date, item, events });
   }
 }
@@ -185,9 +212,15 @@ for (const [key, blocks] of groups) {
   const decisionDate = decisive?.date ?? null;
   const hearingDates = new Set(mine.filter((e) => ["hearing_opened", "hearing_session", "hearing_continued", "hearing_closed"].includes(e.action)).map((e) => e.date));
 
-  // Reasons (auto-detected sentences from the deliberation text)
+  // Reasons: auto-detected sentences from the deliberation text, plus the ZBA's own stated findings
   const reasons: ReasonQuote[] = [];
   const seenReason = new Set<string>();
+  for (const f of zbaFindings.get(key) ?? []) {
+    const id = ev(f.docId, f.quote);
+    if (!id) continue;
+    const code = /hardship|oddly|unique|topograph|undersized|nonconforming|pre-?existing|shape/i.test(f.quote) ? "Hardship / unique lot condition" : /harmony|character|neighborhood|compatible|enhance|property values/i.test(f.quote) ? "Consistent with the neighborhood" : "Other board finding";
+    reasons.push({ code, who: "commission", evidence: id, stance: f.verb === "denied" ? "concern" : "support" });
+  }
   for (const b of blocks) {
     for (const r of findReasons(b.item.body)) {
       const id = ev(b.docId, r.sentence);
