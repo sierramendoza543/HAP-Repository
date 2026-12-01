@@ -1,0 +1,124 @@
+{
+ "source": {
+  "dataset": "ibe8-9i3q",
+  "name": "2026 Connecticut Parcel and CAMA Data",
+  "url": "https://data.ct.gov/d/ibe8-9i3q",
+  "retrieved": "2026-12-01T17:23:19.544Z",
+  "rowsUpdatedAt": "2026-09-11T17:30:01.000Z",
+  "rowsInTown": 16565
+ },
+ "rule": "Residential parcel (state use 100) = 1 home; apartment parcel (state use 800) = its stated units, or 1 if none stated. Year = assessor's actual year built (ayb).",
+ "byYear": {
+  "2010": {
+   "homes": 31,
+   "residentialParcels": 31,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2011": {
+   "homes": 50,
+   "residentialParcels": 49,
+   "apartmentParcels": 1,
+   "apartmentUnits": 1
+  },
+  "2012": {
+   "homes": 48,
+   "residentialParcels": 48,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2013": {
+   "homes": 35,
+   "residentialParcels": 35,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2014": {
+   "homes": 37,
+   "residentialParcels": 37,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2015": {
+   "homes": 44,
+   "residentialParcels": 44,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2016": {
+   "homes": 46,
+   "residentialParcels": 46,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2017": {
+   "homes": 69,
+   "residentialParcels": 69,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2018": {
+   "homes": 64,
+   "residentialParcels": 64,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2019": {
+   "homes": 35,
+   "residentialParcels": 35,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2020": {
+   "homes": 44,
+   "residentialParcels": 44,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2021": {
+   "homes": 50,
+   "residentialParcels": 50,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2022": {
+   "homes": 29,
+   "residentialParcels": 29,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2023": {
+   "homes": 40,
+   "residentialParcels": 40,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2024": {
+   "homes": 36,
+   "residentialParcels": 36,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  },
+  "2025": {
+   "homes": 278,
+   "residentialParcels": 25,
+   "apartmentParcels": 2,
+   "apartmentUnits": 253
+  },
+  "2026": {
+   "homes": 10,
+   "residentialParcels": 10,
+   "apartmentParcels": 0,
+   "apartmentUnits": 0
+  }
+ },
+ "apartments": [
+  {
+   "pid": "66   3",
+   "location": "453 RIVER RD",
+   "units": 252,
+   "ayb": 2025,
+   "zone": "CA-2"
+  }
+ ]
+}

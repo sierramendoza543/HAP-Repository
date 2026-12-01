@@ -1,0 +1,319 @@
+[
+ {
+  "key": "iwc:17-14",
+  "board": "Inland Wetlands",
+  "appNumber": "17-14",
+  "name": "PERMIT-APPLICATION #17-14, TOWN CENTER AT SHELTER RIDGE - BRIDGEPORT AVENUE/MILL",
+  "address": null,
+  "type": "Lot split / subdivision",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-01-09",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00443",
+   "E-00444",
+   "E-00445",
+   "E-00446",
+   "E-00447",
+   "E-00448",
+   "E-00449"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "iwc:19-09",
+  "board": "Inland Wetlands",
+  "appNumber": "19-09",
+  "name": "1. PERMIT-APPLICATION #19-09, NICHOLS PLACE - 413 NICHOLS AVENUE. Proposal to cr",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 18,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-01-09",
+  "decisionDate": "2020-02-13",
+  "daysToDecision": 35,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00450",
+   "E-00451",
+   "E-00452"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "iwc:19-08",
+  "board": "Inland Wetlands",
+  "appNumber": "19-08",
+  "name": "1. PERMIT-APPLICATION #19-08, J&N ENTERPRISES INC - MAPLE LANE MAP 47 - LOT 75. ",
+  "address": null,
+  "type": "Single-family",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-02-13",
+  "decisionDate": "2020-02-13",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00453",
+   "E-00454"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "iwc:21-01",
+  "board": "Inland Wetlands",
+  "appNumber": "21-01",
+  "name": "1. PERMIT-APPLICATION #21-01, RED FERN RIDGE LOT 20 - 19 RED FERN RIDGE/240 MEAD",
+  "address": null,
+  "type": "Lot split / subdivision",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2021-05-06",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00455"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "iwc:22-03",
+  "board": "Inland Wetlands",
+  "appNumber": "22-03",
+  "name": "1. PERMIT-APPLICATION #22-03, 740 RIVER ROAD MIX USE DEVELOPMENT - 740 RIVER ROA",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 41,
+  "unitsEvidence": "EV-01020",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-05-05",
+  "decisionDate": "2022-05-05",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00456",
+   "E-00457"
+  ],
+  "reasons": [],
+  "flags": [],
+  "links": [
+   "pzc:23-15",
+   "pzc:24-12"
+  ]
+ },
+ {
+  "key": "iwc:22-01",
+  "board": "Inland Wetlands",
+  "appNumber": "22-01",
+  "name": "2. PERMIT-APPLICATION #22-01, WEYBOSSETT STREET HOUSING-WEYBOSSETT STREET HOUSIN",
+  "address": null,
+  "type": "2–4 units",
+  "units": 4,
+  "unitsEvidence": "EV-01024",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-05-05",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00458"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "iwc:22-02R18-07",
+  "board": "Inland Wetlands",
+  "appNumber": "22-02R18-07",
+  "name": "3. PERMIT-APPLICATION #22-02R18-07 - CROSSROADS HOUSING REVISION - 98 LONG HILL ",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-05-05",
+  "decisionDate": "2022-05-05",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00459",
+   "E-00460"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "iwc:22-05",
+  "board": "Inland Wetlands",
+  "appNumber": "22-05",
+  "name": "1. PERMIT-APPLICATION #22-05, BROOKVIEW APARTMENTS - 303/309 OLD BRIDGEPORT AVEN",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-05-05",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00461"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ],
+  "links": [
+   "pzc:22-08",
+   "pzc:24-15"
+  ]
+ },
+ {
+  "key": "iwc:22-06",
+  "board": "Inland Wetlands",
+  "appNumber": "22-06",
+  "name": "2. PERMIT-APPLICATION #22-06, 301 OLD BRIDGEPORT AVENUE APARTMENTS - 301 OLD BRI",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 43,
+  "unitsEvidence": "EV-01029",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-05-05",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00462"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ],
+  "links": [
+   "pzc:22-14",
+   "pzc:24-11"
+  ]
+ },
+ {
+  "key": "iwc:22-16",
+  "board": "Inland Wetlands",
+  "appNumber": "22-16",
+  "name": "1. Permit Appl. #22-16, Weybossett Street. Proposal to construct four dwellings ",
+  "address": null,
+  "type": "2–4 units",
+  "units": 4,
+  "unitsEvidence": "EV-01031",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-12-08",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00463",
+   "E-00464",
+   "E-00465"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "iwc:22-12",
+  "board": "Inland Wetlands",
+  "appNumber": "22-12",
+  "name": "1. Permit Appl. 22-12, Oak Hill Estates, 390 Shelton Avenue. Proposal to constru",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 16,
+  "unitsEvidence": "EV-01036",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-12-08",
+  "decisionDate": "2022-12-08",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00466",
+   "E-00467"
+  ],
+  "reasons": [],
+  "flags": [],
+  "links": [
+   "pzc:23-08",
+   "pzc:24-07",
+   "pzc:24-28",
+   "pzc:24-34"
+  ]
+ },
+ {
+  "key": "iwc:23-02",
+  "board": "Inland Wetlands",
+  "appNumber": "23-02",
+  "name": "B. Permit - Application #2023-02, Kneen Street Proposal to construct 36 condomin",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 36,
+  "unitsEvidence": "EV-01039",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2023-11-09",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00468"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ }
+]

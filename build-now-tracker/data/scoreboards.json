@@ -1,0 +1,367 @@
+[
+ {
+  "town": "shelton",
+  "displayName": "Shelton",
+  "status": "Stick",
+  "hgir": -0.2042735,
+  "hgirRecomputed": -0.2022204962283804,
+  "cdbgBonus": null,
+  "cdbgPenalty": 19103.2,
+  "cdbg2024": 191032,
+  "homes2020": 16638,
+  "homes2024": 17214,
+  "growthPrior": 0.011030346195456184,
+  "growthCurrent": 0.007319609124821103,
+  "homesVsLine": -106.95276527752867,
+  "cutoff": -0.1205247,
+  "inputs": [
+   {
+    "label": "Housing units, Apr 2020 (Census address count)",
+    "value": 16638,
+    "cell": "Main data!P593"
+   },
+   {
+    "label": "Housing units, Dec 2024 (Census address count)",
+    "value": 17214,
+    "cell": "Main data!Q593"
+   },
+   {
+    "label": "Adjusted annual growth 2015-2020 (homes per year)",
+    "value": 183.5229,
+    "cell": "Main data!W593"
+   },
+   {
+    "label": "Growth improvement rate (HGIR) as published in the sheet",
+    "value": -0.2042735,
+    "cell": "Main data!J593"
+   },
+   {
+    "label": "Carrot / Stick label",
+    "value": "Stick",
+    "cell": "Main data!K593"
+   },
+   {
+    "label": "CDBG bonus ($)",
+    "value": null,
+    "cell": "Main data!M593"
+   },
+   {
+    "label": "CDBG penalty ($)",
+    "value": 19103.2,
+    "cell": "Main data!O593"
+   },
+   {
+    "label": "CDBG allocation 2024 ($)",
+    "value": 191032,
+    "cell": "Main data!AD593"
+   },
+   {
+    "label": "Median home value ($)",
+    "value": 435700,
+    "cell": "Main data!Z593"
+   },
+   {
+    "label": "Rental vacancy (%)",
+    "value": 2.7,
+    "cell": "Main data!Y593"
+   }
+  ],
+  "sheet": {
+   "file": "Entitlement community eligibility and growth data v1115 (1).xlsx",
+   "sheetName": "Main data",
+   "row": 593
+  }
+ },
+ {
+  "town": "stamford",
+  "displayName": "Stamford",
+  "status": "Carrot",
+  "hgir": -0.0583275,
+  "hgirRecomputed": -0.05765183848485448,
+  "cdbgBonus": 71861.04,
+  "cdbgPenalty": null,
+  "cdbg2024": 956320,
+  "homes2020": 55321,
+  "homes2024": 57661,
+  "growthPrior": 0.010008118074510583,
+  "growthCurrent": 0.008917047486299623,
+  "homesVsLine": 282.66818562564004,
+  "cutoff": -0.1205247,
+  "inputs": [
+   {
+    "label": "Housing units, Apr 2020 (Census address count)",
+    "value": 55321,
+    "cell": "Main data!P112"
+   },
+   {
+    "label": "Housing units, Dec 2024 (Census address count)",
+    "value": 57661,
+    "cell": "Main data!Q112"
+   },
+   {
+    "label": "Adjusted annual growth 2015-2020 (homes per year)",
+    "value": 553.6591,
+    "cell": "Main data!W112"
+   },
+   {
+    "label": "Growth improvement rate (HGIR) as published in the sheet",
+    "value": -0.0583275,
+    "cell": "Main data!J112"
+   },
+   {
+    "label": "Carrot / Stick label",
+    "value": "Carrot",
+    "cell": "Main data!K112"
+   },
+   {
+    "label": "CDBG bonus ($)",
+    "value": 71861.04,
+    "cell": "Main data!M112"
+   },
+   {
+    "label": "CDBG penalty ($)",
+    "value": null,
+    "cell": "Main data!O112"
+   },
+   {
+    "label": "CDBG allocation 2024 ($)",
+    "value": 956320,
+    "cell": "Main data!AD112"
+   },
+   {
+    "label": "Median home value ($)",
+    "value": 614300,
+    "cell": "Main data!Z112"
+   },
+   {
+    "label": "Rental vacancy (%)",
+    "value": 5.1,
+    "cell": "Main data!Y112"
+   }
+  ],
+  "sheet": {
+   "file": "Entitlement community eligibility and growth data v1115 (1).xlsx",
+   "sheetName": "Main data",
+   "row": 112
+  }
+ },
+ {
+  "town": "norwalk",
+  "displayName": "Norwalk",
+  "status": "Carrot",
+  "hgir": 0.4532479,
+  "hgirRecomputed": 0.455245051208744,
+  "cdbgBonus": 35930.52,
+  "cdbgPenalty": null,
+  "cdbg2024": 844001,
+  "homes2020": 35823,
+  "homes2024": 36993,
+  "growthPrior": 0.0025869081316472657,
+  "growthCurrent": 0.006910603134243187,
+  "homesVsLine": 829.3028628190586,
+  "cutoff": -0.1205247,
+  "inputs": [
+   {
+    "label": "Housing units, Apr 2020 (Census address count)",
+    "value": 35823,
+    "cell": "Main data!P173"
+   },
+   {
+    "label": "Housing units, Dec 2024 (Census address count)",
+    "value": 36993,
+    "cell": "Main data!Q173"
+   },
+   {
+    "label": "Adjusted annual growth 2015-2020 (homes per year)",
+    "value": 92.67081,
+    "cell": "Main data!W173"
+   },
+   {
+    "label": "Growth improvement rate (HGIR) as published in the sheet",
+    "value": 0.4532479,
+    "cell": "Main data!J173"
+   },
+   {
+    "label": "Carrot / Stick label",
+    "value": "Carrot",
+    "cell": "Main data!K173"
+   },
+   {
+    "label": "CDBG bonus ($)",
+    "value": 35930.52,
+    "cell": "Main data!M173"
+   },
+   {
+    "label": "CDBG penalty ($)",
+    "value": null,
+    "cell": "Main data!O173"
+   },
+   {
+    "label": "CDBG allocation 2024 ($)",
+    "value": 844001,
+    "cell": "Main data!AD173"
+   },
+   {
+    "label": "Median home value ($)",
+    "value": 535000,
+    "cell": "Main data!Z173"
+   },
+   {
+    "label": "Rental vacancy (%)",
+    "value": 5.1,
+    "cell": "Main data!Y173"
+   }
+  ],
+  "sheet": {
+   "file": "Entitlement community eligibility and growth data v1115 (1).xlsx",
+   "sheetName": "Main data",
+   "row": 173
+  }
+ },
+ {
+  "town": "fairfield",
+  "displayName": "Fairfield",
+  "status": "Carrot",
+  "hgir": 0.1919276,
+  "hgirRecomputed": 0.19624269736035801,
+  "cdbgBonus": 15017.11,
+  "cdbgPenalty": null,
+  "cdbg2024": null,
+  "homes2020": 21807,
+  "homes2024": 22296,
+  "growthPrior": 0.003200513596551566,
+  "growthCurrent": 0.0047633670078066626,
+  "homesVsLine": 232.18254755618182,
+  "cutoff": -0.1205247,
+  "inputs": [
+   {
+    "label": "Housing units, Apr 2020 (Census address count)",
+    "value": 21807,
+    "cell": "Main data!P638"
+   },
+   {
+    "label": "Housing units, Dec 2024 (Census address count)",
+    "value": 22296,
+    "cell": "Main data!Q638"
+   },
+   {
+    "label": "Adjusted annual growth 2015-2020 (homes per year)",
+    "value": 69.7936,
+    "cell": "Main data!W638"
+   },
+   {
+    "label": "Growth improvement rate (HGIR) as published in the sheet",
+    "value": 0.1919276,
+    "cell": "Main data!J638"
+   },
+   {
+    "label": "Carrot / Stick label",
+    "value": "Carrot",
+    "cell": "Main data!K638"
+   },
+   {
+    "label": "CDBG bonus ($)",
+    "value": 15017.11,
+    "cell": "Main data!M638"
+   },
+   {
+    "label": "CDBG penalty ($)",
+    "value": null,
+    "cell": "Main data!O638"
+   },
+   {
+    "label": "CDBG allocation 2024 ($)",
+    "value": null,
+    "cell": "Main data!AD638"
+   },
+   {
+    "label": "Median home value ($)",
+    "value": 738000,
+    "cell": "Main data!Z638"
+   },
+   {
+    "label": "Rental vacancy (%)",
+    "value": 6.9,
+    "cell": "Main data!Y638"
+   }
+  ],
+  "sheet": {
+   "file": "Entitlement community eligibility and growth data v1115 (1).xlsx",
+   "sheetName": "Main data",
+   "row": 638
+  }
+ },
+ {
+  "town": "greenwich",
+  "displayName": "Greenwich",
+  "status": "Carrot",
+  "hgir": 1,
+  "hgirRecomputed": 1,
+  "cdbgBonus": 10748.45,
+  "cdbgPenalty": null,
+  "cdbg2024": 732355,
+  "homes2020": 27160,
+  "homes2024": 27510,
+  "growthPrior": -0.0054547312223858615,
+  "growthCurrent": 0.0027475402132612903,
+  "homesVsLine": 1219.7074644190689,
+  "cutoff": -0.1205247,
+  "inputs": [
+   {
+    "label": "Housing units, Apr 2020 (Census address count)",
+    "value": 27160,
+    "cell": "Main data!P257"
+   },
+   {
+    "label": "Housing units, Dec 2024 (Census address count)",
+    "value": 27510,
+    "cell": "Main data!Q257"
+   },
+   {
+    "label": "Adjusted annual growth 2015-2020 (homes per year)",
+    "value": -148.1505,
+    "cell": "Main data!W257"
+   },
+   {
+    "label": "Growth improvement rate (HGIR) as published in the sheet",
+    "value": 1,
+    "cell": "Main data!J257"
+   },
+   {
+    "label": "Carrot / Stick label",
+    "value": "Carrot",
+    "cell": "Main data!K257"
+   },
+   {
+    "label": "CDBG bonus ($)",
+    "value": 10748.45,
+    "cell": "Main data!M257"
+   },
+   {
+    "label": "CDBG penalty ($)",
+    "value": null,
+    "cell": "Main data!O257"
+   },
+   {
+    "label": "CDBG allocation 2024 ($)",
+    "value": 732355,
+    "cell": "Main data!AD257"
+   },
+   {
+    "label": "Median home value ($)",
+    "value": 1574000,
+    "cell": "Main data!Z257"
+   },
+   {
+    "label": "Rental vacancy (%)",
+    "value": 5.2,
+    "cell": "Main data!Y257"
+   }
+  ],
+  "sheet": {
+   "file": "Entitlement community eligibility and growth data v1115 (1).xlsx",
+   "sheetName": "Main data",
+   "row": 257
+  }
+ }
+]

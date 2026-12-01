@@ -1,0 +1,242 @@
+[
+ {
+  "n": 1,
+  "key": "pzc:22-17",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 2,
+  "key": "pzc:23-19",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 3,
+  "key": "pzc:23-21",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 4,
+  "key": "pzc:21-01",
+  "verdict": "outcome correct",
+  "note": "type unclear from heading"
+ },
+ {
+  "n": 5,
+  "key": "pzc:25-10",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 6,
+  "key": "pzc:18-26",
+  "verdict": "correct",
+  "note": "application dates from 2018"
+ },
+ {
+  "n": 7,
+  "key": "pzc:26-18",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 8,
+  "key": "pzc:24-27",
+  "verdict": "correct",
+  "note": "overlaps earlier approval of 22-25"
+ },
+ {
+  "n": 9,
+  "key": "pzc:22-14",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 10,
+  "key": "pzc:26-15",
+  "verdict": "error: decision date",
+  "note": "bond approval counted as decision; fixed"
+ },
+ {
+  "n": 11,
+  "key": "pzc:21-19",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 12,
+  "key": "pzc:21-21",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 13,
+  "key": "pzc:21-28",
+  "verdict": "unverifiable",
+  "note": ""
+ },
+ {
+  "n": 14,
+  "key": "pzc:19-24",
+  "verdict": "housing correct; outcome unverifiable",
+  "note": "56 rental units above bank and coffee shop"
+ },
+ {
+  "n": 15,
+  "key": "pzc:20-09",
+  "verdict": "unverifiable",
+  "note": ""
+ },
+ {
+  "n": 16,
+  "key": "pzc:22-25",
+  "verdict": "error: outcome missed",
+  "note": "approved April 2023 per later minutes; parser shows Unknown; not fixed"
+ },
+ {
+  "n": 17,
+  "key": "pzc:24-35",
+  "verdict": "unverifiable",
+  "note": ""
+ },
+ {
+  "n": 18,
+  "key": "pzc:23-26",
+  "verdict": "unverifiable",
+  "note": ""
+ },
+ {
+  "n": 19,
+  "key": "pzc:20-27",
+  "verdict": "correct",
+  "note": "continuance requested; no later decision"
+ },
+ {
+  "n": 20,
+  "key": "pzc:22-15",
+  "verdict": "error: outcome missed",
+  "note": "applicant withdrew the residential component; not fixed"
+ },
+ {
+  "n": 21,
+  "key": "pzc:20-23",
+  "verdict": "unverifiable",
+  "note": ""
+ },
+ {
+  "n": 22,
+  "key": "pzc:24-18",
+  "verdict": "error: not housing project, outcome missed",
+  "note": "text amendment, denied Jan 2025; now routed to policy list; denial still not parsed"
+ },
+ {
+  "n": 23,
+  "key": "pzc:23-14",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 24,
+  "key": "pzc:24-25",
+  "verdict": "correct",
+  "note": "contains a spurious approve event; final outcome right"
+ },
+ {
+  "n": 25,
+  "key": "pzc:23-08",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 26,
+  "key": "pzc:24-33",
+  "verdict": "correct",
+  "note": "type unclear"
+ },
+ {
+  "n": 27,
+  "key": "pzc:25-15",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 28,
+  "key": "pzc:26-05",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 29,
+  "key": "pzc:23-28",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 30,
+  "key": "pzc:23-15",
+  "verdict": "uncertain",
+  "note": "withdrawal date 2024-03-13 vs a 2024-06-19 mention"
+ },
+ {
+  "n": 31,
+  "key": "pzc:25-22",
+  "verdict": "correct",
+  "note": "type unclear"
+ },
+ {
+  "n": 32,
+  "key": "pzc:26-04",
+  "verdict": "error: outcome missed",
+  "note": "minutes say both applications approved 6-0; item shares a block; not fixed"
+ },
+ {
+  "n": 33,
+  "key": "pzc:26-19",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 34,
+  "key": "pzc:26-01",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 35,
+  "key": "czc:accessory dwelling units discussion",
+  "verdict": "error: not an application",
+  "note": "fixed"
+ },
+ {
+  "n": 36,
+  "key": "czc:2026-04-08 Sandra Lopez",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 37,
+  "key": "pzc:bres-26-400",
+  "verdict": "error: units 400",
+  "note": "parsed from permit number; fixed (ADU = 1)"
+ },
+ {
+  "n": 38,
+  "key": "czc:Marie Henry",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 39,
+  "key": "czc:2020-11-24 Fernandes",
+  "verdict": "correct",
+  "note": ""
+ },
+ {
+  "n": 40,
+  "key": "czc:2020-01-14 Melanson",
+  "verdict": "correct",
+  "note": ""
+ }
+]

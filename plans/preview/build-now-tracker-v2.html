@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Now Tracker (prototype v2)</title>
+<style>
+:root{--blue:#1a73e8;--blue-d:#174ea6;--blue-l:#e8f0fe;--ink:#202124;--mut:#5f6368;--line:#dadce0;--bg:#f8f9fa;--red:#d93025;--red-l:#fce8e6;--green:#188038;--green-l:#e6f4ea;--amber:#b06000;--amber-l:#fef7e0;--hl:#fff1a8}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font:15px/1.4 Calibri,Carlito,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);overflow:hidden}
+a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+button,select,input{font:inherit;color:inherit}
+#app{display:grid;grid-template-rows:56px 1fr;grid-template-columns:236px 1fr;height:100%}
+/* top bar */
+#top{grid-column:1/3;display:flex;align-items:center;gap:16px;padding:0 16px;background:#fff;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;width:204px;font-size:19px;color:#3c4043}
+.logo i{width:26px;height:26px;border-radius:4px;background:var(--blue);display:grid;place-items:center;color:#fff;font:700 14px Calibri,Carlito,Arial,sans-serif;font-style:normal}
+.search{flex:1;max-width:520px;height:38px;border:1px solid transparent;background:#f1f3f4;border-radius:8px;padding:0 14px;color:var(--mut)}
+.search:focus{background:#fff;border-color:var(--line);outline:none}
+.sel{height:34px;border:1px solid var(--line);border-radius:4px;background:#fff;padding:0 8px}
+.proto{margin-left:auto;font-size:12px;color:var(--amber);background:var(--amber-l);border:1px solid #f1d9a0;border-radius:4px;padding:3px 8px}
+/* nav */
+#nav{background:#fff;border-right:1px solid var(--line);padding:10px 0;overflow:auto}
+#nav .grp{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);padding:14px 20px 6px}
+#nav a{display:flex;align-items:center;gap:14px;height:38px;padding:0 20px;margin-right:12px;border-radius:0 19px 19px 0;color:#3c4043}
+#nav a svg{width:20px;height:20px;fill:#5f6368;flex:none}
+#nav a:hover{background:#f1f3f4;text-decoration:none}
+#nav a.on{background:var(--blue-l);color:var(--blue-d);font-weight:600} #nav a.on svg{fill:var(--blue-d)}
+/* main */
+#main{overflow:auto;padding:0 28px 60px}
+.crumb{font-size:13px;color:var(--mut);padding:18px 0 4px} .crumb a{color:var(--mut)} .crumb a:hover{color:var(--blue)}
+.ph{display:flex;align-items:flex-end;gap:14px;margin-bottom:18px}
+.ph h1{margin:0;font-size:24px;font-weight:400}
+.ph .sub{color:var(--mut);margin-top:2px}
+.ph .act{margin-left:auto;display:flex;gap:8px}
+.btn{height:34px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--blue-d);cursor:pointer;font-weight:600}
+.btn:hover{background:var(--blue-l)} .btn.pri{background:var(--blue);border-color:var(--blue);color:#fff} .btn.pri:hover{background:var(--blue-d)}
+.btn[disabled]{color:#9aa0a6;cursor:default;background:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px}
+.card>h3,.ch{margin:0;padding:14px 16px;font-size:15px;font-weight:600;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.ch .r{margin-left:auto;font-weight:400;color:var(--mut);font-size:13px}
+.cb{padding:16px}
+.row{display:grid;gap:16px} .r2{grid-template-columns:2fr 1fr} .r11{grid-template-columns:1fr 1fr} .r3{grid-template-columns:repeat(3,1fr)}
+.mut{color:var(--mut)} .sm{font-size:13px}
+.chip{display:inline-block;padding:1px 8px;border-radius:4px;font-size:12px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+.c-red{background:var(--red-l);color:var(--red)} .c-green{background:var(--green-l);color:var(--green)} .c-amber{background:var(--amber-l);color:var(--amber)} .c-blue{background:var(--blue-l);color:var(--blue-d)} .c-gray{background:#f1f3f4;color:#3c4043}
+.ev{color:var(--blue);border-bottom:1px dotted var(--blue);cursor:pointer} .ev:hover{text-decoration:none;background:var(--blue-l)}
+.scorecards{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:16px}
+.scorecards>div{padding:16px 18px;border-right:1px solid var(--line)} .scorecards>div:last-child{border-right:0}
+.scorecards .k{font-size:13px;color:var(--mut)} .scorecards .v{font-size:30px;margin:4px 0 2px} .scorecards .d{font-size:13px;color:var(--mut)}
+table{border-collapse:collapse;width:100%}
+th{position:sticky;top:0;background:#fff;text-align:left;font-weight:600;font-size:13px;color:var(--mut);padding:0 14px;height:40px;border-bottom:1px solid var(--line);white-space:nowrap}
+th.s{cursor:pointer} th.s:hover{color:var(--ink)}
+td{padding:0 14px;height:42px;border-bottom:1px solid #edeff1}
+tbody tr:hover{background:#f6f9fe} tr.link{cursor:pointer}
+.meter{display:inline-flex;gap:2px;vertical-align:middle} .meter i{width:12px;height:6px;border-radius:1px;background:#dadce0} .meter i.on{background:var(--blue)}
+.bar{height:8px;background:#edeff1;border-radius:2px;overflow:hidden} .bar b{display:block;height:100%;background:var(--blue)}
+.tools{display:grid;grid-template-columns:230px 1fr;gap:16px;align-items:start}
+.tl a{display:block;padding:10px 14px;border-left:3px solid transparent;color:#3c4043;border-bottom:1px solid #edeff1} .tl a.on{border-left-color:var(--blue);background:var(--blue-l);color:var(--blue-d);font-weight:600} .tl a:hover{text-decoration:none;background:#f6f9fe}
+.ctl{display:flex;gap:14px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);background:#fafbfc;align-items:center}
+.ctl label{font-size:13px;color:var(--mut);display:flex;align-items:center;gap:6px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden} .seg button{border:0;background:#fff;padding:5px 12px;cursor:pointer;border-right:1px solid var(--line)} .seg button:last-child{border-right:0} .seg button.on{background:var(--blue-l);color:var(--blue-d);font-weight:600}
+/* pipeline */
+.split{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+.dock .kv{grid-template-columns:repeat(6,1fr)}
+.flow{min-width:900px} .flow svg{display:block;width:100%;height:110px}
+.cols{display:grid;grid-template-columns:repeat(9,1fr)}
+.chev{height:46px;border:0;background:#dfe6f3;color:#2a3a57;font-weight:600;cursor:pointer;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);padding:0 18px;margin-right:-6px;font-size:14px;line-height:1.1}
+.cols>div:first-child .chev{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.chev:hover{background:#c9d8f5} .chev.sel{background:var(--blue);color:#fff}
+.chev.warn{box-shadow:inset 0 -4px 0 var(--red)}
+.cell{padding:10px 10px 0;font-size:13px;border-right:1px dashed #e3e6ea} .cols>div:last-child .cell{border-right:0}
+.cell .big{font-size:20px} .cell .l{color:var(--mut);font-size:12px;margin-top:8px}
+.cell label{display:flex;gap:6px;align-items:center;margin:10px 0;color:var(--mut);font-size:12px;cursor:pointer}
+.dock .tabs{display:flex;border-bottom:1px solid var(--line)} .dock .tabs button{flex:1;height:42px;border:0;border-bottom:2px solid transparent;background:#fff;cursor:pointer;color:var(--mut)} .dock .tabs button.on{color:var(--blue-d);border-bottom-color:var(--blue);font-weight:600}
+.cell .l{white-space:nowrap}
+.li{padding:10px 0;border-bottom:1px solid #edeff1} .li:last-child{border-bottom:0}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px} .kv div{padding:10px 12px;background:#f8f9fa;border:1px solid #edeff1;border-radius:6px} .kv b{display:block;font-size:20px;font-weight:400}
+.selbar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--blue-l);border-radius:8px;margin-bottom:16px;color:var(--blue-d)}
+.cmp td:first-child,.cmp th:first-child{width:200px;color:var(--mut)} .cmp td{height:auto;padding:12px 14px;vertical-align:top}
+/* evidence */
+.evw{display:grid;grid-template-columns:270px 1fr 310px;gap:16px;align-items:start;height:calc(100vh - 150px)}
+.evw>.card{height:100%;overflow:auto}
+.cl a{display:block;padding:10px 14px;border-bottom:1px solid #edeff1;color:var(--ink);border-left:3px solid transparent} .cl a:hover{text-decoration:none;background:#f6f9fe} .cl a.on{background:var(--blue-l);border-left-color:var(--blue)}
+.viewer{background:#e8eaed;padding:18px;display:flex;justify-content:center}
+.paper{background:#fff;width:100%;max-width:640px;min-height:760px;padding:42px 48px;box-shadow:0 1px 3px rgba(60,64,67,.3);font:14px/1.7 "Times New Roman",Times,serif;position:relative}
+.paper .ln{position:absolute;left:12px;color:#aaa;font:11px Calibri,Carlito,Arial,sans-serif}
+.sk{height:9px;background:#e8eaed;border-radius:2px;margin:10px 0} .sk.h{height:11px;background:#cfd3d8;width:55%}
+mark{background:var(--hl);padding:3px 2px;box-shadow:0 0 0 2px var(--hl);border-radius:2px;color:#000}
+.hlbox{border-left:4px solid #f4b400;background:#fffdf0;margin:18px -10px;padding:8px 10px}
+.vbar{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut)}
+/* timeline (project) */
+.tlv{display:flex;padding:10px 0 4px} .tlv>div{flex:1;text-align:center;position:relative;font-size:12px;color:var(--mut);padding-top:22px} .tlv>div:before{content:"";position:absolute;top:8px;left:0;right:0;height:2px;background:#dadce0} .tlv>div:first-child:before{left:50%} .tlv>div:last-child:before{right:50%}
+.tlv>div i{position:absolute;left:50%;top:3px;margin-left:-6px;width:12px;height:12px;border-radius:50%;background:#dadce0;border:2px solid #fff;z-index:1;box-shadow:0 0 0 1px #dadce0} .tlv .d i{background:var(--blue);box-shadow:0 0 0 1px var(--blue)} .tlv .x i{background:var(--red);box-shadow:0 0 0 1px var(--red)} .tlv .d:before,.tlv .x:before{background:var(--blue)}
+.sl{width:100%} input[type=range]{width:200px}
+.hm td{height:36px;text-align:center;padding:0} .hm td:first-child{text-align:left;padding-left:14px} .hm td.c{border:2px solid #fff}
+#nav a.s{height:32px;padding-left:52px;font-size:14px;gap:8px} #nav a.s i{width:6px;height:6px;border-radius:50%;background:#bdc1c6;flex:none} #nav a.s.on i{background:var(--blue-d)}
+.stp{display:flex;margin-bottom:16px;overflow-x:auto} .stp a{flex:1;min-width:104px;height:40px;display:flex;align-items:center;justify-content:center;background:#dfe6f3;color:#2a3a57;font-weight:600;font-size:13px;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%);margin-right:-6px} .stp a:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%)} .stp a:hover{background:#c9d8f5;text-decoration:none} .stp a.on{background:var(--blue);color:#fff}
+.pnav{display:flex;gap:8px} .qbox{background:var(--blue-l);color:var(--blue-d);padding:10px 14px;border-radius:8px;margin-bottom:16px}
+.ctr{display:grid;grid-template-columns:repeat(6,1fr);background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:16px} .ctr>div{padding:12px 14px;border-right:1px solid var(--line)} .ctr>div:last-child{border-right:0} .ctr .k{font-size:12px;color:var(--mut);min-height:32px} .ctr .v{font-size:24px}
+.mapph{height:220px;background:#eef1f4;border-radius:6px;position:relative;overflow:hidden;background-image:linear-gradient(#e3e7eb 1px,transparent 1px),linear-gradient(90deg,#e3e7eb 1px,transparent 1px);background-size:36px 36px} .mapph b{position:absolute;width:12px;height:12px;border-radius:50%;border:2px solid #fff}
+@media(max-width:1100px){.split,.evw,.tools,.r2,.r11,.r3{grid-template-columns:1fr} .evw{height:auto} .scorecards{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="top">
+    <div class="logo"><i>B</i><span>Build Now Tracker</span></div>
+    <input class="search" placeholder="Search projects, addresses, documents">
+    <select class="sel" id="townSel"></select>
+    <span class="proto">Prototype · placeholder data</span>
+  </div>
+  <nav id="nav"></nav>
+  <div id="main"></div>
+</div>
+
+<script>
+/* ---------- data (all placeholders) ---------- */
+const TOWNS=[{id:'a',n:'Town A',st:'Stick'},{id:'b',n:'Town B',st:'Carrot'},{id:'c',n:'Town C',st:'Carrot'},{id:'d',n:'Town D',st:'Carrot'},{id:'e',n:'Town E',st:'Carrot'}];
+const IC={dash:'M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z',city:'M15 11V5l-3-3-3 3v2H3v14h18V11h-6zm-8 8H5v-2h2v2zm0-4H5v-2h2v2zm0-4H5V9h2v2zm6 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V9h2v2zm0-4h-2V5h2v2zm6 12h-2v-2h2v2zm0-4h-2v-2h2v2z',tl:'M3 17h4v-4H3v4zm7 0h4V7h-4v10zm7 0h4V3h-4v14z',cmp:'M10 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h5v2h2V1h-2v2zm0 15H5l5-6v6zm9-15h-5v2h5v13l-5-6v9h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z',tbl:'M3 3v18h18V3H3zm8 16H5v-6h6v6zm0-8H5V5h6v6zm8 8h-6v-6h6v6zm0-8h-6V5h6v6z',an:'M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z',doc:'M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z',db:'M2 20h20v-4H2v4zm2-3h2v2H4v-2zM2 4v4h20V4H2zm4 3H4V5h2v2zm-4 7h20v-4H2v4zm2-3h2v2H4v-2z'};
+const PH=[
+ {id:'rules',n:'Rules',f:1.0,q:'Is housing allowed outright here, or does it need a special permit, variance or zone change?',
+  blk:[['Obs','[Blocker: minimum lot size pushes infill to the appeals board]','E-103'],['Law','[Blocker: special permit required for multifamily]','E-101']],hlp:[['Hyp','[Helper: mixed-use overlay district]','E-101']],
+  src:[['Zoning code (zoning reader output)',5,'Reuse'],['District maps',5,'Reuse']]},
+ {id:'pre',n:'Pre-application',f:.92,q:'What gets proposed at all, and what never does?',
+  blk:[['Hyp','[Blocker: developers skip sites after informal feedback]','E-102']],hlp:[['Hyp','[Helper: pre-application meetings]','E-102']],
+  src:[['Developer survey',2,'Own survey'],['Land transfers after a denial',3,'Land records']]},
+ {id:'app',n:'Application',f:.88,q:'What came in: type, size, which board?',
+  blk:[['Obs','[Blocker: incomplete application returned]','E-102']],hlp:[['Hyp','[Helper: pending-applications page]','E-102']],
+  src:[['Agendas and minutes',4,'Town sites'],['Legal notices of hearing',2,'Newspapers / towns'],['Permit portals',3,'Per vendor']]},
+ {id:'rev',n:'Reviews',f:.80,q:'Which outside review slows or stops a project?',
+  blk:[['Hyp','[Blocker: sewer capacity or septic review]','E-103'],['Hyp','[Blocker: wetlands review]','E-103']],hlp:[['Hyp','[Helper: staff recommendation]','E-103']],
+  src:[['State wetlands reports (DEEP)',2,'Request'],['Engineering comments in minutes',4,'Town sites']]},
+ {id:'hear',n:'Hearing',f:.66,q:'How long does the hearing take, and what does the public say?',
+  blk:[['Obs','[Blocker: hearing continued repeatedly]','E-102'],['Law','[Blocker: statutory clock exceeded]','E-102']],hlp:[['Obs','[Helper: applicant revises plan after neighbor meeting]','E-102']],
+  src:[['Minutes',4,'Town sites'],['Meeting video',3,'YouTube / Vimeo'],['Hearing notices',2,'Newspapers / towns']]},
+ {id:'dec',n:'Decision',f:.52,q:'Approved, reduced, denied or withdrawn, and why?',
+  blk:[['Law','[Blocker: board needs a supermajority]','E-103'],['Obs','[Blocker: neighborhood-character finding]','E-103'],['Obs','[Blocker: withdrawal before the vote]','E-104']],hlp:[['Hyp','[Helper: affordable units included]','E-103']],
+  src:[['Minutes',4,'Town sites'],['Legal notices of decision',2,'Newspapers / towns'],['Wetlands decisions',2,'DEEP']]},
+ {id:'appeal',n:'Appeal',f:.49,q:'Which decisions are challenged, by whom, and who wins?',
+  blk:[['Obs','[Blocker: neighbor appeals an approval]','E-105']],hlp:[['Law','[Helper: burden of proof on the town in affordable-housing appeals]','E-105']],
+  src:[['Court case look-up',3,'Judicial Branch'],['Settlements noted in minutes',4,'Town sites']]},
+ {id:'permit',n:'Permit',f:.40,q:'Did approved projects actually pull building permits?',
+  blk:[['Hyp','[Blocker: approved but never permitted]','E-106']],hlp:[['Hyp','[Helper: by-right follow-on permits]','E-106']],
+  src:[['Permit portals',3,'OpenGov, CitySquared, other'],['State and Census permit counts',5,'data.ct.gov, Census']]},
+ {id:'built',n:'Built',f:.33,q:'Did the homes get built?',
+  blk:[['Hyp','[Blocker: permit lapses]','E-106']],hlp:[['Hyp','[Helper: completion tracked on parcel layer]','E-106']],
+  src:[['Statewide parcel and assessor layer',5,'CT GIS Office'],['Aerial imagery / footprints',4,'Public']]}
+];
+const PX={
+ rules:{k:['Land where housing is allowed outright','Needs special permit','Needs variance','Needs zone change','Districts reviewed','Rule changes since 2020'],ch:[['count','Zoning route for housing proposals',['Allowed outright','Special permit','Variance needed','Zone change']]],m:['Share of land where 2+ homes are allowed outright','Approval rate by zoning route','Moratoria and text amendments on a timeline']},
+ pre:{k:['Proposals per year','Per 1,000 homes','Pre-app meetings recorded','Sites sold after a no','Developer survey responses','Funded affordable projects'],ch:[['years','Proposals per year','Proposed','Allowed outright']],m:['What gets proposed vs. what the zoning allows','Developer survey: where the last project stalled','Land sales after a denial']},
+ app:{k:['Applications filed','Need ZBA review','Returned incomplete','Median days to first hearing','Multifamily (5+ units)','ADUs'],ch:[['count','Applications by type',['ADU','Single-family / lot split','2–4 units','5+ units','Affordable (8-30g)']]],m:['Applications by type and size','Share that need the appeals board','Days from filing to first hearing']},
+ rev:{k:['Wetlands reviews','Sewer / septic reviews','Fire / traffic referrals','Avg. days added','Projects stopped here','Reviews with conditions'],ch:[['count','Outside reviews and days added',['Wetlands','Sewer capacity / septic','Traffic / state referral','Fire access','Engineering']]],m:['Which review each project went through','Days added per review','Projects stopped by a review']},
+ hear:{k:['Hearings held','Median days to close','Past statutory clock','Continued 3+ times','Waived the clock','Public speakers (aggregate)'],ch:[['hist','Days from first hearing to close'],['count','Number of continuances per project',['0','1','2','3','4 or more']]],m:['Days in hearing vs. the legal deadline','Continuances per project','Concerns raised by the public, by reason']},
+ dec:{k:['Decisions','Approved','Approved with fewer units','Denied','Withdrawn','Unit retention'],ch:[['split','Outcome of decisions',['Approved','Denied','Withdrawn']],['count','Reasons cited by the commission',['[Reason 1]','[Reason 2]','[Reason 3]','[Reason 4]']]],m:['Funnel by projects and by units','Withdrawal rate','Vote margins and supermajority effects']},
+ appeal:{k:['Appeals filed','Filed by neighbors','Filed by developers','Settled','Sustained / dismissed','Median months in court'],ch:[['split','How appeals ended',['Settled','Town prevailed','Applicant prevailed']]],m:['Appeal rate','Outcomes','Months in court']},
+ permit:{k:['Approved projects','Permits issued','Approved, never permitted','Median days to permit','Units approved','Units permitted'],ch:[['years','Approved vs. permitted homes by year','Approved','Permitted']],m:['Approved-but-not-permitted rate','Time from approval to permit','Approved homes vs. state permit counts']},
+ built:{k:['Homes completed','Homes demolished','Net new homes','Median years filing → done','Stalled after permit','Matches growth data?'],ch:[['map','Built vs. stalled projects'],['years','Net new homes by year','Built','Demolished']],m:['Net new homes (built minus demolished)','Years from application to completion','Check against the growth data used for the score']}
+};
+const EV=[
+ {id:'E-101',t:'Dataset row: housing unit counts',b:'Census / HUD dataset',kind:'Dataset',pg:'Row ##',claim:'Growth score input for the current window',q:'[Value as published in the source table, shown exactly]'},
+ {id:'E-102',t:'Appeals board minutes',b:'Zoning Board of Appeals',kind:'Minutes',pg:'3 of 7',claim:'Hearing was continued to the next regular meeting',q:'[Motion made to continue the public hearing to the next regular meeting, exactly as recorded]'},
+ {id:'E-103',t:'Planning & zoning minutes',b:'Planning and Zoning Commission',kind:'Minutes',pg:'5 of 9',claim:'Application denied; stated reason on the record',q:'[Commissioner stated the application is inconsistent with the character of the neighborhood]'},
+ {id:'E-104',t:'Appeals board minutes',b:'Zoning Board of Appeals',kind:'Minutes',pg:'2 of 6',claim:'Applicant withdrew before the vote',q:'[A written request to withdraw this application was read aloud and added to the record]'},
+ {id:'E-105',t:'Court docket entry',b:'Superior Court',kind:'Docket',pg:'Entry ##',claim:'Appeal settled',q:'[Docket text recording the settlement, exactly as entered]'},
+ {id:'E-106',t:'Permit portal record',b:'Building Department',kind:'Portal',pg:'Record ##',claim:'Building permit issued',q:'[Permit status and issue date as shown in the portal]'}
+];
+const PROJ=(()=>{const types=['Multifamily','ADU','Lot split','Single-family','Mixed use'],out=['Approved','Denied','Withdrawn','Open','Approved'],st=['Permit','Decision','Decision','Hearing','Built'];const a=[];for(let i=0;i<14;i++){a.push({id:'P-'+String(i+1).padStart(3,'0'),addr:'[Address '+String(i+1).padStart(2,'0')+']',type:types[i%5],out:out[(i*3)%5],stage:st[(i*3)%5],ev:EV[i%6].id,docs:(i%4)+1})}return a})();
+const OUTC={Approved:'c-green',Denied:'c-red',Withdrawn:'c-amber',Open:'c-blue'};
+const S={town:'a',sel:'hear',tab:'sum',cmp:['hear','dec'],tool:'reasons',tf:{src:'Commission',board:'All boards',phase:'All phases'},fc:{a:40,b:30,c:0},pf:{type:'All',out:'All',q:'',sort:'id',dir:1},ev:'E-102'};
+
+/* ---------- helpers ---------- */
+const N='##';
+const evl=(id,label)=>`<a class="ev" href="#/evidence/${id}" title="Open source evidence ${id}">${label||N}</a>`;
+const chip=(t,c)=>`<span class="chip ${c}">${t}</span>`;
+const meter=n=>`<span class="meter" title="Access ${n} of 5">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
+const tw=id=>TOWNS.find(t=>t.id===id);
+const stChip=s=>chip(s,s==='Carrot'?'c-green':'c-red');
+function rnd(seed){let x=seed;return()=>((x=(x*9301+49297)%233280)/233280)}
+function hash(s){let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))%100003;return h}
+function head(bc,title,sub,act){return `<div class="crumb">${bc.map(b=>b[1]?`<a href="${b[1]}">${b[0]}</a>`:b[0]).join(' &nbsp;/&nbsp; ')}</div><div class="ph"><div><h1>${title}</h1>${sub?`<div class="sub">${sub}</div>`:''}</div><div class="act">${act||''}</div></div>`}
+const T=(t)=>`#/town/${t}`;
+
+/* ---------- views ---------- */
+const V={};
+
+V.portfolio=()=>head([['Portfolio']],'Portfolio','All Build Now entitlement communities being tracked',`<button class="btn">Export</button><button class="btn pri">Add town</button>`)+
+`<div class="scorecards"><div><div class="k">Towns tracked</div><div class="v">${N}</div><div class="d">entitlement communities</div></div><div><div class="k">Carrot</div><div class="v">${N}</div><div class="d">projected bonus</div></div><div><div class="k">Stick</div><div class="v">${N}</div><div class="d">projected penalty</div></div><div><div class="k">Projects in pipeline</div><div class="v">${N}</div><div class="d">since 2020</div></div></div>
+<div class="card"><div class="ch">Towns <span class="r">Click a row to open the town</span></div><table><thead><tr><th>Town</th><th>Status</th><th>CDBG change</th><th>Growth score</th><th>Homes vs. the line</th><th>Projects</th><th>Largest drop-off</th><th>Data coverage</th></tr></thead><tbody>
+${TOWNS.map((t,i)=>`<tr class="link" onclick="location.hash='${T(t.id)}'"><td><a href="${T(t.id)}">${t.n}</a></td><td>${stChip(t.st)}</td><td>${evl('E-101','±$##,###')}</td><td>${evl('E-101','±#.##')}</td><td>${evl('E-101','## short / over')}</td><td>${N}</td><td>${PH[3+i%3].n}</td><td>${meter(3+(i%3))}</td></tr>`).join('')}
+</tbody></table></div>`;
+
+V.overview=t=>{const T0=tw(t);
+ return head([['Portfolio','#/portfolio'],[T0.n],['Overview']],T0.n,'Entitlement community · Connecticut 4th District',`<button class="btn" onclick="location.hash='${T(t)}/pipeline'">Open pipeline</button><button class="btn pri">Export brief</button>`)+
+ `<div class="scorecards"><div><div class="k">Build Now status</div><div class="v">${stChip(T0.st)}</div><div class="d">Source: ${evl('E-101','dataset row')}</div></div>
+ <div><div class="k">CDBG at stake (per year)</div><div class="v">${evl('E-101','±$##,###')}</div><div class="d">estimated</div></div>
+ <div><div class="k">Growth score</div><div class="v">${evl('E-101','±#.##')}</div><div class="d">cutoff ≈ ±#.##</div></div>
+ <div><div class="k">Homes vs. the line</div><div class="v">${evl('E-101','## short')}</div><div class="d">last 5-year window</div></div></div>
+ <div class="row r2"><div class="row" style="gap:16px">
+  <div class="card"><div class="ch">Growth: prior window vs. current window <span class="r">score = change between the two</span></div><div class="cb">
+   <svg viewBox="0 0 560 190" class="sl"><line x1="40" y1="150" x2="540" y2="150" stroke="#dadce0"/><line x1="40" y1="30" x2="40" y2="150" stroke="#dadce0"/>
+   <rect x="110" y="60" width="90" height="90" fill="#aecbfa"/><rect x="300" y="95" width="90" height="55" fill="#1a73e8"/>
+   <line x1="40" y1="82" x2="540" y2="82" stroke="#d93025" stroke-dasharray="5 4"/><text x="545" y="86" font-size="12" fill="#d93025" text-anchor="end" dy="-6">level needed for the line</text>
+   <text x="155" y="170" text-anchor="middle" font-size="13" fill="#5f6368">Prior 5 years</text><text x="345" y="170" text-anchor="middle" font-size="13" fill="#5f6368">Current 5 years</text>
+   <text x="155" y="52" text-anchor="middle" font-size="13">#.##%/yr</text><text x="345" y="87" text-anchor="middle" font-size="13" fill="#fff" dy="-0">#.##%/yr</text></svg></div></div>
+  <div class="card"><div class="ch">Pipeline at a glance <span class="r"><a href="${T(t)}/pipeline">Open full pipeline →</a></span></div><div class="cb">${miniFlow()}</div></div>
+ </div>
+ <div class="row" style="gap:16px">
+  <div class="card"><div class="ch">Key findings</div><div class="cb" style="padding:4px 16px">
+   ${[['Largest drop-off is at <b>[Phase]</b>',T(t)+'/pipeline','E-102'],['<b>##</b> projects are past a statutory deadline',T(t)+'/projects','E-102'],['Most cited denial reason: <b>[Reason]</b>',T(t)+'/analysis/reasons','E-103'],['Chance of a bonus at the next HUD run: <b>##%</b>',T(t)+'/analysis/forecast','E-101']].map(f=>`<div class="li">${f[0]}<div class="sm" style="margin-top:3px"><a href="${f[1]}">View analysis</a> · evidence ${evl(f[2],f[2])}</div></div>`).join('')}</div></div>
+  <div class="card"><div class="ch">Data used for this town</div><table><tbody>${[['Meeting minutes',4],['Legal notices',2],['Permit portal',3],['Court records',3],['Parcel records',5]].map(r=>`<tr><td>${r[0]}</td><td style="text-align:right">${meter(r[1])}</td></tr>`).join('')}</tbody></table></div>
+ </div>`};
+
+function miniFlow(){return `<svg viewBox="0 0 900 110" class="sl" preserveAspectRatio="none" style="height:90px">${flowPath()}</svg><div style="display:grid;grid-template-columns:repeat(9,1fr);font-size:12px;color:var(--mut);text-align:center;margin-top:4px">${PH.map(p=>`<div>${p.n}</div>`).join('')}</div>`}
+function flowPath(sel){const f=PH.map(p=>p.f),cx=i=>50+100*i,y=(i,s)=>55+s*f[i]*48;let top=`M ${cx(0)} ${y(0,-1)}`;for(let i=1;i<9;i++){const m=(cx(i-1)+cx(i))/2;top+=` C ${m} ${y(i-1,-1)}, ${m} ${y(i,-1)}, ${cx(i)} ${y(i,-1)}`}let bot=` L ${cx(8)} ${y(8,1)}`;for(let i=8;i>0;i--){const m=(cx(i)+cx(i-1))/2;bot+=` C ${m} ${y(i,1)}, ${m} ${y(i-1,1)}, ${cx(i-1)} ${y(i-1,1)}`}
+ let md=0,mi=1;for(let i=1;i<9;i++){const d=f[i-1]-f[i];if(d>md){md=d;mi=i}}
+ return `<path d="${top+bot} Z" fill="#aecbfa" opacity=".75"/>${(sel||[]).map(id=>{const i=PH.findIndex(p=>p.id===id);return `<rect x="${i*100}" y="0" width="100" height="110" fill="#1a73e8" opacity=".12"/>`}).join('')}<rect x="${(mi-1)*100+50}" y="0" width="100" height="110" fill="#d93025" opacity=".10"/><text x="${mi*100}" y="12" font-size="11" fill="#d93025" text-anchor="middle">largest drop</text>`}
+
+V.pipeline=t=>{const sp=PH.find(p=>p.id===S.sel),T0=tw(t);let md=0,mi=1;for(let i=1;i<9;i++){const d=PH[i-1].f-PH[i].f;if(d>md){md=d;mi=i}}
+ return head([['Portfolio','#/portfolio'],[T0.n,T(t)],['Pipeline']],'Housing pipeline',`${T0.n} · every project since 2020, phase by phase`,`<span class="seg" id="unitSeg"><button class="on">Projects</button><button>Units</button></span><button class="btn pri" ${S.cmp.length<2?'disabled':''} onclick="location.hash='${T(t)}/compare'">Compare phases (${S.cmp.length})</button>`)+
+ `<div class="split"><div class="card" style="overflow-x:auto"><div class="ch">Project flow across phases <span class="r">Click a phase for detail · tick “Compare” to select several</span></div><div class="flow cb" style="padding:10px 0 0"><svg viewBox="0 0 900 110" preserveAspectRatio="none">${flowPath([S.sel])}</svg>
+  <div class="cols">${PH.map((p,i)=>`<div><button class="chev ${S.sel===p.id?'sel':''} ${i===mi?'warn':''}" data-ph="${p.id}" style="width:calc(100% + 6px)">${p.n}</button><div class="cell"><div class="big">${evl(p.blk[0][2],N)}</div><div class="l">entering</div><div class="big" style="font-size:16px;margin-top:8px">${N}%</div><div class="l">advance</div><div class="bar" style="margin-top:6px"><b style="width:${Math.round(p.f*100)}%"></b></div><div class="big" style="font-size:16px;margin-top:10px">${N} d</div><div class="l">median time</div><label><input type="checkbox" data-cmp="${p.id}" ${S.cmp.includes(p.id)?'checked':''}> Compare</label></div></div>`).join('')}</div></div></div>
+ <div class="card dock">${dock(sp)}</div></div>`};
+
+function dock(p){
+ const tabs=`<div class="tabs">${[['sum','Summary'],['bh','Blockers & helpers'],['data','Data']].map(x=>`<button data-tab="${x[0]}" class="${S.tab===x[0]?'on':''}">${x[1]}</button>`).join('')}</div>`;
+ let body='';
+ if(S.tab==='sum')body=`<div class="cb"><div class="sm mut">Phase</div><div style="font-size:20px;margin-bottom:6px">${p.n}</div><p style="margin:0 0 14px">${p.q}</p><div class="kv"><div>Entering<b>${evl(p.blk[0][2])}</b></div><div>Advance rate<b>${N}%</b></div><div>Median time<b>${N} d</b></div><div>Legal deadline<b>${N} d</b></div><div>Withdrawn here<b>${N}</b></div><div>Denied here<b>${N}</b></div></div><div style="margin-top:14px"><a class="btn pri" style="display:inline-flex;align-items:center" href="${T(S.town)}/phase/${p.id}">Open the full ${p.n} page →</a> &nbsp; <a href="${T(S.town)}/projects">See the ${N} projects →</a></div></div>`;
+ if(S.tab==='bh')body=`<div class="cb" style="padding-top:6px"><div class="sm mut" style="margin:10px 0 2px">What can block a project here</div>${p.blk.map(b=>`<div class="li">${tag(b[0])} ${b[1]}<div class="sm">Evidence ${evl(b[2],b[2])}</div></div>`).join('')}<div class="sm mut" style="margin:14px 0 2px">What can help</div>${p.hlp.map(b=>`<div class="li">${tag(b[0])} ${b[1]}<div class="sm">Evidence ${evl(b[2],b[2])}</div></div>`).join('')}<div class="sm mut" style="margin-top:10px">Observed = seen in documents · Law = from statute · Hypothesis = still being tested</div></div>`;
+ if(S.tab==='data')body=`<table><thead><tr><th>Source</th><th>Access</th></tr></thead><tbody>${p.src.map(s=>`<tr><td>${s[0]}<div class="sm mut">${s[2]}</div></td><td>${meter(s[1])}</td></tr>`).join('')}</tbody></table>`;
+ return tabs+body}
+const tag=k=>k==='Obs'?chip('Observed','c-green'):k==='Law'?chip('Law','c-blue'):chip('Hypothesis','c-gray');
+
+/* ---- phase chart helpers ---- */
+function pcHist(){const r=rnd(7),b=[...Array(16)].map((_,i)=>Math.max(4,Math.round(90*Math.exp(-Math.pow((i-5)/4.2,2))+r()*14)));return `<svg viewBox="0 0 560 230" class="sl"><line x1="30" y1="190" x2="550" y2="190" stroke="#dadce0"/>${b.map((h,i)=>`<rect x="${40+i*32}" y="${190-h*1.7}" width="26" height="${h*1.7}" fill="${i>9?'#f28b82':'#4285f4'}"/>`).join('')}<line x1="${40+9.6*32}" y1="14" x2="${40+9.6*32}" y2="190" stroke="#202124" stroke-dasharray="4 3"/><text x="${40+9.6*32+6}" y="28" font-size="12">legal deadline</text><text x="290" y="214" text-anchor="middle" font-size="12" fill="#5f6368">days</text></svg>`}
+function pcSplit(cats){const w=[55,30,15];const col=['#34a853','#ea4335','#fbbc04'];return `<div style="display:flex;height:34px;border-radius:4px;overflow:hidden;margin:8px 0 12px">${cats.map((c,i)=>`<div style="width:${w[i]}%;background:${col[i]}"></div>`).join('')}</div>${cats.map((c,i)=>`<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #edeff1"><span><b style="color:${col[i]}">■</b> ${c}</span><span>${evl(EV[(i+1)%6].id,'## · ##%')}</span></div>`).join('')}`}
+function pcCount(cats,seed){const r=rnd(seed||11),v=cats.map(()=>25+Math.floor(r()*75)).sort((a,b)=>b-a);return cats.map((c,i)=>`<div style="display:grid;grid-template-columns:170px 1fr 80px;gap:12px;align-items:center;margin:9px 0"><div>${c}</div><div class="bar" style="height:16px"><b style="width:${v[i]}%"></b></div><div>${evl(EV[(i%5)+1].id,'## · ##%')}</div></div>`).join('')}
+function pcYears(a,b){const r=rnd(33),ys=['2020','2021','2022','2023','2024','2025'];return `<svg viewBox="0 0 560 230" class="sl"><line x1="30" y1="190" x2="550" y2="190" stroke="#dadce0"/>${ys.map((y,i)=>{const h1=40+r()*100,h2=h1*(.45+r()*.4);return `<rect x="${52+i*84}" y="${190-h1}" width="30" height="${h1}" fill="#aecbfa"/><rect x="${84+i*84}" y="${190-h2}" width="30" height="${h2}" fill="#1a73e8"/><text x="${84+i*84}" y="208" text-anchor="middle" font-size="12" fill="#5f6368">${y}</text>`}).join('')}<rect x="40" y="6" width="10" height="10" fill="#aecbfa"/><text x="56" y="15" font-size="12">${a}</text><rect x="130" y="6" width="10" height="10" fill="#1a73e8"/><text x="146" y="15" font-size="12">${b}</text></svg>`}
+function pcMap(){const r=rnd(3),cols=['#34a853','#ea4335','#fbbc04','#4285f4'];return `<div class="mapph">${[...Array(22)].map(()=>`<b style="left:${r()*95}%;top:${r()*90}%;background:${cols[Math.floor(r()*4)]}"></b>`).join('')}<div style="position:absolute;bottom:8px;left:10px;font-size:12px;color:#5f6368">Map placeholder · dots = projects, colored by outcome</div></div>`}
+function pChart(c){const [k,title,a,b]=c;let body=k==='hist'?pcHist():k==='split'?pcSplit(a):k==='count'?pcCount(a,hash(title)):k==='years'?pcYears(a,b):pcMap();return `<div class="card"><div class="ch">${title} <span class="r">${evl('E-102','source')}</span></div><div class="cb">${body}</div></div>`}
+
+V.phase=(t,id)=>{const i=Math.max(0,PH.findIndex(p=>p.id===id)),p=PH[i],x=PX[p.id],T0=tw(t),prev=PH[i-1],next=PH[i+1],evs=[...new Set([...p.blk,...p.hlp].map(b=>b[2]))];
+ const rows=PROJ.filter((_,j)=>(j+i)%3===0).slice(0,5);
+ return head([['Portfolio','#/portfolio'],[T0.n,T(t)],['Pipeline',T(t)+'/pipeline'],[p.n]],`${p.n}`,`${T0.n} · phase ${i+1} of ${PH.length}`,`<div class="pnav"><button class="btn" ${prev?`onclick="location.hash='${T(t)}/phase/${prev.id}'"`:'disabled'}>← ${prev?prev.n:'Start'}</button><button class="btn pri" ${next?`onclick="location.hash='${T(t)}/phase/${next.id}'"`:'disabled'}>${next?next.n:'End'} →</button></div>`)+
+ `<div class="stp">${PH.map(q=>`<a href="${T(t)}/phase/${q.id}" class="${q.id===p.id?'on':''}">${q.n}</a>`).join('')}</div>
+ <div class="qbox"><b>Question this phase answers:</b> ${p.q}</div>
+ <div class="ctr">${x.k.map(k=>`<div><div class="k">${k}</div><div class="v">${evl(evs[0],N)}</div></div>`).join('')}</div>
+ <div class="row ${x.ch.length>1?'r11':'r2'}" style="margin-bottom:16px">${x.ch.map(pChart).join('')}${x.ch.length>1?'':`<div class="card"><div class="ch">What we measure here</div><div class="cb" style="padding:4px 16px">${x.m.map(m=>`<div class="li">${m}</div>`).join('')}</div></div>`}</div>
+ <div class="row r11" style="margin-bottom:16px">
+  <div class="card"><div class="ch">What can block a project here</div><div class="cb" style="padding:4px 16px">${p.blk.map(b=>`<div class="li">${tag(b[0])} ${b[1]}<div class="sm">Evidence ${evl(b[2],b[2])}</div></div>`).join('')}</div></div>
+  <div class="card"><div class="ch">What can help</div><div class="cb" style="padding:4px 16px">${p.hlp.map(b=>`<div class="li">${tag(b[0])} ${b[1]}<div class="sm">Evidence ${evl(b[2],b[2])}</div></div>`).join('')}<div class="sm mut" style="padding:10px 0 4px">Observed = seen in documents · Law = from statute · Hypothesis = still being tested</div></div></div></div>
+ <div class="card" style="margin-bottom:16px"><div class="ch">Projects that reached this phase <span class="r"><a href="${T(t)}/projects">All projects →</a></span></div><table><thead><tr><th>ID</th><th>Address</th><th>Type</th><th>Units</th><th>Days here</th><th>What happened</th><th>Evidence</th></tr></thead><tbody>${rows.map((q,j)=>`<tr class="link" onclick="location.hash='${T(t)}/projects/${q.id}'"><td>${q.id}</td><td>${q.addr}</td><td>${q.type}</td><td>${N}</td><td>${N}</td><td>${[chip('Advanced','c-green'),chip('Stalled','c-amber'),chip('Stopped here','c-red')][j%3]}</td><td>${evl(EV[(j+1)%6].id,EV[(j+1)%6].id)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="row r11"><div class="card"><div class="ch">Reasons on the record in this phase</div><div class="cb" style="padding:4px 16px">${[2,3].map((e,j)=>`<div class="li"><b>[Reason code ${j+1}]</b> <span class="sm mut">· ${j?'public concern':'commission decision'}</span><div style="margin-top:6px;padding:8px 10px;background:var(--hl);border-radius:4px">“${EV[e].q}”</div><div class="sm" style="margin-top:4px">${evl(EV[e].id,'View in document →')}</div></div>`).join('')}</div></div>
+ <div class="card"><div class="ch">Data for this phase</div><table><thead><tr><th>Source</th><th>Access</th></tr></thead><tbody>${p.src.map(s=>`<tr><td>${s[0]}<div class="sm mut">${s[2]}</div></td><td>${meter(s[1])}</td></tr>`).join('')}</tbody></table><div class="cb sm mut">Evidence used on this page: ${evs.map(e=>evl(e,e)).join(', ')}</div></div></div>`};
+
+V.compare=t=>{const T0=tw(t),sel=S.cmp.map(id=>PH.find(p=>p.id===id)).filter(Boolean);
+ const rows=[['Projects entering',p=>evl(p.blk[0][2],N)],['Advance rate',p=>`<div>${N}%</div><div class="bar" style="margin-top:4px"><b style="width:${Math.round(p.f*100)}%"></b></div>`],['Median time',p=>N+' d'],['Statutory deadline',p=>N+' d'],['Withdrawn / denied',p=>N+' / '+N],['Top blocker',p=>p.blk[0][1]],['Top helper',p=>p.hlp[0][1]],['Data access',p=>meter(Math.round(p.src.reduce((a,s)=>a+s[1],0)/p.src.length))],['Evidence',p=>[...p.blk,...p.hlp].map(x=>evl(x[2],x[2])).join(', ')]];
+ return head([['Portfolio','#/portfolio'],[T0.n,T(t)],['Compare phases']],'Compare phases',`${T0.n} · side-by-side`,`<button class="btn" onclick="location.hash='${T(t)}/pipeline'">← Back to pipeline</button>`)+
+ `<div class="card" style="margin-bottom:16px"><div class="cb" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="mut sm">Phases:</span>${PH.map(p=>`<button class="btn ${S.cmp.includes(p.id)?'pri':''}" data-tog="${p.id}">${p.n}</button>`).join('')}</div></div>
+ ${sel.length<2?'<div class="card cb">Select at least two phases above.</div>':`<div class="card"><table class="cmp"><thead><tr><th></th>${sel.map(p=>`<th>${p.n}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td>${sel.map(p=>`<td>${r[1](p)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+ <div class="row r11" style="margin-top:16px"><div class="card"><div class="ch">Advance rate</div><div class="cb">${sel.map(p=>`<div style="margin:10px 0"><div class="sm">${p.n}</div><div class="bar" style="height:14px"><b style="width:${Math.round(p.f*100)}%"></b></div></div>`).join('')}</div></div>
+ <div class="card"><div class="ch">Median time vs. legal deadline</div><div class="cb">${sel.map((p,i)=>{const w=30+((hash(p.id)%50));return `<div style="margin:10px 0"><div class="sm">${p.n}</div><div class="bar" style="height:14px;position:relative"><b style="width:${w}%;background:${w>60?'#d93025':'#1a73e8'}"></b><span style="position:absolute;left:55%;top:-2px;bottom:-2px;width:2px;background:#202124"></span></div></div>`}).join('')}<div class="sm mut">Black line = deadline. Bars past it turn red.</div></div></div></div>`}`};
+
+V.projects=(t,pid)=>{if(pid)return projectDetail(t,pid);const T0=tw(t),f=S.pf;
+ let rows=PROJ.filter(p=>(f.type==='All'||p.type===f.type)&&(f.out==='All'||p.out===f.out)&&(!f.q||(p.addr+p.id).toLowerCase().includes(f.q.toLowerCase())));rows.sort((a,b)=>String(a[f.sort]).localeCompare(String(b[f.sort]))*f.dir);
+ const th=(k,l)=>`<th class="s" data-sort="${k}">${l}${f.sort===k?(f.dir>0?' ▲':' ▼'):''}</th>`;
+ return head([['Portfolio','#/portfolio'],[T0.n,T(t)],['Projects']],'Projects',`${T0.n} · ${rows.length} of ${PROJ.length} shown`,`<button class="btn">Export CSV</button>`)+
+ `<div class="card"><div class="ctl"><label>Search <input id="pq" value="${f.q}" placeholder="Address or ID" class="sel" style="width:200px"></label><label>Type <select class="sel" id="pt">${['All','Multifamily','ADU','Lot split','Single-family','Mixed use'].map(x=>`<option ${f.type===x?'selected':''}>${x}</option>`).join('')}</select></label><label>Outcome <select class="sel" id="po">${['All','Approved','Denied','Withdrawn','Open'].map(x=>`<option ${f.out===x?'selected':''}>${x}</option>`).join('')}</select></label></div>
+ <table><thead><tr>${th('id','ID')}${th('addr','Address')}${th('type','Type')}<th>Units</th>${th('stage','Stage reached')}${th('out','Outcome')}<th>Days open</th><th>Evidence</th></tr></thead><tbody>${rows.map(p=>`<tr class="link" onclick="location.hash='${T(t)}/projects/${p.id}'"><td>${p.id}</td><td>${p.addr}</td><td>${p.type}</td><td>${N}</td><td>${p.stage}</td><td>${chip(p.out,OUTC[p.out])}</td><td>${N}</td><td>${p.docs} documents</td></tr>`).join('')}</tbody></table></div>`};
+
+function projectDetail(t,pid){const p=PROJ.find(x=>x.id===pid)||PROJ[0],T0=tw(t),steps=['Filed','Reviews','Hearing','Decision','Appeal','Permit','Built'],reached=steps.indexOf(p.stage==='Hearing'?'Hearing':p.stage)+(p.stage==='Hearing'?0:0);const ri=p.stage==='Permit'?5:p.stage==='Built'?6:p.stage==='Hearing'?2:3;
+ return head([['Portfolio','#/portfolio'],[T0.n,T(t)],['Projects',T(t)+'/projects'],[p.id]],`${p.addr}`,`${p.type} · ${N} units · ${chip(p.out,OUTC[p.out])}`,`<button class="btn" onclick="history.back()">← Back</button>`)+
+ `<div class="card" style="margin-bottom:16px"><div class="ch">Timeline</div><div class="cb"><div class="tlv">${steps.map((s,i)=>`<div class="${i<ri?'d':i===ri?(p.out==='Denied'||p.out==='Withdrawn'?'x':'d'):''}"><i></i>${s}</div>`).join('')}</div></div></div>
+ <div class="row r2"><div class="card"><div class="ch">Events</div><table><thead><tr><th>Date</th><th>Board</th><th>Event</th><th>Result</th><th>Days since prior</th><th>Evidence</th></tr></thead><tbody>
+ ${['Application filed','Reviews completed','Hearing opened','Hearing continued','Decision'].map((e,i)=>`<tr><td>[date]</td><td>[Board]</td><td>${e}</td><td>${i===4?chip(p.out,OUTC[p.out]):'—'}</td><td>${N}</td><td>${evl(EV[(i+1)%6].id,EV[(i+1)%6].id)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="card"><div class="ch">Reasons on the record</div><div class="cb"><div class="li"><b>[Reason code]</b><div class="sm mut">Commission decision</div><div style="margin-top:6px;padding:8px 10px;background:var(--hl);border-radius:4px">“${EV[2].q}”</div><div class="sm" style="margin-top:4px">${evl('E-103','View in document →')}</div></div><div class="li"><b>[Concern code]</b><div class="sm mut">Raised by the public</div><div class="sm" style="margin-top:4px">${evl('E-102','View in document →')}</div></div></div></div></div>`}
+
+V.analysis=(t,tool)=>{tool=tool||S.tool;S.tool=tool;const T0=tw(t),tools=[['reasons','Reasons explorer'],['duration','Time in phase'],['rules','Rules vs. outcomes'],['forecast','Forecast scenarios'],['towns','Town comparison']];
+ return head([['Portfolio','#/portfolio'],[T0.n,T(t)],['Analysis']],'Analysis tools',`${T0.n} · explore the data behind the findings`,`<button class="btn">Save view</button>`)+
+ `<div class="tools"><div class="card tl">${tools.map(x=>`<a href="${T(t)}/analysis/${x[0]}" class="${tool===x[0]?'on':''}">${x[1]}</a>`).join('')}</div><div class="card" id="tool">${TOOL[tool](t)}</div></div>`};
+
+const TOOL={};
+TOOL.reasons=t=>{const f=S.tf,R=['[Reason 1]','[Reason 2]','[Reason 3]','[Reason 4]','[Reason 5]','[Reason 6]','[Reason 7]'],r=rnd(hash(f.src+f.board+f.phase)),vals=R.map(()=>20+Math.floor(r()*80)).sort((a,b)=>b-a);
+ return `<div class="ch">Reasons explorer <span class="r">Each bar opens the quotes behind it</span></div><div class="ctl"><label>Source <span class="seg" id="srcSeg">${['Commission','Public','Staff'].map(x=>`<button class="${f.src===x?'on':''}" data-f="src:${x}">${x}</button>`).join('')}</span></label><label>Board <select class="sel" data-fs="board">${['All boards','Planning & Zoning','Appeals board','Wetlands'].map(x=>`<option ${f.board===x?'selected':''}>${x}</option>`).join('')}</select></label><label>Phase <select class="sel" data-fs="phase">${['All phases',...PH.map(p=>p.n)].map(x=>`<option ${f.phase===x?'selected':''}>${x}</option>`).join('')}</select></label></div>
+ <div class="cb">${R.map((x,i)=>`<div style="display:grid;grid-template-columns:160px 1fr 70px;gap:12px;align-items:center;margin:9px 0"><div>${x}</div><div class="bar" style="height:16px"><b style="width:${vals[i]}%"></b></div><div>${evl(EV[(i%3)+1].id,'## of ##')}</div></div>`).join('')}<div class="sm mut" style="margin-top:12px">Showing ${f.src.toLowerCase()} reasons · ${f.board.toLowerCase()} · ${f.phase.toLowerCase()}. Bars need at least ## projects to show a percentage.</div></div>`};
+TOOL.duration=t=>{const r=rnd(7),b=[...Array(18)].map((_,i)=>Math.max(4,Math.round(90*Math.exp(-Math.pow((i-6)/4.6,2))+r()*14)));
+ return `<div class="ch">Time in phase <span class="r">Distribution of days per project</span></div><div class="ctl"><label>Phase <select class="sel">${PH.slice(2,8).map(p=>`<option>${p.n}</option>`).join('')}</select></label><label><input type="checkbox" checked> Show legal deadline</label></div><div class="cb"><svg viewBox="0 0 640 260" class="sl"><line x1="40" y1="220" x2="620" y2="220" stroke="#dadce0"/>${b.map((h,i)=>`<rect x="${52+i*31}" y="${220-h*1.9}" width="26" height="${h*1.9}" fill="${i>10?'#f28b82':'#4285f4'}"/>`).join('')}<line x1="${52+10.6*31}" y1="20" x2="${52+10.6*31}" y2="220" stroke="#202124" stroke-dasharray="4 3"/><text x="${52+10.6*31+6}" y="34" font-size="12">legal deadline</text><text x="330" y="246" text-anchor="middle" font-size="12" fill="#5f6368">days in phase</text><text x="10" y="120" font-size="12" fill="#5f6368" transform="rotate(-90 10 120)" text-anchor="middle">projects</text></svg><div class="sm mut">Red bars: projects past the deadline (${evl('E-102','## projects')}).</div></div>`};
+TOOL.rules=t=>{const cats=['Allowed outright','Special permit','Variance needed','Zone change'],r=rnd(21);
+ return `<div class="ch">Rules vs. outcomes <span class="r">How the zoning route changes the result</span></div><div class="cb">${cats.map((c,i)=>{const a=30+Math.floor(r()*50),d=Math.floor(r()*(100-a)*.6),w=100-a-d;return `<div style="margin:16px 0"><div style="display:flex;justify-content:space-between"><span>${c}</span><span class="sm">n = ${evl('E-103')}</span></div><div style="display:flex;height:22px;border-radius:3px;overflow:hidden;margin-top:4px"><div style="width:${a}%;background:#34a853"></div><div style="width:${d}%;background:#ea4335"></div><div style="width:${w}%;background:#fbbc04"></div></div></div>`}).join('')}<div class="sm" style="display:flex;gap:16px;margin-top:8px"><span><b style="color:#34a853">■</b> Approved</span><span><b style="color:#ea4335">■</b> Denied</span><span><b style="color:#fbbc04">■</b> Withdrawn</span></div></div>`};
+TOOL.forecast=t=>{const f=S.fc,mid=30+f.a*.25+f.b*.25+f.c*18;
+ return `<div class="ch">Forecast scenarios <span class="r">Same simulation, one change at a time</span></div><div class="row r11" style="padding:16px;gap:24px"><div>
+ <div style="margin:6px 0 18px"><div class="sm">Approved projects that pull permits on time</div><input type="range" min="0" max="100" value="${f.a}" data-fc="a"></div>
+ <div style="margin:6px 0 18px"><div class="sm">Projects stuck in hearing that get decided</div><input type="range" min="0" max="100" value="${f.b}" data-fc="b"></div>
+ <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-fc="c" ${f.c?'checked':''}> Rule change: [e.g. allow ADUs without special permit]</label></div>
+ <div><div class="sm mut">Projected growth score range</div><div style="position:relative;height:34px;background:#edeff1;border-radius:4px;margin-top:10px"><div id="band" style="position:absolute;left:${mid-14}%;width:28%;top:0;bottom:0;background:#aecbfa;border-radius:4px"></div><div style="position:absolute;left:${mid}%;top:-4px;bottom:-4px;width:3px;background:#1a73e8"></div><div style="position:absolute;left:55%;top:-8px;bottom:-8px;width:2px;background:#202124"></div></div><div class="sm mut" style="display:flex;justify-content:space-between;margin-top:4px"><span>penalty</span><span>cutoff</span><span>bonus</span></div><div style="font-size:28px;margin-top:14px">${N}%</div><div class="sm mut">chance of a bonus at the next HUD run · ${evl('E-101','model inputs')}</div></div></div>`};
+TOOL.towns=t=>{const r=rnd(5);return `<div class="ch">Town comparison <span class="r">Where each town loses the most projects</span></div><div class="cb" style="padding:0;overflow:auto"><table class="hm"><thead><tr><th>Town</th>${PH.slice(2).map(p=>`<th style="text-align:center">${p.n}</th>`).join('')}</tr></thead><tbody>${TOWNS.map(x=>`<tr><td>${x.n}</td>${PH.slice(2).map(()=>{const v=r();return `<td class="c" style="background:rgba(26,115,232,${(.08+v*.8).toFixed(2)});color:${v>.5?'#fff':'#202124'}">${N}</td>`}).join('')}</tr>`).join('')}</tbody></table></div><div class="cb sm mut">Darker = larger share of projects lost in that phase.</div>`};
+
+V.evidence=(t,id)=>{const e=EV.find(x=>x.id===(id||S.ev))||EV[1];S.ev=e.id;
+ return head([['Evidence']],'Evidence',`Every number in the tracker links to a source like this`,`<button class="btn">Copy citation</button><button class="btn pri">Open original ↗</button>`)+
+ `<div class="evw"><div class="card cl"><div class="ch">Claims</div>${EV.map(x=>`<a href="#/evidence/${x.id}" class="${x.id===e.id?'on':''}"><b>${x.id}</b> · ${x.kind}<div class="sm mut">${x.claim}</div></a>`).join('')}</div>
+ <div class="card" style="display:flex;flex-direction:column"><div class="vbar"><b>${e.t}</b> · ${e.b} · [date]<span style="margin-left:auto">Page ${e.pg}</span><button class="btn" style="height:28px">−</button><button class="btn" style="height:28px">+</button></div>
+ <div class="viewer" style="flex:1;overflow:auto"><div class="paper"><div class="sk h"></div><div class="sk" style="width:35%"></div><div style="height:14px"></div>${[90,100,95,60].map(w=>`<div class="sk" style="width:${w}%"></div>`).join('')}<div style="height:10px"></div><div class="sk h" style="width:40%"></div>${[100,92,98].map(w=>`<div class="sk" style="width:${w}%"></div>`).join('')}
+ <div class="hlbox"><span class="ln" style="left:-34px">¶ ##</span><mark>${e.q}</mark></div>${[96,100,88,100,70].map(w=>`<div class="sk" style="width:${w}%"></div>`).join('')}<div style="height:10px"></div>${[100,94,100,60].map(w=>`<div class="sk" style="width:${w}%"></div>`).join('')}</div></div></div>
+ <div class="card"><div class="ch">Details</div><div class="cb"><div class="sm mut">Claim</div><div style="margin-bottom:14px">${e.claim}</div>
+ <div class="sm mut">Quote check</div><div style="margin-bottom:14px">${chip('Exact match','c-green')} <span class="sm mut">found word for word in the document text</span></div>
+ <div class="sm mut">Source</div><div style="margin-bottom:14px">${e.t}<br>${e.b}<br>[date] · ${e.pg}</div>
+ <div class="sm mut">File</div><div style="margin-bottom:14px" class="sm">Retrieved [date]<br>SHA-256 ############<br><a href="javascript:void 0">Original link ↗</a></div>
+ <div class="sm mut">Used in</div><div class="sm"><a href="${T(S.town)}/pipeline">Pipeline · [Phase]</a><br><a href="${T(S.town)}/projects/P-001">Project P-001</a><br><a href="${T(S.town)}/analysis/reasons">Reasons explorer</a></div></div></div></div>`};
+
+V.sources=()=>head([['Data coverage']],'Data coverage','Which data exists for each town, and how easy it is to get',`<button class="btn">Export</button>`)+
+ `<div class="card"><table><thead><tr><th>Data type</th>${TOWNS.map(x=>`<th style="text-align:center">${x.n}</th>`).join('')}<th>Same format across towns?</th></tr></thead><tbody>${[['Meeting minutes','Same content, different layouts'],['Legal notices','Very similar'],['Permit portal','Same within a vendor'],['Meeting video','Different hosts'],['Court records','Same system'],['Parcel records','Same layer'],['Permit counts','Identical']].map((r,i)=>`<tr><td>${r[0]}</td>${TOWNS.map((x,j)=>`<td style="text-align:center">${meter(1+((i*2+j*3)%5))}</td>`).join('')}<td>${r[1]}</td></tr>`).join('')}</tbody></table></div>`;
+
+/* ---------- shell ---------- */
+function nav(page,arg){const t=S.town,L=(h,ic,l,on)=>`<a href="${h}" class="${on?'on':''}"><svg viewBox="0 0 24 24"><path d="${IC[ic]}"/></svg>${l}</a>`;
+ return `<div class="grp">Overview</div>${L('#/portfolio','dash','Portfolio',page==='portfolio')}<div class="grp">${tw(t).n}</div>${L(T(t),'city','Town overview',page==='overview')}${L(T(t)+'/pipeline','tl','Pipeline',page==='pipeline')}${PH.map(p=>`<a class="s ${page==='phase'&&arg===p.id?'on':''}" href="${T(t)}/phase/${p.id}"><i></i>${p.n}</a>`).join('')}${L(T(t)+'/compare','cmp','Compare phases',page==='compare')}${L(T(t)+'/projects','tbl','Projects',page==='projects')}${L(T(t)+'/analysis','an','Analysis tools',page==='analysis')}<div class="grp">Reference</div>${L('#/evidence','doc','Evidence',page==='evidence')}${L('#/sources','db','Data coverage',page==='sources')}`}
+function render(){const p=(location.hash.replace(/^#\/?/,'')||'portfolio').split('/');let page,a,b;
+ if(p[0]==='town'){S.town=tw(p[1])?p[1]:'a';page=p[2]||'overview';a=p[3]}else{page=p[0];a=p[1]}
+ if(!V[page])page='portfolio';
+ const sel=document.getElementById('townSel');sel.innerHTML=TOWNS.map(x=>`<option value="${x.id}" ${x.id===S.town?'selected':''}>${x.n}</option>`).join('');
+ document.getElementById('nav').innerHTML=nav(page,a);
+ const m=document.getElementById('main');m.innerHTML=V[page](S.town,a);m.scrollTop=0;bind()}
+function bind(){const q=(s,f)=>document.querySelectorAll(s).forEach(f),m=document.getElementById('main');
+ q('[data-ph]',e=>e.onclick=()=>{S.sel=e.dataset.ph;S.tab='sum';keep(()=>render())});
+ q('[data-tab]',e=>e.onclick=()=>{S.tab=e.dataset.tab;keep(()=>render())});
+ q('[data-cmp]',e=>e.onchange=()=>{const id=e.dataset.cmp;S.cmp=e.checked?[...S.cmp,id]:S.cmp.filter(x=>x!==id);keep(()=>render())});
+ q('[data-tog]',e=>e.onclick=()=>{const id=e.dataset.tog;S.cmp=S.cmp.includes(id)?S.cmp.filter(x=>x!==id):[...S.cmp,id];keep(()=>render())});
+ q('[data-sort]',e=>e.onclick=()=>{const k=e.dataset.sort;S.pf.dir=S.pf.sort===k?-S.pf.dir:1;S.pf.sort=k;keep(()=>render())});
+ const pq=document.getElementById('pq');if(pq)pq.oninput=()=>{S.pf.q=pq.value;const pos=pq.selectionStart;keep(()=>{render();const n=document.getElementById('pq');n.focus();n.setSelectionRange(pos,pos)})};
+ [['pt','type'],['po','out']].forEach(([id,k])=>{const e=document.getElementById(id);if(e)e.onchange=()=>{S.pf[k]=e.value;keep(()=>render())}});
+ q('[data-f]',e=>e.onclick=()=>{const[k,v]=e.dataset.f.split(':');S.tf[k]=v;keep(()=>render())});
+ q('[data-fs]',e=>e.onchange=()=>{S.tf[e.dataset.fs]=e.value;keep(()=>render())});
+ q('[data-fc]',e=>e.oninput=()=>{const k=e.dataset.fc;S.fc[k]=e.type==='checkbox'?(e.checked?1:0):+e.value;const t=document.getElementById('tool');t.innerHTML=TOOL.forecast(S.town);bind()});
+ q('#unitSeg button',e=>e.onclick=()=>{q('#unitSeg button',x=>x.classList.remove('on'));e.classList.add('on')});
+ document.getElementById('townSel').onchange=e=>{const h=location.hash.split('/');location.hash=h[0]==='#'&&h[1]==='town'?['#','town',e.target.value,...h.slice(3)].join('/'):'#/town/'+e.target.value}}
+function keep(fn){const m=document.getElementById('main'),y=m.scrollTop;fn();m.scrollTop=y}
+window.addEventListener('hashchange',render);render();
+</script>
+</body>
+</html>

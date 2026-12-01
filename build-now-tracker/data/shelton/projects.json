@@ -1,0 +1,3178 @@
+[
+ {
+  "key": "pzc:czc:2020-01-14:application 4069 david melanson 30 blueberry lane for an in ",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "30 Blueberry Lane",
+  "address": "30 Blueberry Lane",
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-01-14",
+  "decisionDate": "2020-01-14",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00001"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:20-01",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-01",
+  "name": "Application #20-01, Vista Apartments 2.",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 29,
+  "unitsEvidence": "EV-00003",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-01-14",
+  "decisionDate": "2020-01-14",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00002",
+   "E-00003"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:20-02",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-02",
+  "name": "Application #20-02, Meghan Riccio and Dominick Thomas, 30 Fairmont Place, applyi",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 5,
+  "unitsEvidence": "EV-00007",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-01-14",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00004"
+  ],
+  "reasons": [
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00010"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:19-26",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "19-26",
+  "name": "248-260 Howe Avenue",
+  "address": "248-260 Howe Avenue",
+  "type": "Multifamily (5+)",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-01-29",
+  "decisionDate": "2020-02-11",
+  "daysToDecision": 13,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00005",
+   "E-00006"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:19-24",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "19-24",
+  "name": "502 Howe Ave",
+  "address": "502 Howe Ave",
+  "type": "Multifamily (5+)",
+  "units": 56,
+  "unitsEvidence": "EV-00016",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-03-10",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00007",
+   "E-00008"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:20-08",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-08",
+  "name": "Application #20-08, PDD #94.",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 30,
+  "unitsEvidence": "EV-00022",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-04-23",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 3,
+  "continuances": 1,
+  "events": [
+   "E-00009",
+   "E-00010",
+   "E-00011",
+   "E-00012",
+   "E-00013",
+   "E-00014",
+   "E-00015"
+  ],
+  "reasons": [
+   {
+    "code": "Traffic / road safety",
+    "who": "public",
+    "evidence": "EV-00042"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "public",
+    "evidence": "EV-00043"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "public",
+    "evidence": "EV-00044"
+   },
+   {
+    "code": "Neighborhood character",
+    "who": "public",
+    "evidence": "EV-00045"
+   },
+   {
+    "code": "Neighborhood character",
+    "who": "public",
+    "evidence": "EV-00046"
+   },
+   {
+    "code": "Parking",
+    "who": "public",
+    "evidence": "EV-00047"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "public",
+    "evidence": "EV-00047"
+   },
+   {
+    "code": "Neighborhood character",
+    "who": "public",
+    "evidence": "EV-00048"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "public",
+    "evidence": "EV-00049"
+   },
+   {
+    "code": "Neighborhood character",
+    "who": "commission",
+    "evidence": "EV-00050"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:20-09",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-09",
+  "name": "1 Parrot Drive",
+  "address": "1 Parrot Drive",
+  "type": "Multifamily (5+)",
+  "units": 206,
+  "unitsEvidence": "EV-00051",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-04-23",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 3,
+  "continuances": 1,
+  "events": [
+   "E-00016",
+   "E-00017",
+   "E-00018",
+   "E-00019",
+   "E-00020"
+  ],
+  "reasons": [
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00063"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00063"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00064"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00065"
+   },
+   {
+    "code": "Neighborhood character",
+    "who": "commission",
+    "evidence": "EV-00065"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:20-12",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-12",
+  "name": "Application #20-12, Good Guys Development, LLC., at Petremont Lane, for a Planne",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 56,
+  "unitsEvidence": "EV-00066",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-06-10",
+  "decisionDate": "2021-07-13",
+  "daysToDecision": 398,
+  "hearingSessions": 4,
+  "continuances": 2,
+  "events": [
+   "E-00021",
+   "E-00022",
+   "E-00023",
+   "E-00024",
+   "E-00025",
+   "E-00026",
+   "E-00027",
+   "E-00028",
+   "E-00029",
+   "E-00030",
+   "E-00031",
+   "E-00032",
+   "E-00033"
+  ],
+  "reasons": [
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00094"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "public",
+    "evidence": "EV-00095"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00096"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00096"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00097"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:20-14",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-14",
+  "name": "Initiation of Public Hearing Application #20-14 (previously #20-06), A.J. Grasso",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 18,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-06-24",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 3,
+  "continuances": 1,
+  "events": [
+   "E-00034",
+   "E-00035",
+   "E-00036",
+   "E-00037"
+  ],
+  "reasons": [
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00104"
+   },
+   {
+    "code": "Sewer / water capacity",
+    "who": "public",
+    "evidence": "EV-00105"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00106"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:czc:2020-07-15:application 4043 george chiodo 51 applewood dr for an in law",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "51 Applewood Dr.",
+  "address": "51 Applewood Dr.",
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-07-15",
+  "decisionDate": "2020-07-15",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00038"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:20-16",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-16",
+  "name": "Application #20-16. Sound Home Builders, LLC, at the corner of Booth Hill and Mo",
+  "address": null,
+  "type": "Lot split / subdivision",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-08-19",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00043"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:18-26",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "18-26",
+  "name": "The Crossroads-An Active Adult Community",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 15,
+  "unitsEvidence": "EV-00121",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-09-23",
+  "decisionDate": "2020-09-23",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00044"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:19-13",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "19-13",
+  "name": "Huntington Village",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 16,
+  "unitsEvidence": "EV-00125",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-09-23",
+  "decisionDate": "2020-09-23",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00045"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:20-22",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-22",
+  "name": "Riverview Park Royal, 113-123 Canal Street",
+  "address": "113-123 Canal Street",
+  "type": "Multifamily (5+)",
+  "units": 80,
+  "unitsEvidence": "EV-00127",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-10-28",
+  "decisionDate": "2025-06-25",
+  "daysToDecision": 1701,
+  "hearingSessions": 8,
+  "continuances": 3,
+  "events": [
+   "E-00046",
+   "E-00047",
+   "E-00048",
+   "E-00049",
+   "E-00050",
+   "E-00051",
+   "E-00052",
+   "E-00053",
+   "E-00054",
+   "E-00055",
+   "E-00056",
+   "E-00057",
+   "E-00058",
+   "E-00059",
+   "E-00060",
+   "E-00061",
+   "E-00062",
+   "E-00063",
+   "E-00064",
+   "E-00065",
+   "E-00066"
+  ],
+  "reasons": [
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00170"
+   },
+   {
+    "code": "Parking",
+    "who": "public",
+    "evidence": "EV-00171"
+   },
+   {
+    "code": "Density / scale",
+    "who": "public",
+    "evidence": "EV-00171"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00171"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:czc:2020-11-24:application 4608 jose fernandes 47 longmeadow rad for an in ",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "47 Longmeadow Rad.",
+  "address": "47 Longmeadow Rad.",
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-11-24",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00067"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:20-23",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-23",
+  "name": "Daybreak Ridge, 85-97 River Road",
+  "address": "85-97 River Road",
+  "type": "Multifamily (5+)",
+  "units": 36,
+  "unitsEvidence": "EV-00175",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-11-24",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00068",
+   "E-00069"
+  ],
+  "reasons": [
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00181"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00182"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00183"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:20-27",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-27",
+  "name": "1039 Howe Avenue",
+  "address": "1039 Howe Avenue",
+  "type": "Multifamily (5+)",
+  "units": 28,
+  "unitsEvidence": "EV-00184",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2020-12-08",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 1,
+  "events": [
+   "E-00070",
+   "E-00071",
+   "E-00072"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:czc:2021-01-12:application 4608 jose fernandez 47 longmeadow road for an in",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "47 Longmeadow Road",
+  "address": "47 Longmeadow Road",
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-01-12",
+  "decisionDate": "2021-01-12",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00073"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:21-01",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-01",
+  "name": "710 Bridgeport Ave",
+  "address": "710 Bridgeport Ave",
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-01-27",
+  "decisionDate": "2021-01-27",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00074",
+   "E-00075"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:21-02",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-02",
+  "name": "760 - 762 River Rd",
+  "address": "760 - 762 River Rd",
+  "type": "Lot split / subdivision",
+  "units": 2,
+  "unitsEvidence": "EV-00197",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-02-09",
+  "decisionDate": "2021-02-17",
+  "daysToDecision": 8,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00076",
+   "E-00077",
+   "E-00078"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:czc:2021-02-17:coc appl 4561 janice vizzo 6 kathleen rd accessory dwelling ",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "COC Appl. #4561, Janice Vizzo, 6 Kathleen Rd., Accessory Dwelling Unit.",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2021-02-17",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00079"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:czc:2021-03-09:appl 4561 janice vizzo 6 kathleen road for an in law",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "Appl. #4561, Janice Vizzo, 6 Kathleen Road, for an in-law.",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-03-09",
+  "decisionDate": "2021-03-09",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00080"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:21-05",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-05",
+  "name": "Meadow Ridge Estates, 89 Meadow Street",
+  "address": "89 Meadow Street",
+  "type": "Lot split / subdivision",
+  "units": 6,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-03-09",
+  "decisionDate": "2021-04-28",
+  "daysToDecision": 50,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00081",
+   "E-00082",
+   "E-00083",
+   "E-00084",
+   "E-00085"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:21-16",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-16",
+  "name": "Vista Apartments 2, 1039 Howe",
+  "address": "1039 Howe",
+  "type": "Multifamily (5+)",
+  "units": 28,
+  "unitsEvidence": "EV-00222",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2021-06-08",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00089",
+   "E-00090"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:21-17",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-17",
+  "name": "Daybreak Ridge, 85 River Road",
+  "address": "85 River Road",
+  "type": "Multifamily (5+)",
+  "units": 36,
+  "unitsEvidence": "EV-00226",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-07-13",
+  "decisionDate": "2021-09-14",
+  "daysToDecision": 63,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00091",
+   "E-00092",
+   "E-00093",
+   "E-00094",
+   "E-00095",
+   "E-00096",
+   "E-00097"
+  ],
+  "reasons": [
+   {
+    "code": "Emergency services / schools",
+    "who": "commission",
+    "evidence": "EV-00240"
+   }
+  ],
+  "flags": [
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:21-19",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-19",
+  "name": "204 Long Hill Avenue",
+  "address": "204 Long Hill Avenue",
+  "type": "2–4 units",
+  "units": 2,
+  "unitsEvidence": "EV-00241",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-08-10",
+  "decisionDate": "2021-09-08",
+  "daysToDecision": 29,
+  "hearingSessions": 3,
+  "continuances": 0,
+  "events": [
+   "E-00098",
+   "E-00099",
+   "E-00100",
+   "E-00101",
+   "E-00102",
+   "E-00103",
+   "E-00104"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:21-21",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-21",
+  "name": "Vista Apartments 2",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 16,
+  "unitsEvidence": "EV-00253",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-09-14",
+  "decisionDate": "2021-09-29",
+  "daysToDecision": 15,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00105",
+   "E-00106",
+   "E-00107",
+   "E-00108",
+   "E-00109"
+  ],
+  "reasons": [
+   {
+    "code": "Emergency services / schools",
+    "who": "staff",
+    "evidence": "EV-00263"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:19-01",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "19-01",
+  "name": "Brookview Heights",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2021-10-12",
+  "decisionDate": "2021-12-14",
+  "daysToDecision": 63,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00110",
+   "E-00111",
+   "E-00112",
+   "E-00113",
+   "E-00114"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes",
+   "final plans for an earlier approval, not a new project"
+  ]
+ },
+ {
+  "key": "pzc:21-24",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-24",
+  "name": "7 Ivy Brook Road",
+  "address": "7 Ivy Brook Road",
+  "type": "Multifamily (5+)",
+  "units": 63,
+  "unitsEvidence": "EV-00273",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2021-11-09",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 4,
+  "continuances": 1,
+  "events": [
+   "E-00115",
+   "E-00116",
+   "E-00117",
+   "E-00118",
+   "E-00119",
+   "E-00120",
+   "E-00121",
+   "E-00122"
+  ],
+  "reasons": [
+   {
+    "code": "Traffic / road safety",
+    "who": "public",
+    "evidence": "EV-00287"
+   },
+   {
+    "code": "Parking",
+    "who": "staff",
+    "evidence": "EV-00288"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "staff",
+    "evidence": "EV-00288"
+   },
+   {
+    "code": "Parking",
+    "who": "staff",
+    "evidence": "EV-00289"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "staff",
+    "evidence": "EV-00289"
+   },
+   {
+    "code": "Drainage / stormwater",
+    "who": "staff",
+    "evidence": "EV-00289"
+   },
+   {
+    "code": "Sewer / water capacity",
+    "who": "staff",
+    "evidence": "EV-00289"
+   },
+   {
+    "code": "Sewer / water capacity",
+    "who": "staff",
+    "evidence": "EV-00290"
+   },
+   {
+    "code": "Emergency services / schools",
+    "who": "staff",
+    "evidence": "EV-00290"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:21-28",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-28",
+  "name": "Chromium Commons, 113 Canal Street",
+  "address": "113 Canal Street",
+  "type": "Multifamily (5+)",
+  "units": 30,
+  "unitsEvidence": "EV-00291",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-01-11",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 5,
+  "continuances": 1,
+  "events": [
+   "E-00123",
+   "E-00124",
+   "E-00125",
+   "E-00126",
+   "E-00127",
+   "E-00128",
+   "E-00129",
+   "E-00130",
+   "E-00131",
+   "E-00132",
+   "E-00133",
+   "E-00134"
+  ],
+  "reasons": [
+   {
+    "code": "Parking",
+    "who": "staff",
+    "evidence": "EV-00311"
+   },
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00312"
+   },
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00313"
+   },
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00314"
+   },
+   {
+    "code": "Parking",
+    "who": "public",
+    "evidence": "EV-00315"
+   },
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00316"
+   },
+   {
+    "code": "Parking",
+    "who": "public",
+    "evidence": "EV-00317"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:22-01",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-01",
+  "name": "475 - 501 Howe Avenue",
+  "address": "475 - 501 Howe Avenue",
+  "type": "Multifamily (5+)",
+  "units": 6,
+  "unitsEvidence": "EV-00318",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-02-08",
+  "decisionDate": "2022-03-08",
+  "daysToDecision": 28,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00135",
+   "E-00136",
+   "E-00137",
+   "E-00138",
+   "E-00139",
+   "E-00140"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:22-06",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-06",
+  "name": "Appl. #22-06, PDD #101, Good Guys Development LLC., at Petremont Lane and 275 Co",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 100,
+  "unitsEvidence": "EV-00331",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-04-12",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00141",
+   "E-00142",
+   "E-00143",
+   "E-00144",
+   "E-00145",
+   "E-00146"
+  ],
+  "reasons": [
+   {
+    "code": "Parking",
+    "who": "public",
+    "evidence": "EV-00344"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00344"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected",
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:22-08",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-08",
+  "name": "303 Old Bridgeport Avenue",
+  "address": "303 Old Bridgeport Avenue",
+  "type": "Multifamily (5+)",
+  "units": 30,
+  "unitsEvidence": "EV-00345",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-04-12",
+  "decisionDate": "2022-08-09",
+  "daysToDecision": 119,
+  "hearingSessions": 4,
+  "continuances": 1,
+  "events": [
+   "E-00147",
+   "E-00148",
+   "E-00149",
+   "E-00150",
+   "E-00151",
+   "E-00152",
+   "E-00153",
+   "E-00154",
+   "E-00155",
+   "E-00156"
+  ],
+  "reasons": [],
+  "flags": [
+   "modification of an earlier approval"
+  ],
+  "links": [
+   "iwc:22-05"
+  ]
+ },
+ {
+  "key": "pzc:czc:2022-05-10:set public hearing date for determination and action as to w",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "opt out",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-05-10",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00157"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:22-12",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-12",
+  "name": "50 Armstrong Road",
+  "address": "50 Armstrong Road",
+  "type": "Lot split / subdivision",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-05-10",
+  "decisionDate": "2023-07-26",
+  "daysToDecision": 442,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00158",
+   "E-00159",
+   "E-00160",
+   "E-00161",
+   "E-00162",
+   "E-00163",
+   "E-00164",
+   "E-00165"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:22-16",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-16",
+  "name": "390-402 Long Hill Avenue",
+  "address": "390-402 Long Hill Avenue",
+  "type": "Lot split / subdivision",
+  "units": 9,
+  "unitsEvidence": "EV-00376",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-06-14",
+  "decisionDate": "2022-08-09",
+  "daysToDecision": 56,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00166",
+   "E-00167",
+   "E-00168",
+   "E-00169",
+   "E-00170",
+   "E-00171",
+   "E-00172",
+   "E-00173"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:22-13",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-13",
+  "name": "0 & 435 River Road",
+  "address": "0 & 435 River Road",
+  "type": "Multifamily (5+)",
+  "units": 152,
+  "unitsEvidence": "EV-00388",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-06-14",
+  "decisionDate": "2023-07-26",
+  "daysToDecision": 407,
+  "hearingSessions": 7,
+  "continuances": 2,
+  "events": [
+   "E-00174",
+   "E-00175",
+   "E-00176",
+   "E-00177",
+   "E-00178",
+   "E-00179",
+   "E-00180",
+   "E-00181",
+   "E-00182",
+   "E-00183",
+   "E-00184"
+  ],
+  "reasons": [
+   {
+    "code": "Traffic / road safety",
+    "who": "public",
+    "evidence": "EV-00408"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00409"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00409"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "commission",
+    "evidence": "EV-00409"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:22-14",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-14",
+  "name": "301 Old Bridgeport Avenue",
+  "address": "301 Old Bridgeport Avenue",
+  "type": "Multifamily (5+)",
+  "units": 43,
+  "unitsEvidence": "EV-00410",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-06-14",
+  "decisionDate": "2023-06-21",
+  "daysToDecision": 372,
+  "hearingSessions": 6,
+  "continuances": 3,
+  "events": [
+   "E-00185",
+   "E-00186",
+   "E-00187",
+   "E-00188",
+   "E-00189",
+   "E-00190",
+   "E-00191",
+   "E-00192",
+   "E-00193",
+   "E-00194",
+   "E-00195",
+   "E-00196",
+   "E-00197"
+  ],
+  "reasons": [
+   {
+    "code": "Density / scale",
+    "who": "public",
+    "evidence": "EV-00436"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00437"
+   }
+  ],
+  "flags": [],
+  "links": [
+   "iwc:22-06"
+  ]
+ },
+ {
+  "key": "pzc:22-15",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-15",
+  "name": "60-74 Todd Road",
+  "address": "60-74 Todd Road",
+  "type": "Multifamily (5+)",
+  "units": 94,
+  "unitsEvidence": "EV-00438",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-06-14",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 5,
+  "continuances": 0,
+  "events": [
+   "E-00198",
+   "E-00199",
+   "E-00200",
+   "E-00201",
+   "E-00202",
+   "E-00203",
+   "E-00204",
+   "E-00205",
+   "E-00206"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:22-17",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-17",
+  "name": "1055 Bridgeport Avenue",
+  "address": "1055 Bridgeport Avenue",
+  "type": "Multifamily (5+)",
+  "units": 62,
+  "unitsEvidence": "EV-00452",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-06-14",
+  "decisionDate": "2023-06-14",
+  "daysToDecision": 365,
+  "hearingSessions": 4,
+  "continuances": 2,
+  "events": [
+   "E-00207",
+   "E-00208",
+   "E-00209",
+   "E-00210",
+   "E-00211",
+   "E-00212",
+   "E-00213",
+   "E-00214",
+   "E-00215",
+   "E-00216"
+  ],
+  "reasons": [
+   {
+    "code": "Density / scale",
+    "who": "public",
+    "evidence": "EV-00470"
+   },
+   {
+    "code": "Affordable housing",
+    "who": "commission",
+    "evidence": "EV-00471"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:22-25",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-25",
+  "name": "Cedar Village at the Locks, 281 Canal Street",
+  "address": "281 Canal Street",
+  "type": "Multifamily (5+)",
+  "units": 129,
+  "unitsEvidence": "EV-00472",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2022-10-11",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 5,
+  "continuances": 2,
+  "events": [
+   "E-00217",
+   "E-00218",
+   "E-00219",
+   "E-00220",
+   "E-00221",
+   "E-00222",
+   "E-00223",
+   "E-00224"
+  ],
+  "reasons": [
+   {
+    "code": "Parking",
+    "who": "public",
+    "evidence": "EV-00490"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected",
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:22-26",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-26",
+  "name": "2 Mohawk Drive",
+  "address": "2 Mohawk Drive",
+  "type": "Multifamily (5+)",
+  "units": 40,
+  "unitsEvidence": "EV-00491",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-11-09",
+  "decisionDate": "2025-07-09",
+  "daysToDecision": 973,
+  "hearingSessions": 5,
+  "continuances": 1,
+  "events": [
+   "E-00225",
+   "E-00226",
+   "E-00227",
+   "E-00228",
+   "E-00229",
+   "E-00230",
+   "E-00231",
+   "E-00232",
+   "E-00233",
+   "E-00234"
+  ],
+  "reasons": [
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00512"
+   },
+   {
+    "code": "Emergency services / schools",
+    "who": "commission",
+    "evidence": "EV-00513"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:22-28",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "22-28",
+  "name": "704, 712, 722 & 726 River Road",
+  "address": "704, 712, 722 & 726 River Road",
+  "type": "Multifamily (5+)",
+  "units": 125,
+  "unitsEvidence": "EV-00514",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2022-11-09",
+  "decisionDate": "2024-03-27",
+  "daysToDecision": 504,
+  "hearingSessions": 7,
+  "continuances": 4,
+  "events": [
+   "E-00235",
+   "E-00236",
+   "E-00237",
+   "E-00238",
+   "E-00239",
+   "E-00240",
+   "E-00241",
+   "E-00242",
+   "E-00243",
+   "E-00244",
+   "E-00245",
+   "E-00246",
+   "E-00247"
+  ],
+  "reasons": [
+   {
+    "code": "Parking",
+    "who": "public",
+    "evidence": "EV-00543"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "zba:0323-02",
+  "board": "Zoning Board of Appeals",
+  "appNumber": "0323-02",
+  "name": "#0323-02 36 Birchbank Road, Charles Sullivan of 36 Birchbank Road, for a varianc",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2023-03-21",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00438"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:czc:2023-04-12:jennifer lauren van bomel at 21 providence avenue for an in ",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "21 Providence Avenue",
+  "address": "21 Providence Avenue",
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2023-04-12",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00248"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:23-08",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-08",
+  "name": "390 Shelton Avenue, 390 Shelton Avenue",
+  "address": "390 Shelton Avenue",
+  "type": "Multifamily (5+)",
+  "units": 16,
+  "unitsEvidence": "EV-00547",
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2023-04-12",
+  "decisionDate": "2024-04-10",
+  "daysToDecision": 364,
+  "hearingSessions": 2,
+  "continuances": 2,
+  "events": [
+   "E-00249",
+   "E-00250",
+   "E-00251",
+   "E-00252"
+  ],
+  "reasons": [
+   {
+    "code": "Wetlands / environment",
+    "who": "commission",
+    "evidence": "EV-00558"
+   },
+   {
+    "code": "Drainage / stormwater",
+    "who": "commission",
+    "evidence": "EV-00558"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00559"
+   }
+  ],
+  "flags": [],
+  "links": [
+   "iwc:22-12"
+  ]
+ },
+ {
+  "key": "pzc:23-09",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-09",
+  "name": "161 Coram Avenue",
+  "address": "161 Coram Avenue",
+  "type": "2–4 units",
+  "units": 2,
+  "unitsEvidence": "EV-00560",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2023-05-10",
+  "decisionDate": "2023-05-24",
+  "daysToDecision": 14,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00253",
+   "E-00254",
+   "E-00255"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:23-13",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-13",
+  "name": "Fountain Square, 745-795 Bridgeport Avenue",
+  "address": "745-795 Bridgeport Avenue",
+  "type": "Multifamily (5+)",
+  "units": 145,
+  "unitsEvidence": "EV-00567",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2023-08-09",
+  "decisionDate": "2025-06-25",
+  "daysToDecision": 686,
+  "hearingSessions": 3,
+  "continuances": 0,
+  "events": [
+   "E-00256",
+   "E-00257",
+   "E-00258",
+   "E-00259",
+   "E-00260",
+   "E-00261",
+   "E-00262",
+   "E-00263"
+  ],
+  "reasons": [
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00582"
+   },
+   {
+    "code": "Drainage / stormwater",
+    "who": "public",
+    "evidence": "EV-00582"
+   }
+  ],
+  "flags": [
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:23-14",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-14",
+  "name": "Daybreak Ridge, 84 River Road",
+  "address": "84 River Road",
+  "type": "Multifamily (5+)",
+  "units": 64,
+  "unitsEvidence": "EV-00583",
+  "affordableNote": null,
+  "outcome": "Denied",
+  "firstDate": "2023-08-09",
+  "decisionDate": "2024-01-31",
+  "daysToDecision": 175,
+  "hearingSessions": 4,
+  "continuances": 1,
+  "events": [
+   "E-00264",
+   "E-00265",
+   "E-00266",
+   "E-00267",
+   "E-00268",
+   "E-00269",
+   "E-00270"
+  ],
+  "reasons": [
+   {
+    "code": "Affordable housing",
+    "who": "public",
+    "evidence": "EV-00598"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00599"
+   },
+   {
+    "code": "Drainage / stormwater",
+    "who": "commission",
+    "evidence": "EV-00599"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00600"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00600"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00601"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00601"
+   }
+  ],
+  "flags": [
+   "final plans for an earlier approval, not a new project"
+  ]
+ },
+ {
+  "key": "pzc:czc:2023-09-13:lucien dimeo 36 birchbank road for an in law",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "Lucien DiMeo, 36 Birchbank Road for an in-law.",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2023-09-13",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00271"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:23-15",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-15",
+  "name": "740 River Road",
+  "address": "740 River Road",
+  "type": "Multifamily (5+)",
+  "units": 51,
+  "unitsEvidence": "EV-00603",
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2023-09-13",
+  "decisionDate": "2024-03-13",
+  "daysToDecision": 182,
+  "hearingSessions": 3,
+  "continuances": 3,
+  "events": [
+   "E-00272",
+   "E-00273",
+   "E-00274",
+   "E-00275",
+   "E-00276",
+   "E-00277",
+   "E-00278"
+  ],
+  "reasons": [
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00618"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00619"
+   }
+  ],
+  "flags": [],
+  "links": [
+   "iwc:22-03"
+  ]
+ },
+ {
+  "key": "pzc:23-17",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-17",
+  "name": "0 & 453 River Road and portions of 253 & 257 Coram Road",
+  "address": "0 & 453 River Road and portions of 253 & 257 Coram Road",
+  "type": "Multifamily (5+)",
+  "units": 152,
+  "unitsEvidence": "EV-00620",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2023-09-13",
+  "decisionDate": "2023-10-25",
+  "daysToDecision": 42,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00279",
+   "E-00280",
+   "E-00281",
+   "E-00282",
+   "E-00283"
+  ],
+  "reasons": [
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00631"
+   },
+   {
+    "code": "Density / scale",
+    "who": "public",
+    "evidence": "EV-00632"
+   }
+  ],
+  "flags": [
+   "final plans for an earlier approval, not a new project"
+  ]
+ },
+ {
+  "key": "pzc:23-21",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-21",
+  "name": "Langanke's Landing, 1055 Bridgeport Avenue",
+  "address": "1055 Bridgeport Avenue",
+  "type": "Multifamily (5+)",
+  "units": 55,
+  "unitsEvidence": "EV-00633",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2023-10-11",
+  "decisionDate": "2023-10-25",
+  "daysToDecision": 14,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00284",
+   "E-00285",
+   "E-00286"
+  ],
+  "reasons": [],
+  "flags": [
+   "final plans for an earlier approval, not a new project"
+  ]
+ },
+ {
+  "key": "pzc:23-19",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-19",
+  "name": "123 Canal Street",
+  "address": "123 Canal Street",
+  "type": "Multifamily (5+)",
+  "units": 92,
+  "unitsEvidence": "EV-00639",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2023-11-08",
+  "decisionDate": "2024-03-13",
+  "daysToDecision": 126,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00287",
+   "E-00288"
+  ],
+  "reasons": [],
+  "flags": [
+   "final plans for an earlier approval, not a new project"
+  ]
+ },
+ {
+  "key": "pzc:23-26",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-26",
+  "name": "10 Long Hill Avenue",
+  "address": "10 Long Hill Avenue",
+  "type": "Multifamily (5+)",
+  "units": 19,
+  "unitsEvidence": "EV-00644",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2023-11-08",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 4,
+  "continuances": 3,
+  "events": [
+   "E-00289",
+   "E-00290",
+   "E-00291",
+   "E-00292",
+   "E-00293"
+  ],
+  "reasons": [
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00658"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:23-28",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-28",
+  "name": "118 Armstrong Road",
+  "address": "118 Armstrong Road",
+  "type": "Multifamily (5+)",
+  "units": 41,
+  "unitsEvidence": "EV-00659",
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2023-12-13",
+  "decisionDate": "2024-03-20",
+  "daysToDecision": 98,
+  "hearingSessions": 1,
+  "continuances": 1,
+  "events": [
+   "E-00294",
+   "E-00295",
+   "E-00296"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:czc:2023-12-20:marie henry 27 deerfield drive for an in law",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "27 Deerfield Drive",
+  "address": "27 Deerfield Drive",
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2023-12-20",
+  "decisionDate": "2023-12-20",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00297"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:23-20",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-20",
+  "name": "Chromium Commons, 113 Canal Street",
+  "address": "113 Canal Street",
+  "type": "Multifamily (5+)",
+  "units": 30,
+  "unitsEvidence": "EV-00669",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-02-14",
+  "decisionDate": "2024-03-13",
+  "daysToDecision": 28,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00298",
+   "E-00299",
+   "E-00300",
+   "E-00301"
+  ],
+  "reasons": [],
+  "flags": [
+   "final plans for an earlier approval, not a new project"
+  ]
+ },
+ {
+  "key": "pzc:23-31",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "23-31",
+  "name": "757 Long Hill Avenue",
+  "address": "757 Long Hill Avenue",
+  "type": "Single-family",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-02-14",
+  "decisionDate": "2024-02-14",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00302",
+   "E-00303"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:24-02",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-02",
+  "name": "745-801 Bridgeport Avenue",
+  "address": "745-801 Bridgeport Avenue",
+  "type": "Multifamily (5+)",
+  "units": 170,
+  "unitsEvidence": "EV-00679",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-02-14",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 3,
+  "continuances": 1,
+  "events": [
+   "E-00304",
+   "E-00305",
+   "E-00306",
+   "E-00307",
+   "E-00308"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "final plans for an earlier approval, not a new project",
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:czc:2024-03-13:debra palmieri 8 john dominick drive for an in law",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "8 John Dominick Drive",
+  "address": "8 John Dominick Drive",
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-03-13",
+  "decisionDate": "2024-03-13",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00309"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:24-07",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-07",
+  "name": "390 Shelton Avenue, 6 390 Shelton Avenue",
+  "address": "6 390 Shelton Avenue",
+  "type": "Multifamily (5+)",
+  "units": 16,
+  "unitsEvidence": "EV-00690",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-04-10",
+  "decisionDate": "2025-01-22",
+  "daysToDecision": 287,
+  "hearingSessions": 3,
+  "continuances": 1,
+  "events": [
+   "E-00310",
+   "E-00311",
+   "E-00312",
+   "E-00313",
+   "E-00314",
+   "E-00315",
+   "E-00316",
+   "E-00317"
+  ],
+  "reasons": [
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00709"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00710"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "commission",
+    "evidence": "EV-00711"
+   }
+  ],
+  "flags": [],
+  "links": [
+   "iwc:22-12"
+  ]
+ },
+ {
+  "key": "zba:0424-01",
+  "board": "Zoning Board of Appeals",
+  "appNumber": "0424-01",
+  "name": "8 Algonkin Road",
+  "address": "8 Algonkin Road",
+  "type": "2–4 units",
+  "units": 2,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-04-16",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00439"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:24-11",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-11",
+  "name": "301 Old Bridgeport Avenue",
+  "address": "301 Old Bridgeport Avenue",
+  "type": "Multifamily (5+)",
+  "units": 39,
+  "unitsEvidence": "EV-00712",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-06-12",
+  "decisionDate": "2024-06-12",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00318",
+   "E-00319"
+  ],
+  "reasons": [],
+  "flags": [
+   "final plans for an earlier approval, not a new project"
+  ],
+  "links": [
+   "iwc:22-06"
+  ]
+ },
+ {
+  "key": "pzc:24-12",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-12",
+  "name": "740 River Road",
+  "address": "740 River Road",
+  "type": "Multifamily (5+)",
+  "units": 40,
+  "unitsEvidence": "EV-00717",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-06-12",
+  "decisionDate": "2024-09-25",
+  "daysToDecision": 105,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00320",
+   "E-00321",
+   "E-00322",
+   "E-00323",
+   "E-00324",
+   "E-00325",
+   "E-00326",
+   "E-00327",
+   "E-00328"
+  ],
+  "reasons": [],
+  "flags": [],
+  "links": [
+   "iwc:22-03"
+  ]
+ },
+ {
+  "key": "pzc:24-15",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-15",
+  "name": "303 Old Bridgeport Avenue",
+  "address": "303 Old Bridgeport Avenue",
+  "type": "Multifamily (5+)",
+  "units": 58,
+  "unitsEvidence": "EV-00733",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-07-10",
+  "decisionDate": "2024-07-10",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00329",
+   "E-00330"
+  ],
+  "reasons": [],
+  "flags": [
+   "final plans for an earlier approval, not a new project"
+  ],
+  "links": [
+   "iwc:22-05"
+  ]
+ },
+ {
+  "key": "pzc:24-17",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-17",
+  "name": "85 River Road",
+  "address": "85 River Road",
+  "type": "Multifamily (5+)",
+  "units": 40,
+  "unitsEvidence": "EV-00764",
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2024-09-25",
+  "decisionDate": "2024-12-11",
+  "daysToDecision": 77,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00343",
+   "E-00344",
+   "E-00345"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:24-24",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-24",
+  "name": "3 Donovan Lane",
+  "address": "3 Donovan Lane",
+  "type": "Lot split / subdivision",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-10-09",
+  "decisionDate": "2024-10-09",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00346",
+   "E-00347"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:24-25",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-25",
+  "name": "275 Coram Road",
+  "address": "275 Coram Road",
+  "type": "Multifamily (5+)",
+  "units": 100,
+  "unitsEvidence": "EV-00774",
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2024-10-09",
+  "decisionDate": "2025-02-05",
+  "daysToDecision": 119,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00348",
+   "E-00349",
+   "E-00350",
+   "E-00351",
+   "E-00352",
+   "E-00353"
+  ],
+  "reasons": [],
+  "flags": [
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:24-27",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-27",
+  "name": "Cedar Village at the Locks, 281 Canal Street",
+  "address": "281 Canal Street",
+  "type": "Multifamily (5+)",
+  "units": 129,
+  "unitsEvidence": "EV-00788",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2024-10-09",
+  "decisionDate": "2024-10-23",
+  "daysToDecision": 14,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00354",
+   "E-00355"
+  ],
+  "reasons": [],
+  "flags": [
+   "final plans for an earlier approval, not a new project"
+  ]
+ },
+ {
+  "key": "pzc:24-28",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-28",
+  "name": "390 Shelton Avenue, 390 Shelton Avenue",
+  "address": "390 Shelton Avenue",
+  "type": "Multifamily (5+)",
+  "units": 56,
+  "unitsEvidence": "EV-00793",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-11-13",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00356",
+   "E-00357"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ],
+  "links": [
+   "iwc:22-12"
+  ]
+ },
+ {
+  "key": "zba:1124-02",
+  "board": "Zoning Board of Appeals",
+  "appNumber": "1124-02",
+  "name": "#1124-02 33 Hilltop Drive, Applicant Edward Lomax of 62 Overlook Avenue, Bridgep",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-11-19",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00440"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:24-33",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-33",
+  "name": "0 Constitution Blvd and 0 Weybosset St",
+  "address": "0 Constitution Blvd and 0 Weybosset St",
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2024-11-20",
+  "decisionDate": "2025-01-15",
+  "daysToDecision": 56,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00366",
+   "E-00367"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:24-34",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-34",
+  "name": "Huntington Affordable District, 390 Shelton Avenue",
+  "address": "390 Shelton Avenue",
+  "type": "Multifamily (5+)",
+  "units": 56,
+  "unitsEvidence": "EV-00824",
+  "affordableNote": null,
+  "outcome": "Denied",
+  "firstDate": "2024-12-11",
+  "decisionDate": "2025-08-13",
+  "daysToDecision": 245,
+  "hearingSessions": 3,
+  "continuances": 0,
+  "events": [
+   "E-00368",
+   "E-00369",
+   "E-00370",
+   "E-00371",
+   "E-00372",
+   "E-00373",
+   "E-00374"
+  ],
+  "reasons": [
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00838"
+   },
+   {
+    "code": "Emergency services / schools",
+    "who": "commission",
+    "evidence": "EV-00838"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00839"
+   }
+  ],
+  "flags": [],
+  "links": [
+   "iwc:22-12"
+  ]
+ },
+ {
+  "key": "pzc:24-35",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-35",
+  "name": "10 Long Hill Avenue",
+  "address": "10 Long Hill Avenue",
+  "type": "Multifamily (5+)",
+  "units": 17,
+  "unitsEvidence": "EV-00840",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-12-11",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00375",
+   "E-00376",
+   "E-00377"
+  ],
+  "reasons": [
+   {
+    "code": "Wetlands / environment",
+    "who": "commission",
+    "evidence": "EV-00845"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected",
+   "final plans for an earlier approval, not a new project"
+  ]
+ },
+ {
+  "key": "pzc:czc:2025-01-08:mark cody 33 hilltop drive for an adu",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "33 Hilltop Drive",
+  "address": "33 Hilltop Drive",
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2025-01-08",
+  "decisionDate": "2025-01-08",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00378"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:25-01",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-01",
+  "name": "74 Todd Road",
+  "address": "74 Todd Road",
+  "type": "Multifamily (5+)",
+  "units": 89,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Denied",
+  "firstDate": "2025-03-12",
+  "decisionDate": "2025-05-14",
+  "daysToDecision": 63,
+  "hearingSessions": 1,
+  "continuances": 1,
+  "events": [
+   "E-00379",
+   "E-00380",
+   "E-00381",
+   "E-00382",
+   "E-00383",
+   "E-00384"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:25-03",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-03",
+  "name": "Armstrong Affordable District, 118 Armstrong Rd",
+  "address": "118 Armstrong Rd",
+  "type": "Multifamily (5+)",
+  "units": 40,
+  "unitsEvidence": "EV-00859",
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2025-03-19",
+  "decisionDate": "2025-05-14",
+  "daysToDecision": 56,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00385",
+   "E-00386",
+   "E-00387"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:25-07",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-07",
+  "name": "0 Constitution Blvd and 0 Weybosset St",
+  "address": "0 Constitution Blvd and 0 Weybosset St",
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2025-04-23",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 2,
+  "continuances": 1,
+  "events": [
+   "E-00388",
+   "E-00389",
+   "E-00390"
+  ],
+  "reasons": [
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00872"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:bres-25-291",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "bres-25-291",
+  "name": "BRES-25-291, Manuel Silva, 40 Skyline Drive, for an ADU.",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2025-06-11",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00391"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:25-10",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-10",
+  "name": "509-517 Howe Avenue",
+  "address": "509-517 Howe Avenue",
+  "type": "Multifamily (5+)",
+  "units": 12,
+  "unitsEvidence": "EV-00876",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2025-06-25",
+  "decisionDate": "2025-06-25",
+  "daysToDecision": 0,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00392",
+   "E-00393"
+  ],
+  "reasons": [],
+  "flags": [
+   "final plans for an earlier approval, not a new project",
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:bres-25-209",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "bres-25-209",
+  "name": "BRES-25-209, Randi England, 395 Shelton Avenue, for an Accessory Dwelling Unit (",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Denied",
+  "firstDate": "2025-08-13",
+  "decisionDate": "2025-08-27",
+  "daysToDecision": 14,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00394",
+   "E-00395"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:25-15",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-15",
+  "name": "74 Todd Road",
+  "address": "74 Todd Road",
+  "type": "Multifamily (5+)",
+  "units": 57,
+  "unitsEvidence": "EV-00886",
+  "affordableNote": null,
+  "outcome": "Denied",
+  "firstDate": "2025-08-13",
+  "decisionDate": "2025-10-22",
+  "daysToDecision": 70,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00396",
+   "E-00397",
+   "E-00398",
+   "E-00399",
+   "E-00400"
+  ],
+  "reasons": [
+   {
+    "code": "Noise / nuisance",
+    "who": "commission",
+    "evidence": "EV-00897"
+   },
+   {
+    "code": "Emergency services / schools",
+    "who": "commission",
+    "evidence": "EV-00898"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00899"
+   },
+   {
+    "code": "Neighborhood character",
+    "who": "commission",
+    "evidence": "EV-00899"
+   },
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00900"
+   },
+   {
+    "code": "Neighborhood character",
+    "who": "commission",
+    "evidence": "EV-00900"
+   },
+   {
+    "code": "Affordable housing",
+    "who": "commission",
+    "evidence": "EV-00900"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00901"
+   },
+   {
+    "code": "Affordable housing",
+    "who": "commission",
+    "evidence": "EV-00902"
+   },
+   {
+    "code": "Noise / nuisance",
+    "who": "commission",
+    "evidence": "EV-00903"
+   },
+   {
+    "code": "Density / scale",
+    "who": "commission",
+    "evidence": "EV-00904"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:bres-25-608",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "bres-25-608",
+  "name": "BRES-25-608, Randi England, 395 Shelton Avenue for an Accessory Dwelling Unit.",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Open",
+  "firstDate": "2025-10-08",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00405",
+   "E-00406"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:25-21",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-21",
+  "name": "Appl. #25-21, PDD #97, Schuyler Wells for Huntington Village LLC., at Steeple Vi",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2025-10-08",
+  "decisionDate": "2025-10-08",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00407",
+   "E-00408"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes",
+   "final plans for an earlier approval, not a new project",
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:25-22",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-22",
+  "name": "493 Bridgeport Avenue",
+  "address": "493 Bridgeport Avenue",
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Open",
+  "firstDate": "2025-11-12",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00409"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes",
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:26-01",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "26-01",
+  "name": "187 Meadow Street",
+  "address": "187 Meadow Street",
+  "type": "Multifamily (5+)",
+  "units": 24,
+  "unitsEvidence": "EV-00921",
+  "affordableNote": null,
+  "outcome": "Open",
+  "firstDate": "2026-01-14",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00410"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:26-04",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "26-04",
+  "name": "0 Constitution Blvd",
+  "address": "0 Constitution Blvd",
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Open",
+  "firstDate": "2026-02-11",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00411"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:26-05",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "26-05",
+  "name": "255 Canal Street",
+  "address": "255 Canal Street",
+  "type": "Multifamily (5+)",
+  "units": 48,
+  "unitsEvidence": "EV-00924",
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2026-02-11",
+  "decisionDate": "2026-02-11",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00412"
+  ],
+  "reasons": [],
+  "flags": [
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:26-08",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "26-08",
+  "name": "255 Canal Street",
+  "address": "255 Canal Street",
+  "type": "Multifamily (5+)",
+  "units": 48,
+  "unitsEvidence": "EV-00927",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2026-03-11",
+  "decisionDate": "2026-04-08",
+  "daysToDecision": 28,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00413",
+   "E-00414",
+   "E-00415",
+   "E-00416"
+  ],
+  "reasons": [
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00937"
+   },
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00938"
+   },
+   {
+    "code": "Parking",
+    "who": "commission",
+    "evidence": "EV-00939"
+   },
+   {
+    "code": "Emergency services / schools",
+    "who": "commission",
+    "evidence": "EV-00939"
+   }
+  ],
+  "flags": [
+   "modification of an earlier approval"
+  ]
+ },
+ {
+  "key": "pzc:26-15",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "26-15",
+  "name": "21 Jonathan Lane",
+  "address": "21 Jonathan Lane",
+  "type": "Lot split / subdivision",
+  "units": 13,
+  "unitsEvidence": "EV-00940",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2026-05-13",
+  "decisionDate": "2026-06-10",
+  "daysToDecision": 28,
+  "hearingSessions": 2,
+  "continuances": 1,
+  "events": [
+   "E-00417",
+   "E-00418",
+   "E-00419",
+   "E-00420",
+   "E-00421"
+  ],
+  "reasons": [
+   {
+    "code": "Sewer / water capacity",
+    "who": "public",
+    "evidence": "EV-00953"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00954"
+   },
+   {
+    "code": "Drainage / stormwater",
+    "who": "public",
+    "evidence": "EV-00955"
+   },
+   {
+    "code": "Incomplete or procedural",
+    "who": "public",
+    "evidence": "EV-00955"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "zba:0626-04",
+  "board": "Zoning Board of Appeals",
+  "appNumber": "0626-04",
+  "name": "0 Waverly Road",
+  "address": "0 Waverly Road",
+  "type": "Lot split / subdivision",
+  "units": 2,
+  "unitsEvidence": "EV-00997",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2026-06-16",
+  "decisionDate": "2026-06-16",
+  "daysToDecision": 0,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00441",
+   "E-00442"
+  ],
+  "reasons": [
+   {
+    "code": "Other board finding",
+    "who": "commission",
+    "evidence": "EV-01001",
+    "stance": "support"
+   },
+   {
+    "code": "Consistent with the neighborhood",
+    "who": "commission",
+    "evidence": "EV-01002",
+    "stance": "support"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:26-18",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "26-18",
+  "name": "19 English Lane",
+  "address": "19 English Lane",
+  "type": "Lot split / subdivision",
+  "units": 4,
+  "unitsEvidence": "EV-00956",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2026-07-22",
+  "decisionDate": "2026-08-19",
+  "daysToDecision": 28,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00422",
+   "E-00423",
+   "E-00424",
+   "E-00425",
+   "E-00426"
+  ],
+  "reasons": [
+   {
+    "code": "Consistency with plan / regulations",
+    "who": "staff",
+    "evidence": "EV-00968"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:26-19",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "26-19",
+  "name": "0 Waverly Road",
+  "address": "0 Waverly Road",
+  "type": "Lot split / subdivision",
+  "units": 3,
+  "unitsEvidence": "EV-00969",
+  "affordableNote": null,
+  "outcome": "Open",
+  "firstDate": "2026-07-22",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00427",
+   "E-00428"
+  ],
+  "reasons": [],
+  "flags": []
+ },
+ {
+  "key": "pzc:26-23",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "26-23",
+  "name": "62 Center Street and 325 Coram Avenue",
+  "address": "62 Center Street and 325 Coram Avenue",
+  "type": "Multifamily (5+)",
+  "units": 18,
+  "unitsEvidence": "EV-00973",
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2026-08-19",
+  "decisionDate": "2026-10-20",
+  "daysToDecision": 62,
+  "hearingSessions": 2,
+  "continuances": 1,
+  "events": [
+   "E-00429",
+   "E-00430",
+   "E-00431",
+   "E-00432",
+   "E-00433",
+   "E-00434",
+   "E-00435"
+  ],
+  "reasons": [
+   {
+    "code": "Incomplete or procedural",
+    "who": "commission",
+    "evidence": "EV-00988"
+   },
+   {
+    "code": "Parking",
+    "who": "public",
+    "evidence": "EV-00989"
+   },
+   {
+    "code": "Wetlands / environment",
+    "who": "public",
+    "evidence": "EV-00989"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:bres-26-400",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "bres-26-400",
+  "name": "BRES-26-400, Scott Keller, 20 Spoke Drive, for an Accessory Dwelling Unit.",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": 1,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2026-09-09",
+  "decisionDate": "2026-09-09",
+  "daysToDecision": 0,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00436",
+   "E-00437"
+  ],
+  "reasons": [],
+  "flags": []
+ }
+]

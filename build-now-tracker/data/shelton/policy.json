@@ -1,0 +1,189 @@
+[
+ {
+  "key": "pzc:20-15",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "20-15",
+  "name": "Application #20-15. Vista Apartments LLC., applying for a Zoning Regulations Tex",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2020-07-15",
+  "decisionDate": "2020-10-21",
+  "daysToDecision": 98,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00039",
+   "E-00040",
+   "E-00041",
+   "E-00042"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:21-13",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "21-13",
+  "name": "5.3 Accessory Warehousing and Storage",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2021-06-08",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00086",
+   "E-00087",
+   "E-00088"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:24-18",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-18",
+  "name": "Application #24-18, F. Application #24-19 and G. Application #24-20.",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 100,
+  "unitsEvidence": "EV-00738",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-07-10",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 4,
+  "continuances": 1,
+  "events": [
+   "E-00331",
+   "E-00332",
+   "E-00333",
+   "E-00334",
+   "E-00335"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:24-16",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-16",
+  "name": "Initiation of Application #24-16, Dominick Thomas for Daybreak Ridge LLC., for a",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2024-08-28",
+  "decisionDate": "2024-12-11",
+  "daysToDecision": 105,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00336",
+   "E-00337",
+   "E-00338",
+   "E-00339",
+   "E-00340",
+   "E-00341",
+   "E-00342"
+  ],
+  "reasons": [
+   {
+    "code": "Affordable housing",
+    "who": "commission",
+    "evidence": "EV-00763"
+   }
+  ],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:24-30",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-30",
+  "name": "Application #24-30, Steve Bellis for Stephen Shapiro, proposal to amend the Shel",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 7,
+  "unitsEvidence": "EV-00798",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-11-13",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 5,
+  "continuances": 4,
+  "events": [
+   "E-00358",
+   "E-00359",
+   "E-00360",
+   "E-00361",
+   "E-00362",
+   "E-00363",
+   "E-00364",
+   "E-00365"
+  ],
+  "reasons": [
+   {
+    "code": "Incomplete or procedural",
+    "who": "commission",
+    "evidence": "EV-00818"
+   },
+   {
+    "code": "Incomplete or procedural",
+    "who": "commission",
+    "evidence": "EV-00819"
+   }
+  ],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:25-17",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-17",
+  "name": "Appl. #25-17, Robert Bellitto for TJ Donohue for a Text amendment to Schedule A,",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Approved",
+  "firstDate": "2025-08-13",
+  "decisionDate": "2025-08-27",
+  "daysToDecision": 14,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00401",
+   "E-00402",
+   "E-00403",
+   "E-00404"
+  ],
+  "reasons": [],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ }
+]
