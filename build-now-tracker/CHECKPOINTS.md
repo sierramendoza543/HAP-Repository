@@ -3,6 +3,42 @@
 Honest log of the autonomous build. Each entry: what exists, how I checked it, what is weak.
 Newest first. Branch: `build-now-tracker`. Plan: `../plans/build-phases-shelton.md`.
 
+## CP3: Real UI on real data, with a working evidence viewer
+**Built:** Pipeline page (funnel computed from the data), nine phase pages (live charts for
+Application, Hearing, Decision, Rules, Reviews; honest "not collected yet" for the rest), Projects
+list (filters, sorting) and project pages (stage strip, event timeline, auto-detected concerns,
+source documents), Analysis tools (reasons explorer, time to decision, outcomes by type), Evidence
+index and an in-browser PDF viewer that opens the real minutes at the right page and highlights
+the quote. PDFs are served from `work/` by a route handler (not committed: 50 MB+).
+24 unit tests pass (scoring math, statistics, parsing built from real minutes excerpts).
+
+**Bugs I found by looking at my own output and fixed:**
+- Funnel showed "Hearing closed 25" then "Decision 42" (looked like growth). Dropped the unreliable
+  stage; the funnel is now Application → Hearing → Decision → Approved.
+- "Concerns on the record" was empty for 74 Todd Road even though the minutes quote commissioners
+  at length. Cause: my regex used `\b` after "Comm." (never matches) and page numbers glued
+  sentences. Fixed; that project now has 11 detected concerns.
+- Evidence page numbers were wrong when a quote crossed a page break (said 1, was 3). Fixed.
+- Unit counts missed "16 detached dwelling units" and "57-unit". Fixed, with tests.
+- PDF highlight overlay was misaligned when the page was CSS-scaled. Now rendered at container width.
+
+**Checked in a browser:** pipeline, project page, evidence viewer on a text PDF (highlights the
+right paragraph) and on a scanned PDF (shows the page, says it cannot highlight a scan).
+
+**Weak / not done (be skeptical of these):**
+- Concern detection is keyword matching. It is a *lead generator*, not a measurement. Example of
+  a mislabel: a concern about an adjacent recycling plant is tagged "Density / scale" because the
+  sentence also says "high-density residential". I have not measured precision yet.
+- Outcome "Unknown" is still large; some are real gaps (older years, ZBA), some may be parser misses.
+- Durations are measured from first appearance in the minutes, not the filing date.
+- ZBA minutes are not parsed. ADU / in-law items are counted separately and excluded from the funnel.
+- Appeal, Permit and Built phases have no data (court, OpenGov and parcel data not collected).
+- No pagination or search yet; fine at ~100 projects, not at thousands.
+- Mobile layout not checked.
+
+**Next:** finish the collection (2020-2022 and ZBA), audit a sample of projects by hand against the
+PDFs, and write up measured accuracy.
+
 ## CP2: Collector and extraction pipeline (in progress)
 **Built:**
 - `scripts/collect-shelton.ts`: walks Shelton's year folders (Qscend CMS, plain GET), downloads P&Z

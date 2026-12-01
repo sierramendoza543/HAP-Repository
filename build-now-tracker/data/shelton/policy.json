@@ -6,26 +6,37 @@
   "name": "Application #24-30, Steve Bellis for Stephen Shapiro, proposal to amend the Shel",
   "address": null,
   "type": "Multifamily (5+)",
-  "units": 40,
-  "unitsEvidence": "EV-00285",
+  "units": 5,
+  "unitsEvidence": "EV-00401",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2024-01-22",
   "decisionDate": null,
   "daysToDecision": null,
-  "hearingSessions": 7,
-  "continuances": 1,
+  "hearingSessions": 6,
+  "continuances": 5,
   "events": [
-   "E-00160",
-   "E-00161",
-   "E-00162",
-   "E-00163",
-   "E-00164",
-   "E-00165",
-   "E-00166",
-   "E-00167"
+   "E-00181",
+   "E-00182",
+   "E-00183",
+   "E-00184",
+   "E-00185",
+   "E-00186",
+   "E-00187",
+   "E-00188"
   ],
-  "reasons": [],
+  "reasons": [
+   {
+    "code": "Incomplete or procedural",
+    "who": "commission",
+    "evidence": "EV-00420"
+   },
+   {
+    "code": "Incomplete or procedural",
+    "who": "commission",
+    "evidence": "EV-00421"
+   }
+  ],
   "flags": [
    "no decision found in the minutes collected"
   ]
@@ -47,7 +58,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00225"
+   "E-00253"
   ],
   "reasons": [],
   "flags": [
@@ -72,7 +83,7 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00222"
+   "E-00248"
   ],
   "reasons": [],
   "flags": [
@@ -97,19 +108,19 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00193",
-   "E-00194",
-   "E-00195",
-   "E-00196",
-   "E-00197",
-   "E-00198",
-   "E-00199"
+   "E-00215",
+   "E-00216",
+   "E-00217",
+   "E-00218",
+   "E-00219",
+   "E-00220",
+   "E-00221"
   ],
   "reasons": [
    {
     "code": "Affordable housing",
     "who": "commission",
-    "evidence": "EV-00347"
+    "evidence": "EV-00495"
    }
   ],
   "flags": [
@@ -133,8 +144,8 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00126",
-   "E-00127"
+   "E-00136",
+   "E-00137"
   ],
   "reasons": [],
   "flags": [

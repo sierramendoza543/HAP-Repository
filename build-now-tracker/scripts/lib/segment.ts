@@ -108,9 +108,10 @@ function headingOf(body: string): string {
 
 export function motionsOf(body: string): Motion[] {
   const found: Array<{ index: number; end: number; action: string; text: string }> = [];
-  // Format A (2020-2023 style): "Motion made by Comm. X, seconded by Comm. Y, to approve the sign."
-  for (const m of body.matchAll(/Motion made by ([^,]{2,60}), seconded by ([^,]{2,60}), to ([^]*?)(?:\.\s|\.$)/gi)) {
-    found.push({ index: m.index ?? 0, end: (m.index ?? 0) + m[0].length, action: m[3].trim(), text: `Motion made by ${m[1]}, seconded by ${m[2]}, to ${m[3]}.` });
+  // Format A: "Motion made by Comm. X, seconded by Comm. Y, to approve the sign." (comma before "to" optional)
+  const NAME = "(?:Comm\\.|Commissioner|Chair\\w*|Vice[- ]Chair\\w*|Alderman|Alderwoman|Mr\\.|Ms\\.|Mrs\\.)?\\s*[A-Z][A-Za-z'-]+";
+  for (const m of body.matchAll(new RegExp(`Motion made by (${NAME}), seconded by (${NAME}),? to ([^]*?)(?:\\.\\s|\\.$)`, "gi"))) {
+    found.push({ index: m.index ?? 0, end: (m.index ?? 0) + m[0].length, action: m[3].trim(), text: m[0].trim() });
   }
   // Format B (2025 style): "A Motion to approve the Resolution was made by Comm. X, seconded by Comm. Y."
   for (const m of body.matchAll(/An? Motion to ([^]*?) was made by ([^,]{2,60}), seconded by ((?:Comm\.|Chair\w*|Vice[- ]Chair\w*|Alderman|Mr\.|Ms\.)?\s*[A-Z][A-Za-z'-]+)\./gi)) {
@@ -133,10 +134,13 @@ export function motionsOf(body: string): Motion[] {
 
 export function pageOfQuote(text: string, quote: string): number | null {
   const q = norm(quote);
-  const pages = text.split("\f");
-  for (let i = 0; i < pages.length; i++) if (norm(pages[i]).includes(q)) return i + 1;
-  // A quote may straddle a page break: look for it in the whole text.
-  return norm(text).includes(q) ? 1 : null;
+  const pages = text.split("\f").map((p) => norm(p));
+  // 1. The whole quote sits on one page.
+  for (let i = 0; i < pages.length; i++) if (pages[i].includes(q)) return i + 1;
+  // 2. The quote runs across a page break (footers and page numbers get in between): use where it starts.
+  const head = q.slice(0, 60);
+  for (let i = 0; i < pages.length; i++) if (pages[i].includes(head)) return i + 1;
+  return null;
 }
 
 export function quoteInText(text: string, quote: string): boolean {

@@ -59,7 +59,7 @@ export default function Nav() {
       <Item href={`${base}/projects`} icon="tbl" label="Projects" active={path.startsWith(`${base}/projects`)} />
       <Item href={`${base}/analysis`} icon="an" label="Analysis tools" active={path.startsWith(`${base}/analysis`)} />
       <div className="grp">Reference</div>
-      <Item href="/evidence" icon="doc" label="Evidence" active={path.startsWith("/evidence")} />
+      <Item href={`${base}/evidence`} icon="doc" label="Evidence" active={path.startsWith(`${base}/evidence`)} />
     </nav>
   );
 }

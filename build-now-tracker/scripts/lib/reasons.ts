@@ -1,6 +1,7 @@
 /** Reason codebook and sentence-level detector. Auto-detected, so the UI labels it as such. */
 export const REASONS: Array<{ code: string; re: RegExp }> = [
   { code: "Parking", re: /\bparking\b/i },
+  { code: "Noise / nuisance", re: /\bnoise\b|soundproof|\bodor|glare|nuisance|light pollution/i },
   { code: "Traffic / road safety", re: /traffic|road safety|sight ?line|intersection|congestion|speed/i },
   { code: "Density / scale", re: /density|magnitude|too (large|big|tall|many)|\bscale\b|\bheight\b|massing|overdevelop|intensity/i },
   { code: "Neighborhood character", re: /character of the (neighborhood|area|street)|out of character|not appropriate|wrong place|compatib|neighborhood/i },
@@ -14,14 +15,20 @@ export const REASONS: Array<{ code: string; re: RegExp }> = [
 ];
 
 export function sentences(body: string): string[] {
-  return body.split(/(?<=[.!?])\s+(?=[A-Z"])/).map((s) => s.trim()).filter((s) => s.length > 30 && s.length < 600);
+  // Do not split after abbreviations such as "Comm." or "Mr.".
+  const noPageNumbers = body.replace(/(?<=[.!?"\u201d])\s+\d{1,2}\s+(?=[A-Z])/g, " ");
+  const protectedText = noPageNumbers.replace(/\b(Comm|Mr|Ms|Mrs|Dr|Appl|No|St|Ave|Rd|Atty|Jr|Sr|Inc|LLC|Co)\./g, "$1\u0001");
+  return protectedText
+    .split(/(?<=[.!?]["\u2019'\u201d]?)\s+(?=(?!I\b)[A-Z"])/)
+    .map((s) => s.replace(/\u0001/g, ".").trim())
+    .filter((s) => s.length > 30 && s.length < 600);
 }
 
 export type Who = "commission" | "public" | "staff";
-const PUBLIC_START = /^(Mr\.|Ms\.|Mrs\.|Attorney|Alderman|Alderwoman|Dr\.|Residents?)\b/;
-const COMM_START = /^(Comm\.|Commissioner|Chair|Chairwoman|Chairman|Vice[- ]Chair|The Commission)\b/;
-const STAFF_START = /^(Mr\. Rossetti|Ms\. Castro|Ms\. Pe|Staff|The City Engineer|Mr\. Pe)/;
-const NEGATIVE = /concern|oppos|against|not appropriate|wrong|struggl|problem|issue|too |unable|cannot|denied|deny|inadequate|insufficient|impact/i;
+const PUBLIC_START = /^(Mr\.|Ms\.|Mrs\.|Attorney|Alderman|Alderwoman|Dr\.|Residents?)(?=\s)/;
+const COMM_START = /^(?:In\s+)?(Comm\.|Commissioner|Chair|Chairwoman|Chairman|Vice[- ]Chair|The Commission|Commissioners)(?=\s)/;
+const STAFF_START = /^(Mr\. Rossetti|Ms\. Castro|Ms\. Pe|Staff|The City Engineer|Mr\. Pe)(?=\s|\b)/;
+const NEGATIVE = /concern|oppos|against|not appropriate|inappropriate|not the (place|right)|wrong|struggl|problem|issue|too |unable|cannot|denied|deny|inadequate|insufficient|impact|conflict|worried|noise/i;
 
 export interface FoundReason {
   code: string;

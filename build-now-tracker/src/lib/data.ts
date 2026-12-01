@@ -1,6 +1,6 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import type { Scoreboard } from "./types";
+import type { Evidence, PipelineEvent, Project, Scoreboard, SourceDocument } from "./types";
 
 const DATA = path.join(process.cwd(), "data");
 
@@ -30,4 +30,33 @@ export interface EntitlementMeta {
 export function getEntitlementMeta(): EntitlementMeta {
   const raw = readJson<EntitlementMeta & { places: unknown }>("entitlement.json");
   return { source: raw.source, method: raw.method };
+}
+
+// ---- pipeline data (per town) ----------------------------------------------------------------
+
+const cache = new Map<string, unknown>();
+function townFile<T>(town: string, name: string, fallback: T): T {
+  const rel = `${town}/${name}.json`;
+  if (!cache.has(rel)) cache.set(rel, existsSync(path.join(DATA, rel)) ? readJson<T>(rel) : fallback);
+  return cache.get(rel) as T;
+}
+
+export const getProjects = (town: string) => townFile<Project[]>(town, "projects", []);
+export const getPolicy = (town: string) => townFile<Project[]>(town, "policy", []);
+export const getEvents = (town: string) => townFile<PipelineEvent[]>(town, "events", []);
+export const getDocuments = (town: string) => townFile<SourceDocument[]>(town, "documents", []);
+export const getEvidenceList = (town: string) => townFile<Evidence[]>(town, "evidence", []);
+
+export const projectSlug = (key: string) => key.replace(/[^a-z0-9-]+/gi, "_").replace(/^_+|_+$/g, "");
+
+export function getProjectBySlug(town: string, slug: string): Project | undefined {
+  return getProjects(town).concat(getPolicy(town)).find((p) => projectSlug(p.key) === slug);
+}
+
+/** Looks an evidence id up across towns. Evidence ids are unique per town file; the town is part of the URL. */
+export function getEvidence(town: string, id: string): { evidence: Evidence; doc: SourceDocument } | undefined {
+  const evidence = getEvidenceList(town).find((e) => e.id === id);
+  if (!evidence) return undefined;
+  const doc = getDocuments(town).find((d) => d.id === evidence.docId);
+  return doc ? { evidence, doc } : undefined;
 }

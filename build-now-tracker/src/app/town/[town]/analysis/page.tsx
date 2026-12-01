@@ -1,11 +1,6 @@
-import { NotReady, PageHead } from "@/components/ui";
+import { redirect } from "next/navigation";
 
-export default async function Page({ params }: { params: Promise<{ town: string }> }) {
+export default async function AnalysisIndex({ params }: { params: Promise<{ town: string }> }) {
   const { town } = await params;
-  return (
-    <>
-      <PageHead crumbs={[["Portfolio", "/"], [town, `/town/${town}`], ["analysis"]]} title="analysis" />
-      <NotReady what="This page" checkpoint="a later checkpoint" />
-    </>
-  );
+  redirect(`/town/${town}/analysis/reasons`);
 }
