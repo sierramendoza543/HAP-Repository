@@ -20,6 +20,7 @@ export type Action =
 export function classifyMotion(action: string): Action {
   const a = action.toLowerCase();
   if (/minutes/.test(a)) return "other";
+  if (/\b(bond|release|extension|as-?built|performance|erosion|effective date|fee in lieu)\b/.test(a) && !/\b(deny|denial)\b/.test(a)) return "other";
   if (/withdraw/.test(a)) return "withdrawn";
   if (/move the resolution for discussion/.test(a)) return "other";
   if (/\b(deny|denial|disapprove)/.test(a)) return "denied";
@@ -63,7 +64,7 @@ export function eventsFromItem(it: Item, doc: { id: string; date: string | null;
   const appNumber = applicationNumber(it);
   // Items without an application number are only kept when they look like a zoning-compliance request.
   // Without an application number, keep only accessory-unit / in-law requests (the housing ones).
-  const czc = /\bfor an? (in-law|accessory|apartment)|accessory dwelling|\bADU\b/i.test(it.heading);
+  const czc = /\bfor an? (in-law|accessory|apartment)|accessory dwelling|\bADU\b/i.test(it.heading) && /\b\d{1,4}\s+[A-Z][A-Za-z]+/.test(it.heading) && !/\b(noted|presented|discussed|explained|stated|asked)\b/i.test(it.heading.slice(0, 120));
   if (!appNumber && !czc) return [];
   if (/^minutes for approval/i.test(it.heading)) return [];
   const appKey = appNumber ? `${doc.key}:${appNumber}` : `${doc.key}:czc:${doc.date}:${slug(it.heading)}`;

@@ -54,53 +54,31 @@
   ]
  },
  {
-  "key": "pzc:czc:2024-06-12:proposal of the shelton planning zoning commission to amend ",
+  "key": "pzc:24-18",
   "board": "Planning & Zoning Commission",
-  "appNumber": null,
-  "name": "Proposal of the Shelton Planning & Zoning Commission to amend Shelton Zoning Reg",
+  "appNumber": "24-18",
+  "name": "Application #24-18, F. Application #24-19 and G. Application #24-20.",
   "address": null,
-  "type": "ADU / in-law",
-  "units": null,
-  "unitsEvidence": null,
+  "type": "Multifamily (5+)",
+  "units": 100,
+  "unitsEvidence": "EV-00764",
   "affordableNote": null,
   "outcome": "Unknown",
-  "firstDate": "2024-06-12",
+  "firstDate": "2024-07-10",
   "decisionDate": null,
   "daysToDecision": null,
-  "hearingSessions": 0,
-  "continuances": 0,
+  "hearingSessions": 4,
+  "continuances": 1,
   "events": [
-   "E-00344"
+   "E-00341",
+   "E-00342",
+   "E-00343",
+   "E-00344",
+   "E-00345"
   ],
   "reasons": [],
   "flags": [
-   "no decision found in the minutes collected",
-   "no unit count found in minutes"
-  ]
- },
- {
-  "key": "pzc:czc:2024-07-24:proposal of the shelton planning zoning commission to amend ",
-  "board": "Planning & Zoning Commission",
-  "appNumber": null,
-  "name": "Proposal of the Shelton Planning & Zoning Commission to amend Shelton Zoning Reg",
-  "address": null,
-  "type": "ADU / in-law",
-  "units": null,
-  "unitsEvidence": null,
-  "affordableNote": null,
-  "outcome": "Unknown",
-  "firstDate": "2024-07-24",
-  "decisionDate": null,
-  "daysToDecision": null,
-  "hearingSessions": 1,
-  "continuances": 0,
-  "events": [
-   "E-00352"
-  ],
-  "reasons": [],
-  "flags": [
-   "no decision found in the minutes collected",
-   "no unit count found in minutes"
+   "no decision found in the minutes collected"
   ]
  },
  {
@@ -120,19 +98,19 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00353",
-   "E-00354",
-   "E-00355",
-   "E-00356",
-   "E-00357",
-   "E-00358",
-   "E-00359"
+   "E-00346",
+   "E-00347",
+   "E-00348",
+   "E-00349",
+   "E-00350",
+   "E-00351",
+   "E-00352"
   ],
   "reasons": [
    {
     "code": "Affordable housing",
     "who": "commission",
-    "evidence": "EV-00801"
+    "evidence": "EV-00788"
    }
   ],
   "flags": [
@@ -147,34 +125,34 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 5,
-  "unitsEvidence": "EV-00674",
+  "unitsEvidence": "EV-00664",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2024-11-13",
   "decisionDate": null,
   "daysToDecision": null,
-  "hearingSessions": 6,
-  "continuances": 5,
+  "hearingSessions": 5,
+  "continuances": 4,
   "events": [
+   "E-00297",
+   "E-00298",
+   "E-00299",
+   "E-00300",
+   "E-00301",
    "E-00302",
    "E-00303",
-   "E-00304",
-   "E-00305",
-   "E-00306",
-   "E-00307",
-   "E-00308",
-   "E-00309"
+   "E-00304"
   ],
   "reasons": [
    {
     "code": "Incomplete or procedural",
     "who": "commission",
-    "evidence": "EV-00696"
+    "evidence": "EV-00686"
    },
    {
     "code": "Incomplete or procedural",
     "who": "commission",
-    "evidence": "EV-00697"
+    "evidence": "EV-00687"
    }
   ],
   "flags": [
@@ -198,10 +176,10 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00408",
-   "E-00409",
-   "E-00410",
-   "E-00411"
+   "E-00400",
+   "E-00401",
+   "E-00402",
+   "E-00403"
   ],
   "reasons": [],
   "flags": [

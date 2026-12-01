@@ -436,8 +436,8 @@
   "projectKey": "pzc:20-16",
   "docId": "shelton-pzc-minutes-22be2c64",
   "date": "2020-08-19",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
    "EV-00078",
    "EV-00079",
@@ -2242,27 +2242,15 @@
  },
  {
   "id": "E-00140",
-  "projectKey": "pzc:czc:2022-02-08:accessory dwelling units attorney teodosio noted units are t",
-  "docId": "shelton-pzc-minutes-2022-02-08",
-  "date": "2022-02-08",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00327"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00141",
   "projectKey": "pzc:22-06",
   "docId": "shelton-pzc-minutes-2022-04-12",
   "date": "2022-04-12",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00330",
-   "EV-00331",
-   "EV-00332"
+   "EV-00328",
+   "EV-00329",
+   "EV-00330"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2272,28 +2260,28 @@
   }
  },
  {
-  "id": "E-00142",
+  "id": "E-00141",
   "projectKey": "pzc:22-06",
   "docId": "shelton-pzc-minutes-2022-04-5",
   "date": "2022-04-12",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00333"
+   "EV-00331"
   ],
   "vote": null
  },
  {
-  "id": "E-00143",
+  "id": "E-00142",
   "projectKey": "pzc:22-06",
   "docId": "shelton-pzc-minutes-2022-04-27",
   "date": "2022-04-27",
   "action": "hearing_closed",
   "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00334",
-   "EV-00335",
-   "EV-00336"
+   "EV-00332",
+   "EV-00333",
+   "EV-00334"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2303,28 +2291,28 @@
   }
  },
  {
-  "id": "E-00144",
+  "id": "E-00143",
   "projectKey": "pzc:22-06",
   "docId": "shelton-pzc-minutes-2022-04-3",
   "date": "2022-04-27",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00337"
+   "EV-00335"
   ],
   "vote": null
  },
  {
-  "id": "E-00145",
+  "id": "E-00144",
   "projectKey": "pzc:22-06",
   "docId": "shelton-pzc-minutes-2022-07-12",
   "date": "2022-07-12",
   "action": "other",
   "label": "Discussed (5–1)",
   "evidence": [
-   "EV-00338",
-   "EV-00339",
-   "EV-00340"
+   "EV-00336",
+   "EV-00337",
+   "EV-00338"
   ],
   "vote": {
    "text": "The motion passed 5 to 1.",
@@ -2334,28 +2322,28 @@
   }
  },
  {
-  "id": "E-00146",
+  "id": "E-00145",
   "projectKey": "pzc:22-06",
   "docId": "shelton-pzc-minutes-2022-07-3",
   "date": "2022-07-12",
   "action": "other",
   "label": "Discussed",
   "evidence": [
-   "EV-00341"
+   "EV-00339"
   ],
   "vote": null
  },
  {
-  "id": "E-00147",
+  "id": "E-00146",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-04-12",
   "date": "2022-04-12",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00344",
-   "EV-00345",
-   "EV-00332"
+   "EV-00342",
+   "EV-00343",
+   "EV-00330"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2365,28 +2353,28 @@
   }
  },
  {
-  "id": "E-00148",
+  "id": "E-00147",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-04-5",
   "date": "2022-04-12",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00346"
+   "EV-00344"
   ],
   "vote": null
  },
  {
-  "id": "E-00149",
+  "id": "E-00148",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-04-27",
   "date": "2022-04-27",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00347",
-   "EV-00348",
-   "EV-00336"
+   "EV-00345",
+   "EV-00346",
+   "EV-00334"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2396,28 +2384,28 @@
   }
  },
  {
-  "id": "E-00150",
+  "id": "E-00149",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-04-3",
   "date": "2022-04-27",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00349"
+   "EV-00347"
   ],
   "vote": null
  },
  {
-  "id": "E-00151",
+  "id": "E-00150",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-06-22",
   "date": "2022-06-22",
   "action": "hearing_closed",
   "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00350",
-   "EV-00351",
-   "EV-00352"
+   "EV-00348",
+   "EV-00349",
+   "EV-00350"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2427,52 +2415,52 @@
   }
  },
  {
-  "id": "E-00152",
+  "id": "E-00151",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-06-3",
   "date": "2022-06-22",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00353"
+   "EV-00351"
   ],
   "vote": null
  },
  {
-  "id": "E-00153",
+  "id": "E-00152",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-07-12",
   "date": "2022-07-12",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00354"
+   "EV-00352"
   ],
   "vote": null
  },
  {
-  "id": "E-00154",
+  "id": "E-00153",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-07-3",
   "date": "2022-07-12",
   "action": "other",
   "label": "Discussed",
   "evidence": [
-   "EV-00355"
+   "EV-00353"
   ],
   "vote": null
  },
  {
-  "id": "E-00155",
+  "id": "E-00154",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-08-09",
   "date": "2022-08-09",
   "action": "approved",
   "label": "Approved (4–1)",
   "evidence": [
-   "EV-00356",
-   "EV-00357",
-   "EV-00358"
+   "EV-00354",
+   "EV-00355",
+   "EV-00356"
   ],
   "vote": {
    "text": "The motion passed 4 to 1.",
@@ -2482,40 +2470,40 @@
   }
  },
  {
-  "id": "E-00156",
+  "id": "E-00155",
   "projectKey": "pzc:22-08",
   "docId": "shelton-pzc-minutes-2022-08-3",
   "date": "2022-08-09",
   "action": "other",
   "label": "Discussed",
   "evidence": [
-   "EV-00359"
+   "EV-00357"
   ],
   "vote": null
  },
  {
-  "id": "E-00157",
+  "id": "E-00156",
   "projectKey": "pzc:czc:2022-05-10:set public hearing date for determination and action as to w",
   "docId": "shelton-pzc-minutes-2022-05-10",
   "date": "2022-05-10",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00360"
+   "EV-00358"
   ],
   "vote": null
  },
  {
-  "id": "E-00158",
+  "id": "E-00157",
   "projectKey": "pzc:22-12",
   "docId": "shelton-pzc-minutes-2022-05-10",
   "date": "2022-05-10",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00361",
-   "EV-00362",
-   "EV-00363"
+   "EV-00359",
+   "EV-00360",
+   "EV-00361"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2525,53 +2513,53 @@
   }
  },
  {
-  "id": "E-00159",
+  "id": "E-00158",
   "projectKey": "pzc:22-12",
   "docId": "shelton-pzc-minutes-2022-05-10",
   "date": "2022-05-10",
   "action": "tabled",
   "label": "Tabled",
   "evidence": [
-   "EV-00361",
-   "EV-00364"
+   "EV-00359",
+   "EV-00362"
   ],
   "vote": null
  },
  {
-  "id": "E-00160",
+  "id": "E-00159",
   "projectKey": "pzc:22-12",
   "docId": "shelton-pzc-minutes-2022-05-10",
   "date": "2022-05-10",
   "action": "withdrawn",
   "label": "Withdrawn",
   "evidence": [
-   "EV-00361",
-   "EV-00365"
+   "EV-00359",
+   "EV-00363"
   ],
   "vote": null
  },
  {
-  "id": "E-00161",
+  "id": "E-00160",
   "projectKey": "pzc:22-12",
   "docId": "shelton-pzc-minutes-2022-05-4",
   "date": "2022-05-10",
   "action": "other",
   "label": "Discussed",
   "evidence": [
-   "EV-00366"
+   "EV-00364"
   ],
   "vote": null
  },
  {
-  "id": "E-00162",
+  "id": "E-00161",
   "projectKey": "pzc:22-12",
   "docId": "shelton-pzc-minutes-2022-06-14",
   "date": "2022-06-14",
   "action": "filed",
   "label": "Accepted for review (6–0)",
   "evidence": [
-   "EV-00367",
-   "EV-00368",
+   "EV-00365",
+   "EV-00366",
    "EV-00148"
   ],
   "vote": {
@@ -2582,28 +2570,47 @@
   }
  },
  {
-  "id": "E-00163",
+  "id": "E-00162",
   "projectKey": "pzc:22-12",
   "docId": "shelton-pzc-minutes-2022-06-5",
   "date": "2022-06-14",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00369"
+   "EV-00367"
   ],
   "vote": null
  },
  {
-  "id": "E-00164",
+  "id": "E-00163",
   "projectKey": "pzc:22-12",
   "docId": "shelton-pzc-minutes-2023-07-26",
   "date": "2023-07-26",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00370",
+   "EV-00368",
+   "EV-00369",
+   "EV-00370"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00164",
+  "projectKey": "pzc:22-12",
+  "docId": "shelton-pzc-minutes-2023-07-26",
+  "date": "2023-07-26",
+  "action": "approved",
+  "label": "Approved (6–0)",
+  "evidence": [
+   "EV-00368",
    "EV-00371",
-   "EV-00372"
+   "EV-00370"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2614,15 +2621,15 @@
  },
  {
   "id": "E-00165",
-  "projectKey": "pzc:22-12",
-  "docId": "shelton-pzc-minutes-2023-07-26",
-  "date": "2023-07-26",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:22-16",
+  "docId": "shelton-pzc-minutes-2022-06-14",
+  "date": "2022-06-14",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00370",
    "EV-00373",
-   "EV-00372"
+   "EV-00374",
+   "EV-00148"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2633,103 +2640,83 @@
  },
  {
   "id": "E-00166",
-  "projectKey": "pzc:czc:2022-05-25:initiation of a hearing for determination and action as to w",
-  "docId": "shelton-pzc-minutes-2022-05-2",
-  "date": "2022-05-25",
+  "projectKey": "pzc:22-16",
+  "docId": "shelton-pzc-minutes-2022-06-14",
+  "date": "2022-06-14",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00373",
+   "EV-00375",
+   "EV-00148"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00167",
+  "projectKey": "pzc:22-16",
+  "docId": "shelton-pzc-minutes-2022-06-5",
+  "date": "2022-06-14",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00374"
+   "EV-00376"
   ],
   "vote": null
  },
  {
-  "id": "E-00167",
-  "projectKey": "pzc:czc:2022-05-25:initiation of a hearing for determination and action as to w",
-  "docId": "shelton-pzc-minutes-2022-05-25",
-  "date": "2022-05-25",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
-  "evidence": [
-   "EV-00375",
-   "EV-00376",
-   "EV-00377"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
   "id": "E-00168",
-  "projectKey": "pzc:czc:2022-05-25:initiation of a hearing for determination and action as to w",
-  "docId": "shelton-pzc-minutes-2022-05-25",
-  "date": "2022-05-25",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:22-16",
+  "docId": "shelton-pzc-minutes-2022-07-12",
+  "date": "2022-07-12",
+  "action": "other",
+  "label": "Discussed",
   "evidence": [
-   "EV-00375",
-   "EV-00378",
    "EV-00377"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00169",
-  "projectKey": "pzc:czc:2022-05-25:initiation of a hearing for determination and action as to w",
-  "docId": "shelton-pzc-minutes-2022-05-25",
-  "date": "2022-05-25",
-  "action": "other",
-  "label": "Discussed (5–0)",
+  "projectKey": "pzc:22-16",
+  "docId": "shelton-pzc-minutes-2022-07-12",
+  "date": "2022-07-12",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
   "evidence": [
-   "EV-00375",
-   "EV-00379",
-   "EV-00380"
+   "EV-00378"
   ],
-  "vote": {
-   "text": "The motion passed 5 to 0",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00170",
   "projectKey": "pzc:22-16",
-  "docId": "shelton-pzc-minutes-2022-06-14",
-  "date": "2022-06-14",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "docId": "shelton-pzc-minutes-2022-08-09",
+  "date": "2022-08-09",
+  "action": "approved",
+  "label": "Approved",
   "evidence": [
-   "EV-00383",
-   "EV-00384",
-   "EV-00148"
+   "EV-00379",
+   "EV-00380"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00171",
   "projectKey": "pzc:22-16",
-  "docId": "shelton-pzc-minutes-2022-06-14",
-  "date": "2022-06-14",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "docId": "shelton-pzc-minutes-2022-08-09",
+  "date": "2022-08-09",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00383",
-   "EV-00385",
-   "EV-00148"
+   "EV-00379",
+   "EV-00381",
+   "EV-00382"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2741,94 +2728,26 @@
  {
   "id": "E-00172",
   "projectKey": "pzc:22-16",
-  "docId": "shelton-pzc-minutes-2022-06-5",
-  "date": "2022-06-14",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00386"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00173",
-  "projectKey": "pzc:22-16",
-  "docId": "shelton-pzc-minutes-2022-07-12",
-  "date": "2022-07-12",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00387"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00174",
-  "projectKey": "pzc:22-16",
-  "docId": "shelton-pzc-minutes-2022-07-12",
-  "date": "2022-07-12",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00388"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00175",
-  "projectKey": "pzc:22-16",
-  "docId": "shelton-pzc-minutes-2022-08-09",
-  "date": "2022-08-09",
-  "action": "approved",
-  "label": "Approved",
-  "evidence": [
-   "EV-00389",
-   "EV-00390"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00176",
-  "projectKey": "pzc:22-16",
-  "docId": "shelton-pzc-minutes-2022-08-09",
-  "date": "2022-08-09",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-00389",
-   "EV-00391",
-   "EV-00392"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00177",
-  "projectKey": "pzc:22-16",
   "docId": "shelton-pzc-minutes-2022-08-3",
   "date": "2022-08-09",
   "action": "other",
   "label": "Discussed",
   "evidence": [
-   "EV-00393"
+   "EV-00383"
   ],
   "vote": null
  },
  {
-  "id": "E-00178",
+  "id": "E-00173",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2022-06-14",
   "date": "2022-06-14",
   "action": "other",
   "label": "Discussed (5–0)",
   "evidence": [
-   "EV-00395",
-   "EV-00396",
-   "EV-00397"
+   "EV-00385",
+   "EV-00386",
+   "EV-00387"
   ],
   "vote": {
    "text": "The motion passed 5 to 0.",
@@ -2838,64 +2757,64 @@
   }
  },
  {
-  "id": "E-00179",
+  "id": "E-00174",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2022-06-5",
   "date": "2022-06-14",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00398"
+   "EV-00388"
   ],
   "vote": null
  },
  {
-  "id": "E-00180",
+  "id": "E-00175",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2022-08-6",
   "date": "2022-07-20",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00399"
+   "EV-00389"
   ],
   "vote": null
  },
  {
-  "id": "E-00181",
+  "id": "E-00176",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2022-08-5",
   "date": "2022-08-17",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00400"
+   "EV-00390"
   ],
   "vote": null
  },
  {
-  "id": "E-00182",
+  "id": "E-00177",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2022-10-2",
   "date": "2022-10-26",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00401"
+   "EV-00391"
   ],
   "vote": null
  },
  {
-  "id": "E-00183",
+  "id": "E-00178",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2022-10-26",
   "date": "2022-10-26",
   "action": "hearing_continued",
   "label": "Hearing continued (4–0)",
   "evidence": [
-   "EV-00402",
-   "EV-00403",
-   "EV-00404"
+   "EV-00392",
+   "EV-00393",
+   "EV-00394"
   ],
   "vote": {
    "text": "The motion passed 4 to 0",
@@ -2905,16 +2824,16 @@
   }
  },
  {
-  "id": "E-00184",
+  "id": "E-00179",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2023-03-15",
   "date": "2023-03-15",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00405",
-   "EV-00406",
-   "EV-00407"
+   "EV-00395",
+   "EV-00396",
+   "EV-00397"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2924,16 +2843,16 @@
   }
  },
  {
-  "id": "E-00185",
+  "id": "E-00180",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2023-04-26",
   "date": "2023-04-26",
   "action": "hearing_closed",
   "label": "Hearing closed (4–2)",
   "evidence": [
-   "EV-00408",
-   "EV-00409",
-   "EV-00410"
+   "EV-00398",
+   "EV-00399",
+   "EV-00400"
   ],
   "vote": {
    "text": "The motion passed 4 to 2.",
@@ -2943,28 +2862,109 @@
   }
  },
  {
-  "id": "E-00186",
+  "id": "E-00181",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2023-06-14",
   "date": "2023-06-14",
   "action": "hearing_opened",
   "label": "Public hearing opened",
   "evidence": [
-   "EV-00411"
+   "EV-00401"
   ],
   "vote": null
  },
  {
-  "id": "E-00187",
+  "id": "E-00182",
   "projectKey": "pzc:22-13",
   "docId": "shelton-pzc-minutes-2023-07-26",
   "date": "2023-07-26",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00412",
+   "EV-00402",
+   "EV-00369",
+   "EV-00370"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00183",
+  "projectKey": "pzc:22-13",
+  "docId": "shelton-pzc-minutes-2023-07-26",
+  "date": "2023-07-26",
+  "action": "approved",
+  "label": "Approved (4–2)",
+  "evidence": [
+   "EV-00402",
    "EV-00371",
-   "EV-00372"
+   "EV-00403"
+  ],
+  "vote": {
+   "text": "The motion passed 4 to 2.",
+   "yes": 4,
+   "no": 2,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00184",
+  "projectKey": "pzc:22-14",
+  "docId": "shelton-pzc-minutes-2022-06-14",
+  "date": "2022-06-14",
+  "action": "other",
+  "label": "Discussed (5–0)",
+  "evidence": [
+   "EV-00407",
+   "EV-00408",
+   "EV-00387"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00185",
+  "projectKey": "pzc:22-14",
+  "docId": "shelton-pzc-minutes-2022-06-5",
+  "date": "2022-06-14",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00409"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00186",
+  "projectKey": "pzc:22-14",
+  "docId": "shelton-pzc-minutes-2022-07-2",
+  "date": "2022-07-20",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00410"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00187",
+  "projectKey": "pzc:22-14",
+  "docId": "shelton-pzc-minutes-2022-07-20",
+  "date": "2022-07-20",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
+  "evidence": [
+   "EV-00411",
+   "EV-00412",
+   "EV-00413"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -2975,59 +2975,59 @@
  },
  {
   "id": "E-00188",
-  "projectKey": "pzc:22-13",
-  "docId": "shelton-pzc-minutes-2023-07-26",
-  "date": "2023-07-26",
-  "action": "approved",
-  "label": "Approved (4–2)",
+  "projectKey": "pzc:22-14",
+  "docId": "shelton-pzc-minutes-2022-07-20",
+  "date": "2022-07-20",
+  "action": "other",
+  "label": "Discussed (4–0)",
   "evidence": [
-   "EV-00412",
-   "EV-00373",
-   "EV-00413"
+   "EV-00411",
+   "EV-00414",
+   "EV-00415"
   ],
   "vote": {
-   "text": "The motion passed 4 to 2.",
+   "text": "The motion passed 4 to 0",
    "yes": 4,
-   "no": 2,
+   "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00189",
   "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-06-14",
-  "date": "2022-06-14",
-  "action": "other",
-  "label": "Discussed (5–0)",
+  "docId": "shelton-pzc-minutes-2022-10-19",
+  "date": "2022-10-19",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00416"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00190",
+  "projectKey": "pzc:22-14",
+  "docId": "shelton-pzc-minutes-2022-10-4",
+  "date": "2022-10-19",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
    "EV-00417",
    "EV-00418",
-   "EV-00397"
+   "EV-00419"
   ],
   "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
    "no": 0,
    "result": "passed"
   }
  },
  {
-  "id": "E-00190",
-  "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-06-5",
-  "date": "2022-06-14",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00419"
-  ],
-  "vote": null
- },
- {
   "id": "E-00191",
   "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-07-2",
-  "date": "2022-07-20",
+  "docId": "shelton-pzc-minutes-2022-11-30",
+  "date": "2022-11-30",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
@@ -3038,18 +3038,18 @@
  {
   "id": "E-00192",
   "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-07-20",
-  "date": "2022-07-20",
+  "docId": "shelton-pzc-minutes-2022-11-4",
+  "date": "2022-11-30",
   "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "label": "Hearing continued (5–0)",
   "evidence": [
    "EV-00421",
    "EV-00422",
    "EV-00423"
   ],
   "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
    "no": 0,
    "result": "passed"
   }
@@ -3057,18 +3057,18 @@
  {
   "id": "E-00193",
   "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-07-20",
-  "date": "2022-07-20",
-  "action": "other",
-  "label": "Discussed (4–0)",
+  "docId": "shelton-pzc-minutes-2023-01-18",
+  "date": "2023-01-18",
+  "action": "hearing_closed",
+  "label": "Hearing closed (5–0)",
   "evidence": [
-   "EV-00421",
    "EV-00424",
-   "EV-00425"
+   "EV-00425",
+   "EV-00426"
   ],
   "vote": {
-   "text": "The motion passed 4 to 0",
-   "yes": 4,
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
    "no": 0,
    "result": "passed"
   }
@@ -3076,30 +3076,30 @@
  {
   "id": "E-00194",
   "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-10-19",
-  "date": "2022-10-19",
+  "docId": "shelton-pzc-minutes-2023-05-10",
+  "date": "2023-05-10",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00426"
+   "EV-00427"
   ],
   "vote": null
  },
  {
   "id": "E-00195",
   "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-10-4",
-  "date": "2022-10-19",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "docId": "shelton-pzc-minutes-2023-06-21",
+  "date": "2023-06-21",
+  "action": "other",
+  "label": "Discussed (5–0)",
   "evidence": [
-   "EV-00427",
    "EV-00428",
-   "EV-00429"
+   "EV-00429",
+   "EV-00430"
   ],
   "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
+   "text": "The motion passed 5 to 0",
+   "yes": 5,
    "no": 0,
    "result": "passed"
   }
@@ -3107,26 +3107,33 @@
  {
   "id": "E-00196",
   "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-11-30",
-  "date": "2022-11-30",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
+  "docId": "shelton-pzc-minutes-2023-06-21",
+  "date": "2023-06-21",
+  "action": "approved",
+  "label": "Approved (5–0)",
   "evidence": [
+   "EV-00428",
+   "EV-00431",
    "EV-00430"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 5 to 0",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00197",
-  "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2022-11-4",
-  "date": "2022-11-30",
-  "action": "hearing_continued",
-  "label": "Hearing continued (5–0)",
+  "projectKey": "pzc:22-15",
+  "docId": "shelton-pzc-minutes-2022-06-14",
+  "date": "2022-06-14",
+  "action": "other",
+  "label": "Discussed (5–0)",
   "evidence": [
-   "EV-00431",
-   "EV-00432",
-   "EV-00433"
+   "EV-00435",
+   "EV-00436",
+   "EV-00387"
   ],
   "vote": {
    "text": "The motion passed 5 to 0.",
@@ -3137,28 +3144,9 @@
  },
  {
   "id": "E-00198",
-  "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2023-01-18",
-  "date": "2023-01-18",
-  "action": "hearing_closed",
-  "label": "Hearing closed (5–0)",
-  "evidence": [
-   "EV-00434",
-   "EV-00435",
-   "EV-00436"
-  ],
-  "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00199",
-  "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2023-05-10",
-  "date": "2023-05-10",
+  "projectKey": "pzc:22-15",
+  "docId": "shelton-pzc-minutes-2022-06-5",
+  "date": "2022-06-14",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
@@ -3167,133 +3155,64 @@
   "vote": null
  },
  {
-  "id": "E-00200",
-  "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2023-06-21",
-  "date": "2023-06-21",
-  "action": "other",
-  "label": "Discussed (5–0)",
-  "evidence": [
-   "EV-00438",
-   "EV-00439",
-   "EV-00440"
-  ],
-  "vote": {
-   "text": "The motion passed 5 to 0",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00201",
-  "projectKey": "pzc:22-14",
-  "docId": "shelton-pzc-minutes-2023-06-21",
-  "date": "2023-06-21",
-  "action": "approved",
-  "label": "Approved (5–0)",
-  "evidence": [
-   "EV-00438",
-   "EV-00441",
-   "EV-00440"
-  ],
-  "vote": {
-   "text": "The motion passed 5 to 0",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00202",
-  "projectKey": "pzc:22-15",
-  "docId": "shelton-pzc-minutes-2022-06-14",
-  "date": "2022-06-14",
-  "action": "other",
-  "label": "Discussed (5–0)",
-  "evidence": [
-   "EV-00445",
-   "EV-00446",
-   "EV-00397"
-  ],
-  "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00203",
-  "projectKey": "pzc:22-15",
-  "docId": "shelton-pzc-minutes-2022-06-5",
-  "date": "2022-06-14",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00447"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00204",
+  "id": "E-00199",
   "projectKey": "pzc:22-15",
   "docId": "shelton-pzc-minutes-2022-08-6",
   "date": "2022-07-20",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00448"
+   "EV-00438"
   ],
   "vote": null
  },
  {
-  "id": "E-00205",
+  "id": "E-00200",
   "projectKey": "pzc:22-15",
   "docId": "shelton-pzc-minutes-2022-08-17",
   "date": "2022-08-17",
   "action": "other",
   "label": "Discussed",
   "evidence": [
-   "EV-00449"
+   "EV-00439"
   ],
   "vote": null
  },
  {
-  "id": "E-00206",
+  "id": "E-00201",
   "projectKey": "pzc:22-15",
   "docId": "shelton-pzc-minutes-2022-08-5",
   "date": "2022-08-17",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00450"
+   "EV-00440"
   ],
   "vote": null
  },
  {
-  "id": "E-00207",
+  "id": "E-00202",
   "projectKey": "pzc:22-15",
   "docId": "shelton-pzc-minutes-2022-10-19",
   "date": "2022-10-19",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00451"
+   "EV-00441"
   ],
   "vote": null
  },
  {
-  "id": "E-00208",
+  "id": "E-00203",
   "projectKey": "pzc:22-15",
   "docId": "shelton-pzc-minutes-2022-10-4",
   "date": "2022-10-19",
   "action": "hearing_closed",
   "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00452",
-   "EV-00453",
-   "EV-00429"
+   "EV-00442",
+   "EV-00443",
+   "EV-00419"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -3303,28 +3222,109 @@
   }
  },
  {
-  "id": "E-00209",
+  "id": "E-00204",
   "projectKey": "pzc:22-15",
   "docId": "shelton-pzc-minutes-2022-10-2",
   "date": "2022-10-26",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00454"
+   "EV-00444"
   ],
   "vote": null
  },
  {
-  "id": "E-00210",
+  "id": "E-00205",
   "projectKey": "pzc:22-15",
   "docId": "shelton-pzc-minutes-2022-10-26",
   "date": "2022-10-26",
   "action": "other",
   "label": "Discussed (5–0)",
   "evidence": [
-   "EV-00455",
+   "EV-00445",
+   "EV-00446",
+   "EV-00447"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00206",
+  "projectKey": "pzc:22-17",
+  "docId": "shelton-pzc-minutes-2022-06-14",
+  "date": "2022-06-14",
+  "action": "other",
+  "label": "Discussed (5–0)",
+  "evidence": [
+   "EV-00449",
+   "EV-00450",
+   "EV-00387"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00207",
+  "projectKey": "pzc:22-17",
+  "docId": "shelton-pzc-minutes-2022-06-5",
+  "date": "2022-06-14",
+  "action": "other",
+  "label": "Discussed",
+  "evidence": [
+   "EV-00451"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00208",
+  "projectKey": "pzc:22-17",
+  "docId": "shelton-pzc-minutes-2022-09-21",
+  "date": "2022-09-21",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00452"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00209",
+  "projectKey": "pzc:22-17",
+  "docId": "shelton-pzc-minutes-2022-09-4",
+  "date": "2022-09-21",
+  "action": "hearing_continued",
+  "label": "Hearing continued (5–0)",
+  "evidence": [
+   "EV-00453",
+   "EV-00454",
+   "EV-00455"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00210",
+  "projectKey": "pzc:22-17",
+  "docId": "shelton-pzc-minutes-2022-11-16",
+  "date": "2022-11-16",
+  "action": "hearing_continued",
+  "label": "Hearing continued (5–0)",
+  "evidence": [
    "EV-00456",
-   "EV-00457"
+   "EV-00457",
+   "EV-00458"
   ],
   "vote": {
    "text": "The motion passed 5 to 0.",
@@ -3336,61 +3336,54 @@
  {
   "id": "E-00211",
   "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2022-06-14",
-  "date": "2022-06-14",
-  "action": "other",
-  "label": "Discussed (5–0)",
+  "docId": "shelton-pzc-minutes-2022-11-2",
+  "date": "2022-11-16",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
   "evidence": [
-   "EV-00459",
-   "EV-00460",
-   "EV-00397"
+   "EV-00459"
   ],
-  "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00212",
   "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2022-06-5",
-  "date": "2022-06-14",
-  "action": "other",
-  "label": "Discussed",
+  "docId": "shelton-pzc-minutes-2023-01-18",
+  "date": "2023-01-18",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00461"
+   "EV-00460"
   ],
   "vote": null
  },
  {
   "id": "E-00213",
   "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2022-09-21",
-  "date": "2022-09-21",
+  "docId": "shelton-pzc-minutes-2023-05-10",
+  "date": "2023-05-10",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00462"
+   "EV-00461"
   ],
   "vote": null
  },
  {
   "id": "E-00214",
   "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2022-09-4",
-  "date": "2022-09-21",
-  "action": "hearing_continued",
-  "label": "Hearing continued (5–0)",
+  "docId": "shelton-pzc-minutes-2023-06-14",
+  "date": "2023-06-14",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
+   "EV-00462",
    "EV-00463",
-   "EV-00464",
-   "EV-00465"
+   "EV-00464"
   ],
   "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
    "no": 0,
    "result": "passed"
   }
@@ -3398,107 +3391,33 @@
  {
   "id": "E-00215",
   "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2022-11-16",
-  "date": "2022-11-16",
-  "action": "hearing_continued",
-  "label": "Hearing continued (5–0)",
+  "docId": "shelton-pzc-minutes-2023-06-14",
+  "date": "2023-06-14",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00466",
-   "EV-00467",
-   "EV-00468"
+   "EV-00462",
+   "EV-00465",
+   "EV-00464"
   ],
   "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
    "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00216",
-  "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2022-11-2",
-  "date": "2022-11-16",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00469"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00217",
-  "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2023-01-18",
-  "date": "2023-01-18",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
-  "evidence": [
-   "EV-00470"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00218",
-  "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2023-05-10",
-  "date": "2023-05-10",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00471"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00219",
-  "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2023-06-14",
-  "date": "2023-06-14",
-  "action": "other",
-  "label": "Discussed (6–0)",
-  "evidence": [
-   "EV-00472",
-   "EV-00473",
-   "EV-00474"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00220",
-  "projectKey": "pzc:22-17",
-  "docId": "shelton-pzc-minutes-2023-06-14",
-  "date": "2023-06-14",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-00472",
-   "EV-00475",
-   "EV-00474"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00221",
   "projectKey": "pzc:22-25",
   "docId": "shelton-pzc-minutes-2022-10-11",
   "date": "2022-10-11",
   "action": "hearing_set",
   "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00479",
-   "EV-00480",
-   "EV-00481"
+   "EV-00469",
+   "EV-00470",
+   "EV-00471"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -3508,40 +3427,40 @@
   }
  },
  {
-  "id": "E-00222",
+  "id": "E-00217",
   "projectKey": "pzc:22-25",
   "docId": "shelton-pzc-minutes-2022-10-3",
   "date": "2022-10-11",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00482"
+   "EV-00472"
   ],
   "vote": null
  },
  {
-  "id": "E-00223",
+  "id": "E-00218",
   "projectKey": "pzc:22-25",
   "docId": "shelton-pzc-minutes-2022-11-30",
   "date": "2022-11-30",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00483"
+   "EV-00473"
   ],
   "vote": null
  },
  {
-  "id": "E-00224",
+  "id": "E-00219",
   "projectKey": "pzc:22-25",
   "docId": "shelton-pzc-minutes-2022-11-4",
   "date": "2022-11-30",
   "action": "hearing_continued",
   "label": "Hearing continued (5–0)",
   "evidence": [
-   "EV-00484",
-   "EV-00485",
-   "EV-00433"
+   "EV-00474",
+   "EV-00475",
+   "EV-00423"
   ],
   "vote": {
    "text": "The motion passed 5 to 0.",
@@ -3551,16 +3470,16 @@
   }
  },
  {
-  "id": "E-00225",
+  "id": "E-00220",
   "projectKey": "pzc:22-25",
   "docId": "shelton-pzc-minutes-2023-01-18",
   "date": "2023-01-18",
   "action": "hearing_continued",
   "label": "Hearing continued (5–0)",
   "evidence": [
-   "EV-00486",
-   "EV-00487",
-   "EV-00488"
+   "EV-00476",
+   "EV-00477",
+   "EV-00478"
   ],
   "vote": {
    "text": "The motion passed 5 to 0",
@@ -3570,12 +3489,74 @@
   }
  },
  {
-  "id": "E-00226",
+  "id": "E-00221",
   "projectKey": "pzc:22-25",
   "docId": "shelton-pzc-minutes-2023-02-16",
   "date": "2023-02-16",
   "action": "hearing_closed",
   "label": "Hearing closed (5–0)",
+  "evidence": [
+   "EV-00479",
+   "EV-00480",
+   "EV-00481"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00222",
+  "projectKey": "pzc:22-25",
+  "docId": "shelton-pzc-minutes-2023-03-08",
+  "date": "2023-03-08",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
+  "evidence": [
+   "EV-00482"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00223",
+  "projectKey": "pzc:22-25",
+  "docId": "shelton-pzc-minutes-2023-04-26",
+  "date": "2023-04-26",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00483",
+   "EV-00484",
+   "EV-00485"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00224",
+  "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2022-11-09",
+  "date": "2022-11-09",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00488"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00225",
+  "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2022-11-3",
+  "date": "2022-11-09",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (5–0)",
   "evidence": [
    "EV-00489",
    "EV-00490",
@@ -3589,24 +3570,24 @@
   }
  },
  {
-  "id": "E-00227",
-  "projectKey": "pzc:22-25",
-  "docId": "shelton-pzc-minutes-2023-03-08",
-  "date": "2023-03-08",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "id": "E-00226",
+  "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2023-02-22",
+  "date": "2023-02-22",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
   "evidence": [
    "EV-00492"
   ],
   "vote": null
  },
  {
-  "id": "E-00228",
-  "projectKey": "pzc:22-25",
-  "docId": "shelton-pzc-minutes-2023-04-26",
-  "date": "2023-04-26",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "id": "E-00227",
+  "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2023-12-13",
+  "date": "2023-12-13",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
    "EV-00493",
    "EV-00494",
@@ -3620,28 +3601,128 @@
   }
  },
  {
+  "id": "E-00228",
+  "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2023-12-20",
+  "date": "2023-12-20",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
+  "evidence": [
+   "EV-00496",
+   "EV-00497",
+   "EV-00498"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
   "id": "E-00229",
   "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2022-11-09",
-  "date": "2022-11-09",
+  "docId": "shelton-pzc-minutes-2024-01-10",
+  "date": "2024-01-10",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-00498"
+   "EV-00499"
   ],
   "vote": null
  },
  {
   "id": "E-00230",
   "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2024-02-14",
+  "date": "2024-02-14",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00500",
+   "EV-00501",
+   "EV-00502"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00231",
+  "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2024-02-14",
+  "date": "2024-02-14",
+  "action": "denied",
+  "label": "Denied (6–0)",
+  "evidence": [
+   "EV-00500",
+   "EV-00503",
+   "EV-00502"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00232",
+  "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2025-06-25",
+  "date": "2025-06-25",
+  "action": "other",
+  "label": "Discussed",
+  "evidence": [
+   "EV-00504"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00233",
+  "projectKey": "pzc:22-26",
+  "docId": "shelton-pzc-minutes-2025-07-09",
+  "date": "2025-07-09",
+  "action": "approved",
+  "label": "Approved (6–0)",
+  "evidence": [
+   "EV-00505",
+   "EV-00506",
+   "EV-00507"
+  ],
+  "vote": {
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00234",
+  "projectKey": "pzc:22-28",
+  "docId": "shelton-pzc-minutes-2022-11-09",
+  "date": "2022-11-09",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00511"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00235",
+  "projectKey": "pzc:22-28",
   "docId": "shelton-pzc-minutes-2022-11-3",
   "date": "2022-11-09",
   "action": "hearing_set",
   "label": "Accepted for review; hearing scheduled (5–0)",
   "evidence": [
-   "EV-00499",
-   "EV-00500",
-   "EV-00501"
+   "EV-00512",
+   "EV-00513",
+   "EV-00491"
   ],
   "vote": {
    "text": "The motion passed 5 to 0.",
@@ -3651,97 +3732,16 @@
   }
  },
  {
-  "id": "E-00231",
-  "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2023-02-22",
-  "date": "2023-02-22",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00502"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00232",
-  "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2023-12-13",
-  "date": "2023-12-13",
+  "id": "E-00236",
+  "projectKey": "pzc:22-28",
+  "docId": "shelton-pzc-minutes-2023-01-25",
+  "date": "2023-01-25",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00503",
-   "EV-00504",
-   "EV-00505"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00233",
-  "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2023-12-20",
-  "date": "2023-12-20",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
-  "evidence": [
-   "EV-00506",
-   "EV-00507",
-   "EV-00508"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00234",
-  "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2024-01-10",
-  "date": "2024-01-10",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00509"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00235",
-  "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2024-02-14",
-  "date": "2024-02-14",
-  "action": "other",
-  "label": "Discussed (6–0)",
-  "evidence": [
-   "EV-00510",
-   "EV-00511",
-   "EV-00512"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00236",
-  "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2024-02-14",
-  "date": "2024-02-14",
-  "action": "denied",
-  "label": "Denied (6–0)",
-  "evidence": [
-   "EV-00510",
-   "EV-00513",
-   "EV-00512"
+   "EV-00514",
+   "EV-00515",
+   "EV-00516"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -3752,77 +3752,15 @@
  },
  {
   "id": "E-00237",
-  "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2025-06-25",
-  "date": "2025-06-25",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00514"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00238",
-  "projectKey": "pzc:22-26",
-  "docId": "shelton-pzc-minutes-2025-07-09",
-  "date": "2025-07-09",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-00515",
-   "EV-00516",
-   "EV-00517"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00239",
   "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2022-11-09",
-  "date": "2022-11-09",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00521"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00240",
-  "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2022-11-3",
-  "date": "2022-11-09",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (5–0)",
-  "evidence": [
-   "EV-00522",
-   "EV-00523",
-   "EV-00501"
-  ],
-  "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00241",
-  "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2023-01-25",
-  "date": "2023-01-25",
+  "docId": "shelton-pzc-minutes-2023-03-15",
+  "date": "2023-03-15",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00524",
-   "EV-00525",
-   "EV-00526"
+   "EV-00517",
+   "EV-00518",
+   "EV-00397"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -3832,16 +3770,92 @@
   }
  },
  {
+  "id": "E-00238",
+  "projectKey": "pzc:22-28",
+  "docId": "shelton-pzc-minutes-2023-04-19",
+  "date": "2023-04-19",
+  "action": "hearing_continued",
+  "label": "Hearing continued (5–0)",
+  "evidence": [
+   "EV-00519",
+   "EV-00520",
+   "EV-00521"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00239",
+  "projectKey": "pzc:22-28",
+  "docId": "shelton-pzc-minutes-2023-04-19",
+  "date": "2023-04-19",
+  "action": "other",
+  "label": "Discussed (4–0)",
+  "evidence": [
+   "EV-00519",
+   "EV-00522",
+   "EV-00523"
+  ],
+  "vote": {
+   "text": "The motion passed 4 to 0",
+   "yes": 4,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00240",
+  "projectKey": "pzc:22-28",
+  "docId": "shelton-pzc-minutes-2023-04-19",
+  "date": "2023-04-19",
+  "action": "other",
+  "label": "Discussed (4–0)",
+  "evidence": [
+   "EV-00519",
+   "EV-00524",
+   "EV-00523"
+  ],
+  "vote": {
+   "text": "The motion passed 4 to 0",
+   "yes": 4,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00241",
+  "projectKey": "pzc:22-28",
+  "docId": "shelton-pzc-minutes-2023-04-19",
+  "date": "2023-04-19",
+  "action": "other",
+  "label": "Discussed (5–0)",
+  "evidence": [
+   "EV-00519",
+   "EV-00525",
+   "EV-00521"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
   "id": "E-00242",
   "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2023-03-15",
-  "date": "2023-03-15",
+  "docId": "shelton-pzc-minutes-2023-05-24",
+  "date": "2023-05-24",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
+   "EV-00526",
    "EV-00527",
-   "EV-00528",
-   "EV-00407"
+   "EV-00528"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -3853,37 +3867,37 @@
  {
   "id": "E-00243",
   "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2023-04-19",
-  "date": "2023-04-19",
-  "action": "hearing_continued",
-  "label": "Hearing continued (5–0)",
+  "docId": "shelton-pzc-minutes-2023-12-13",
+  "date": "2023-12-13",
+  "action": "hearing_closed",
+  "label": "Hearing closed (4–2) — motion failed",
   "evidence": [
    "EV-00529",
    "EV-00530",
    "EV-00531"
   ],
   "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
+   "text": "The motion failed 4 to 2.",
+   "yes": 4,
+   "no": 2,
+   "result": "failed"
   }
  },
  {
   "id": "E-00244",
   "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2023-04-19",
-  "date": "2023-04-19",
-  "action": "other",
-  "label": "Discussed (4–0)",
+  "docId": "shelton-pzc-minutes-2024-01-10",
+  "date": "2024-01-10",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00529",
    "EV-00532",
-   "EV-00533"
+   "EV-00533",
+   "EV-00534"
   ],
   "vote": {
-   "text": "The motion passed 4 to 0",
-   "yes": 4,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
    "no": 0,
    "result": "passed"
   }
@@ -3891,18 +3905,18 @@
  {
   "id": "E-00245",
   "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2023-04-19",
-  "date": "2023-04-19",
+  "docId": "shelton-pzc-minutes-2027-03-27",
+  "date": "2024-03-27",
   "action": "other",
-  "label": "Discussed (4–0)",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00529",
-   "EV-00534",
-   "EV-00533"
+   "EV-00535",
+   "EV-00536",
+   "EV-00537"
   ],
   "vote": {
-   "text": "The motion passed 4 to 0",
-   "yes": 4,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
    "no": 0,
    "result": "passed"
   }
@@ -3910,33 +3924,33 @@
  {
   "id": "E-00246",
   "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2023-04-19",
-  "date": "2023-04-19",
-  "action": "other",
-  "label": "Discussed (5–0)",
+  "docId": "shelton-pzc-minutes-2027-03-27",
+  "date": "2024-03-27",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00529",
    "EV-00535",
-   "EV-00531"
+   "EV-00538",
+   "EV-00537"
   ],
   "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
    "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00247",
-  "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2023-05-24",
-  "date": "2023-05-24",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "projectKey": "pzc:czc:2023-04-12:jennifer lauren van bomel at 21 providence avenue for an in ",
+  "docId": "shelton-pzc-minutes-2023-04-12",
+  "date": "2023-04-12",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00536",
-   "EV-00537",
-   "EV-00538"
+   "EV-00540",
+   "EV-00541",
+   "EV-00542"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -3947,34 +3961,34 @@
  },
  {
   "id": "E-00248",
-  "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2023-12-13",
-  "date": "2023-12-13",
-  "action": "hearing_closed",
-  "label": "Hearing closed (4–2) — motion failed",
+  "projectKey": "pzc:23-08",
+  "docId": "shelton-pzc-minutes-2023-04-12",
+  "date": "2023-04-12",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00539",
-   "EV-00540",
-   "EV-00541"
+   "EV-00544",
+   "EV-00545",
+   "EV-00542"
   ],
   "vote": {
-   "text": "The motion failed 4 to 2.",
-   "yes": 4,
-   "no": 2,
-   "result": "failed"
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
   }
  },
  {
   "id": "E-00249",
-  "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2024-01-10",
-  "date": "2024-01-10",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "projectKey": "pzc:23-08",
+  "docId": "shelton-pzc-minutes-2023-06-21",
+  "date": "2023-06-21",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00542",
-   "EV-00543",
-   "EV-00544"
+   "EV-00546",
+   "EV-00547",
+   "EV-00548"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -3985,15 +3999,15 @@
  },
  {
   "id": "E-00250",
-  "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2027-03-27",
-  "date": "2024-03-27",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:23-08",
+  "docId": "shelton-pzc-minutes-2023-07-26",
+  "date": "2023-07-26",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00545",
-   "EV-00546",
-   "EV-00547"
+   "EV-00549",
+   "EV-00550",
+   "EV-00370"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4004,15 +4018,15 @@
  },
  {
   "id": "E-00251",
-  "projectKey": "pzc:22-28",
-  "docId": "shelton-pzc-minutes-2027-03-27",
-  "date": "2024-03-27",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:23-08",
+  "docId": "shelton-pzc-minutes-2024-04-10",
+  "date": "2024-04-10",
+  "action": "withdrawn",
+  "label": "Withdrawn (6–0)",
   "evidence": [
-   "EV-00545",
-   "EV-00548",
-   "EV-00547"
+   "EV-00551",
+   "EV-00552",
+   "EV-00553"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4023,49 +4037,11 @@
  },
  {
   "id": "E-00252",
-  "projectKey": "pzc:czc:2023-04-12:jennifer lauren van bomel at 21 providence avenue for an in ",
-  "docId": "shelton-pzc-minutes-2023-04-12",
-  "date": "2023-04-12",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-00550",
-   "EV-00551",
-   "EV-00552"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00253",
-  "projectKey": "pzc:23-08",
-  "docId": "shelton-pzc-minutes-2023-04-12",
-  "date": "2023-04-12",
+  "projectKey": "pzc:23-09",
+  "docId": "shelton-pzc-minutes-2023-05-10",
+  "date": "2023-05-10",
   "action": "hearing_set",
   "label": "Accepted for review; hearing scheduled (6–0)",
-  "evidence": [
-   "EV-00554",
-   "EV-00555",
-   "EV-00552"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00254",
-  "projectKey": "pzc:23-08",
-  "docId": "shelton-pzc-minutes-2023-06-21",
-  "date": "2023-06-21",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
   "evidence": [
    "EV-00556",
    "EV-00557",
@@ -4079,73 +4055,97 @@
   }
  },
  {
-  "id": "E-00255",
-  "projectKey": "pzc:23-08",
-  "docId": "shelton-pzc-minutes-2023-07-26",
-  "date": "2023-07-26",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
-  "evidence": [
-   "EV-00559",
-   "EV-00560",
-   "EV-00372"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00256",
-  "projectKey": "pzc:23-08",
-  "docId": "shelton-pzc-minutes-2024-04-10",
-  "date": "2024-04-10",
-  "action": "withdrawn",
-  "label": "Withdrawn (6–0)",
-  "evidence": [
-   "EV-00561",
-   "EV-00562",
-   "EV-00563"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00257",
-  "projectKey": "pzc:23-09",
-  "docId": "shelton-pzc-minutes-2023-05-10",
-  "date": "2023-05-10",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
-  "evidence": [
-   "EV-00566",
-   "EV-00567",
-   "EV-00568"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00258",
+  "id": "E-00253",
   "projectKey": "pzc:23-09",
   "docId": "shelton-pzc-minutes-2023-05-24",
   "date": "2023-05-24",
   "action": "hearing_closed",
   "label": "Hearing closed (6–0)",
   "evidence": [
+   "EV-00559",
+   "EV-00560",
+   "EV-00528"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00254",
+  "projectKey": "pzc:23-09",
+  "docId": "shelton-pzc-minutes-2023-05-24",
+  "date": "2023-05-24",
+  "action": "approved",
+  "label": "Approved (6–0)",
+  "evidence": [
+   "EV-00559",
+   "EV-00561",
+   "EV-00528"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00255",
+  "projectKey": "pzc:23-13",
+  "docId": "shelton-pzc-minutes-2023-08-09",
+  "date": "2023-08-09",
+  "action": "filed",
+  "label": "Accepted for review (5–0)",
+  "evidence": [
+   "EV-00563",
+   "EV-00564",
+   "EV-00565"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00256",
+  "projectKey": "pzc:23-13",
+  "docId": "shelton-pzc-minutes-2023-08-30",
+  "date": "2023-08-30",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00566"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00257",
+  "projectKey": "pzc:23-13",
+  "docId": "shelton-pzc-minutes-2023-11-08",
+  "date": "2023-11-08",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
+  "evidence": [
+   "EV-00567"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00258",
+  "projectKey": "pzc:23-13",
+  "docId": "shelton-pzc-minutes-2024-01-10",
+  "date": "2024-01-10",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00568",
    "EV-00569",
-   "EV-00570",
-   "EV-00538"
+   "EV-00534"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4156,15 +4156,15 @@
  },
  {
   "id": "E-00259",
-  "projectKey": "pzc:23-09",
-  "docId": "shelton-pzc-minutes-2023-05-24",
-  "date": "2023-05-24",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:23-13",
+  "docId": "shelton-pzc-minutes-2024-01-10",
+  "date": "2024-01-10",
+  "action": "denied",
+  "label": "Denied (6–0)",
   "evidence": [
-   "EV-00569",
-   "EV-00571",
-   "EV-00538"
+   "EV-00568",
+   "EV-00570",
+   "EV-00534"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4176,14 +4176,33 @@
  {
   "id": "E-00260",
   "projectKey": "pzc:23-13",
-  "docId": "shelton-pzc-minutes-2023-08-09",
-  "date": "2023-08-09",
-  "action": "filed",
-  "label": "Accepted for review (5–0)",
+  "docId": "shelton-pzc-minutes-2025-05-28",
+  "date": "2025-05-28",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00573",
+   "EV-00571",
+   "EV-00572",
+   "EV-00573"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00261",
+  "projectKey": "pzc:23-13",
+  "docId": "shelton-pzc-minutes-2025-06-25",
+  "date": "2025-06-25",
+  "action": "other",
+  "label": "Discussed (5–0)",
+  "evidence": [
    "EV-00574",
-   "EV-00575"
+   "EV-00575",
+   "EV-00152"
   ],
   "vote": {
    "text": "The motion passed 5 to 0.",
@@ -4193,78 +4212,66 @@
   }
  },
  {
-  "id": "E-00261",
-  "projectKey": "pzc:23-13",
-  "docId": "shelton-pzc-minutes-2023-08-30",
-  "date": "2023-08-30",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00576"
-  ],
-  "vote": null
- },
- {
   "id": "E-00262",
   "projectKey": "pzc:23-13",
-  "docId": "shelton-pzc-minutes-2023-11-08",
-  "date": "2023-11-08",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "docId": "shelton-pzc-minutes-2025-06-25",
+  "date": "2025-06-25",
+  "action": "approved",
+  "label": "Approved (5–0)",
   "evidence": [
-   "EV-00577"
+   "EV-00574",
+   "EV-00576",
+   "EV-00152"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00263",
-  "projectKey": "pzc:23-13",
-  "docId": "shelton-pzc-minutes-2024-01-10",
-  "date": "2024-01-10",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:23-14",
+  "docId": "shelton-pzc-minutes-2023-08-09",
+  "date": "2023-08-09",
+  "action": "filed",
+  "label": "Accepted for review (5–0)",
   "evidence": [
-   "EV-00578",
    "EV-00579",
-   "EV-00544"
+   "EV-00580",
+   "EV-00565"
   ],
   "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
+   "text": "The motion passed 5 to 0.",
+   "yes": 5,
    "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00264",
-  "projectKey": "pzc:23-13",
-  "docId": "shelton-pzc-minutes-2024-01-10",
-  "date": "2024-01-10",
-  "action": "denied",
-  "label": "Denied (6–0)",
+  "projectKey": "pzc:23-14",
+  "docId": "shelton-pzc-minutes-2023-08-30",
+  "date": "2023-08-30",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00578",
-   "EV-00580",
-   "EV-00544"
+   "EV-00581"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00265",
-  "projectKey": "pzc:23-13",
-  "docId": "shelton-pzc-minutes-2025-05-28",
-  "date": "2025-05-28",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "projectKey": "pzc:23-14",
+  "docId": "shelton-pzc-minutes-2023-09-20",
+  "date": "2023-09-20",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00581",
    "EV-00582",
-   "EV-00583"
+   "EV-00583",
+   "EV-00584"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4275,15 +4282,15 @@
  },
  {
   "id": "E-00266",
-  "projectKey": "pzc:23-13",
-  "docId": "shelton-pzc-minutes-2025-06-25",
-  "date": "2025-06-25",
-  "action": "other",
-  "label": "Discussed (5–0)",
+  "projectKey": "pzc:23-14",
+  "docId": "shelton-pzc-minutes-2023-10-18",
+  "date": "2023-10-18",
+  "action": "hearing_closed",
+  "label": "Hearing closed (5–0)",
   "evidence": [
-   "EV-00584",
    "EV-00585",
-   "EV-00152"
+   "EV-00586",
+   "EV-00587"
   ],
   "vote": {
    "text": "The motion passed 5 to 0.",
@@ -4294,65 +4301,27 @@
  },
  {
   "id": "E-00267",
-  "projectKey": "pzc:23-13",
-  "docId": "shelton-pzc-minutes-2025-06-25",
-  "date": "2025-06-25",
-  "action": "approved",
-  "label": "Approved (5–0)",
-  "evidence": [
-   "EV-00584",
-   "EV-00586",
-   "EV-00152"
-  ],
-  "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00268",
   "projectKey": "pzc:23-14",
-  "docId": "shelton-pzc-minutes-2023-08-09",
-  "date": "2023-08-09",
-  "action": "filed",
-  "label": "Accepted for review (5–0)",
-  "evidence": [
-   "EV-00589",
-   "EV-00590",
-   "EV-00575"
-  ],
-  "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00269",
-  "projectKey": "pzc:23-14",
-  "docId": "shelton-pzc-minutes-2023-08-30",
-  "date": "2023-08-30",
+  "docId": "shelton-pzc-minutes-2023-11-08",
+  "date": "2023-11-08",
   "action": "hearing_opened",
   "label": "Public hearing opened",
   "evidence": [
-   "EV-00591"
+   "EV-00588"
   ],
   "vote": null
  },
  {
-  "id": "E-00270",
+  "id": "E-00268",
   "projectKey": "pzc:23-14",
-  "docId": "shelton-pzc-minutes-2023-09-20",
-  "date": "2023-09-20",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "docId": "shelton-pzc-minutes-2024-01-31",
+  "date": "2024-01-31",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00592",
-   "EV-00593",
-   "EV-00594"
+   "EV-00589",
+   "EV-00590",
+   "EV-00591"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4362,43 +4331,43 @@
   }
  },
  {
-  "id": "E-00271",
+  "id": "E-00269",
   "projectKey": "pzc:23-14",
-  "docId": "shelton-pzc-minutes-2023-10-18",
-  "date": "2023-10-18",
-  "action": "hearing_closed",
-  "label": "Hearing closed (5–0)",
+  "docId": "shelton-pzc-minutes-2024-01-31",
+  "date": "2024-01-31",
+  "action": "denied",
+  "label": "Denied (6–0)",
   "evidence": [
-   "EV-00595",
-   "EV-00596",
-   "EV-00597"
+   "EV-00589",
+   "EV-00592",
+   "EV-00591"
   ],
   "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
    "no": 0,
    "result": "passed"
   }
  },
  {
-  "id": "E-00272",
-  "projectKey": "pzc:23-14",
-  "docId": "shelton-pzc-minutes-2023-11-08",
-  "date": "2023-11-08",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "id": "E-00270",
+  "projectKey": "pzc:czc:2023-09-13:lucien dimeo 36 birchbank road for an in law",
+  "docId": "shelton-pzc-minutes-2023-09-13",
+  "date": "2023-09-13",
+  "action": "other",
+  "label": "Discussed",
   "evidence": [
-   "EV-00598"
+   "EV-00597"
   ],
   "vote": null
  },
  {
-  "id": "E-00273",
-  "projectKey": "pzc:23-14",
-  "docId": "shelton-pzc-minutes-2024-01-31",
-  "date": "2024-01-31",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "id": "E-00271",
+  "projectKey": "pzc:23-15",
+  "docId": "shelton-pzc-minutes-2023-09-13",
+  "date": "2023-09-13",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
    "EV-00599",
    "EV-00600",
@@ -4412,16 +4381,54 @@
   }
  },
  {
-  "id": "E-00274",
-  "projectKey": "pzc:23-14",
-  "docId": "shelton-pzc-minutes-2024-01-31",
-  "date": "2024-01-31",
-  "action": "denied",
-  "label": "Denied (6–0)",
+  "id": "E-00272",
+  "projectKey": "pzc:23-15",
+  "docId": "shelton-pzc-minutes-2023-09-27",
+  "date": "2023-09-27",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00599",
    "EV-00602",
-   "EV-00601"
+   "EV-00603",
+   "EV-00604"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00273",
+  "projectKey": "pzc:23-15",
+  "docId": "shelton-pzc-minutes-2023-09-27",
+  "date": "2023-09-27",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
+  "evidence": [
+   "EV-00602",
+   "EV-00605",
+   "EV-00604"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00274",
+  "projectKey": "pzc:23-15",
+  "docId": "shelton-pzc-minutes-2023-09-27",
+  "date": "2023-09-27",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
+  "evidence": [
+   "EV-00602",
+   "EV-00606",
+   "EV-00604"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4432,65 +4439,59 @@
  },
  {
   "id": "E-00275",
-  "projectKey": "pzc:czc:2023-09-13:lucien dimeo 36 birchbank road for an in law",
-  "docId": "shelton-pzc-minutes-2023-09-13",
-  "date": "2023-09-13",
-  "action": "other",
-  "label": "Discussed",
+  "projectKey": "pzc:23-15",
+  "docId": "shelton-pzc-minutes-2024-01-17",
+  "date": "2024-01-17",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00607"
+   "EV-00607",
+   "EV-00608",
+   "EV-00609"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00276",
   "projectKey": "pzc:23-15",
-  "docId": "shelton-pzc-minutes-2023-09-13",
-  "date": "2023-09-13",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
+  "docId": "shelton-pzc-minutes-2024-02-14",
+  "date": "2024-02-14",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00609",
-   "EV-00610",
-   "EV-00611"
+   "EV-00610"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00277",
   "projectKey": "pzc:23-15",
-  "docId": "shelton-pzc-minutes-2023-09-27",
-  "date": "2023-09-27",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "docId": "shelton-pzc-minutes-2024-03-13",
+  "date": "2024-03-13",
+  "action": "withdrawn",
+  "label": "Withdrawn",
   "evidence": [
-   "EV-00612",
-   "EV-00613",
-   "EV-00614"
+   "EV-00611",
+   "EV-00612"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00278",
-  "projectKey": "pzc:23-15",
-  "docId": "shelton-pzc-minutes-2023-09-27",
-  "date": "2023-09-27",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "projectKey": "pzc:23-17",
+  "docId": "shelton-pzc-minutes-2023-09-13",
+  "date": "2023-09-13",
+  "action": "filed",
+  "label": "Accepted for review (6–0)",
   "evidence": [
-   "EV-00612",
-   "EV-00615",
-   "EV-00614"
+   "EV-00616",
+   "EV-00617",
+   "EV-00601"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4501,78 +4502,79 @@
  },
  {
   "id": "E-00279",
-  "projectKey": "pzc:23-15",
-  "docId": "shelton-pzc-minutes-2023-09-27",
-  "date": "2023-09-27",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "projectKey": "pzc:23-17",
+  "docId": "shelton-pzc-minutes-2023-10-11",
+  "date": "2023-10-11",
+  "action": "filed",
+  "label": "Accepted for review",
   "evidence": [
-   "EV-00612",
-   "EV-00616",
-   "EV-00614"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00280",
-  "projectKey": "pzc:23-15",
-  "docId": "shelton-pzc-minutes-2024-01-17",
-  "date": "2024-01-17",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
-  "evidence": [
-   "EV-00617",
    "EV-00618",
    "EV-00619"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
-  "id": "E-00281",
-  "projectKey": "pzc:23-15",
-  "docId": "shelton-pzc-minutes-2024-02-14",
-  "date": "2024-02-14",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "id": "E-00280",
+  "projectKey": "pzc:23-17",
+  "docId": "shelton-pzc-minutes-2023-10-11",
+  "date": "2023-10-11",
+  "action": "withdrawn",
+  "label": "Withdrawn",
   "evidence": [
+   "EV-00618",
    "EV-00620"
   ],
   "vote": null
  },
  {
-  "id": "E-00282",
-  "projectKey": "pzc:23-15",
-  "docId": "shelton-pzc-minutes-2024-03-13",
-  "date": "2024-03-13",
-  "action": "withdrawn",
-  "label": "Withdrawn",
+  "id": "E-00281",
+  "projectKey": "pzc:23-17",
+  "docId": "shelton-pzc-minutes-2023-10-25",
+  "date": "2023-10-25",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
    "EV-00621",
-   "EV-00622"
+   "EV-00622",
+   "EV-00623"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00282",
+  "projectKey": "pzc:23-17",
+  "docId": "shelton-pzc-minutes-2023-10-25",
+  "date": "2023-10-25",
+  "action": "approved",
+  "label": "Approved (4–2)",
+  "evidence": [
+   "EV-00621",
+   "EV-00624",
+   "EV-00625"
+  ],
+  "vote": {
+   "text": "The motion passed 4 to 2.",
+   "yes": 4,
+   "no": 2,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00283",
-  "projectKey": "pzc:23-17",
-  "docId": "shelton-pzc-minutes-2023-09-13",
-  "date": "2023-09-13",
+  "projectKey": "pzc:23-21",
+  "docId": "shelton-pzc-minutes-2023-10-11",
+  "date": "2023-10-11",
   "action": "filed",
   "label": "Accepted for review (6–0)",
   "evidence": [
-   "EV-00626",
-   "EV-00627",
-   "EV-00611"
+   "EV-00629",
+   "EV-00630",
+   "EV-00631"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4583,41 +4585,15 @@
  },
  {
   "id": "E-00284",
-  "projectKey": "pzc:23-17",
-  "docId": "shelton-pzc-minutes-2023-10-11",
-  "date": "2023-10-11",
-  "action": "filed",
-  "label": "Accepted for review",
-  "evidence": [
-   "EV-00628",
-   "EV-00629"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00285",
-  "projectKey": "pzc:23-17",
-  "docId": "shelton-pzc-minutes-2023-10-11",
-  "date": "2023-10-11",
-  "action": "withdrawn",
-  "label": "Withdrawn",
-  "evidence": [
-   "EV-00628",
-   "EV-00630"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00286",
-  "projectKey": "pzc:23-17",
+  "projectKey": "pzc:23-21",
   "docId": "shelton-pzc-minutes-2023-10-25",
   "date": "2023-10-25",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00631",
    "EV-00632",
-   "EV-00633"
+   "EV-00622",
+   "EV-00623"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4627,35 +4603,66 @@
   }
  },
  {
-  "id": "E-00287",
-  "projectKey": "pzc:23-17",
+  "id": "E-00285",
+  "projectKey": "pzc:23-21",
   "docId": "shelton-pzc-minutes-2023-10-25",
   "date": "2023-10-25",
   "action": "approved",
-  "label": "Approved (4–2)",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00631",
-   "EV-00634",
-   "EV-00635"
+   "EV-00632",
+   "EV-00633",
+   "EV-00623"
   ],
   "vote": {
-   "text": "The motion passed 4 to 2.",
-   "yes": 4,
-   "no": 2,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00286",
+  "projectKey": "pzc:23-19",
+  "docId": "shelton-pzc-minutes-2023-11-08",
+  "date": "2023-11-08",
+  "action": "other",
+  "label": "Discussed",
+  "evidence": [
+   "EV-00635"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00287",
+  "projectKey": "pzc:23-19",
+  "docId": "shelton-pzc-minutes-2024-03-13",
+  "date": "2024-03-13",
+  "action": "approved",
+  "label": "Approved (5–0)",
+  "evidence": [
+   "EV-00636",
+   "EV-00637",
+   "EV-00638"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0",
+   "yes": 5,
+   "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00288",
-  "projectKey": "pzc:23-21",
-  "docId": "shelton-pzc-minutes-2023-10-11",
-  "date": "2023-10-11",
-  "action": "filed",
-  "label": "Accepted for review (6–0)",
+  "projectKey": "pzc:23-26",
+  "docId": "shelton-pzc-minutes-2023-11-08",
+  "date": "2023-11-08",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00639",
    "EV-00640",
-   "EV-00641"
+   "EV-00641",
+   "EV-00642"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4666,15 +4673,15 @@
  },
  {
   "id": "E-00289",
-  "projectKey": "pzc:23-21",
-  "docId": "shelton-pzc-minutes-2023-10-25",
-  "date": "2023-10-25",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:23-26",
+  "docId": "shelton-pzc-minutes-2024-02-2",
+  "date": "2024-02-28",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00642",
-   "EV-00632",
-   "EV-00633"
+   "EV-00643",
+   "EV-00644",
+   "EV-00645"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4685,15 +4692,27 @@
  },
  {
   "id": "E-00290",
-  "projectKey": "pzc:23-21",
-  "docId": "shelton-pzc-minutes-2023-10-25",
-  "date": "2023-10-25",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:23-26",
+  "docId": "shelton-pzc-minutes-2024-03-20",
+  "date": "2024-03-20",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
   "evidence": [
-   "EV-00642",
-   "EV-00643",
-   "EV-00633"
+   "EV-00646"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00291",
+  "projectKey": "pzc:23-26",
+  "docId": "shelton-pzc-minutes-2024-04-17",
+  "date": "2024-04-17",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
+  "evidence": [
+   "EV-00647",
+   "EV-00648",
+   "EV-00649"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4703,31 +4722,19 @@
   }
  },
  {
-  "id": "E-00291",
-  "projectKey": "pzc:23-19",
-  "docId": "shelton-pzc-minutes-2023-11-08",
-  "date": "2023-11-08",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00645"
-  ],
-  "vote": null
- },
- {
   "id": "E-00292",
-  "projectKey": "pzc:23-19",
-  "docId": "shelton-pzc-minutes-2024-03-13",
-  "date": "2024-03-13",
-  "action": "approved",
-  "label": "Approved (5–0)",
+  "projectKey": "pzc:23-26",
+  "docId": "shelton-pzc-minutes-2024-05-15",
+  "date": "2024-05-15",
+  "action": "hearing_continued",
+  "label": "Hearing continued (5–0)",
   "evidence": [
-   "EV-00646",
-   "EV-00647",
-   "EV-00648"
+   "EV-00650",
+   "EV-00651",
+   "EV-00652"
   ],
   "vote": {
-   "text": "The motion passed 5 to 0",
+   "text": "The motion passed 5 to 0.",
    "yes": 5,
    "no": 0,
    "result": "passed"
@@ -4735,15 +4742,15 @@
  },
  {
   "id": "E-00293",
-  "projectKey": "pzc:23-26",
-  "docId": "shelton-pzc-minutes-2023-11-08",
-  "date": "2023-11-08",
+  "projectKey": "pzc:23-28",
+  "docId": "shelton-pzc-minutes-2023-12-13",
+  "date": "2023-12-13",
   "action": "hearing_set",
   "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00650",
-   "EV-00651",
-   "EV-00652"
+   "EV-00655",
+   "EV-00656",
+   "EV-00495"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4754,40 +4761,9 @@
  },
  {
   "id": "E-00294",
-  "projectKey": "pzc:23-26",
-  "docId": "shelton-pzc-minutes-2024-02-2",
-  "date": "2024-02-28",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
-  "evidence": [
-   "EV-00653",
-   "EV-00654",
-   "EV-00655"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00295",
-  "projectKey": "pzc:23-26",
-  "docId": "shelton-pzc-minutes-2024-03-20",
-  "date": "2024-03-20",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00656"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00296",
-  "projectKey": "pzc:23-26",
-  "docId": "shelton-pzc-minutes-2024-04-17",
-  "date": "2024-04-17",
+  "projectKey": "pzc:23-28",
+  "docId": "shelton-pzc-minutes-2024-02-21",
+  "date": "2024-02-21",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
@@ -4803,35 +4779,29 @@
   }
  },
  {
-  "id": "E-00297",
-  "projectKey": "pzc:23-26",
-  "docId": "shelton-pzc-minutes-2024-05-15",
-  "date": "2024-05-15",
-  "action": "hearing_continued",
-  "label": "Hearing continued (5–0)",
+  "id": "E-00295",
+  "projectKey": "pzc:23-28",
+  "docId": "shelton-pzc-minutes-2024-03-20",
+  "date": "2024-03-20",
+  "action": "withdrawn",
+  "label": "Withdrawn",
   "evidence": [
    "EV-00660",
-   "EV-00661",
-   "EV-00662"
+   "EV-00661"
   ],
-  "vote": {
-   "text": "The motion passed 5 to 0.",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
-  "id": "E-00298",
-  "projectKey": "pzc:23-28",
-  "docId": "shelton-pzc-minutes-2023-12-13",
-  "date": "2023-12-13",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
+  "id": "E-00296",
+  "projectKey": "pzc:czc:2023-12-20:marie henry 27 deerfield drive for an in law",
+  "docId": "shelton-pzc-minutes-2023-12-20",
+  "date": "2023-12-20",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00665",
-   "EV-00666",
-   "EV-00505"
+   "EV-00662",
+   "EV-00663",
+   "EV-00498"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4841,10 +4811,23 @@
   }
  },
  {
-  "id": "E-00299",
-  "projectKey": "pzc:23-28",
-  "docId": "shelton-pzc-minutes-2024-02-21",
-  "date": "2024-02-21",
+  "id": "E-00297",
+  "projectKey": "pzc:24-30",
+  "docId": "shelton-pzc-minutes-2024-11-13",
+  "date": "2024-11-13",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled",
+  "evidence": [
+   "EV-00665",
+   "EV-00666"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00298",
+  "projectKey": "pzc:24-30",
+  "docId": "shelton-pzc-minutes-2025-01-15",
+  "date": "2025-01-15",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
@@ -4860,29 +4843,54 @@
   }
  },
  {
-  "id": "E-00300",
-  "projectKey": "pzc:23-28",
-  "docId": "shelton-pzc-minutes-2024-03-20",
-  "date": "2024-03-20",
-  "action": "withdrawn",
-  "label": "Withdrawn",
+  "id": "E-00299",
+  "projectKey": "pzc:24-30",
+  "docId": "shelton-pzc-minutes-2024-01-22",
+  "date": "2025-01-22",
+  "action": "hearing_continued",
+  "label": "Hearing continued (5–1)",
   "evidence": [
    "EV-00670",
-   "EV-00671"
+   "EV-00671",
+   "EV-00672"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 5 to 1.",
+   "yes": 5,
+   "no": 1,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00300",
+  "projectKey": "pzc:24-30",
+  "docId": "shelton-pzc-minutes-2025-02-05",
+  "date": "2025-02-05",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00673",
+   "EV-00674",
+   "EV-00675"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00301",
-  "projectKey": "pzc:czc:2023-12-20:marie henry 27 deerfield drive for an in law",
-  "docId": "shelton-pzc-minutes-2023-12-20",
-  "date": "2023-12-20",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:24-30",
+  "docId": "shelton-pzc-minutes-2025-02-19",
+  "date": "2025-02-19",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00672",
-   "EV-00673",
-   "EV-00508"
+   "EV-00676",
+   "EV-00677",
+   "EV-00678"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4894,27 +4902,33 @@
  {
   "id": "E-00302",
   "projectKey": "pzc:24-30",
-  "docId": "shelton-pzc-minutes-2024-11-13",
-  "date": "2024-11-13",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled",
+  "docId": "shelton-pzc-minutes-2025-03-12",
+  "date": "2025-03-12",
+  "action": "other",
+  "label": "Discussed (5–1)",
   "evidence": [
-   "EV-00675",
-   "EV-00676"
+   "EV-00679",
+   "EV-00680",
+   "EV-00681"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 5 to 1.",
+   "yes": 5,
+   "no": 1,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00303",
   "projectKey": "pzc:24-30",
-  "docId": "shelton-pzc-minutes-2025-01-15",
-  "date": "2025-01-15",
+  "docId": "shelton-pzc-minutes-2025-03-19",
+  "date": "2025-03-19",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00677",
-   "EV-00678",
-   "EV-00679"
+   "EV-00682",
+   "EV-00683",
+   "EV-00684"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4926,52 +4940,39 @@
  {
   "id": "E-00304",
   "projectKey": "pzc:24-30",
-  "docId": "shelton-pzc-minutes-2024-01-22",
-  "date": "2025-01-22",
-  "action": "hearing_continued",
-  "label": "Hearing continued (5–1)",
+  "docId": "shelton-pzc-minutes-2025-04-16",
+  "date": "2025-04-16",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00680",
-   "EV-00681",
-   "EV-00682"
+   "EV-00685"
   ],
-  "vote": {
-   "text": "The motion passed 5 to 1.",
-   "yes": 5,
-   "no": 1,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00305",
-  "projectKey": "pzc:24-30",
-  "docId": "shelton-pzc-minutes-2025-02-05",
-  "date": "2025-02-05",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:24-07",
+  "docId": "shelton-pzc-minutes-2024-04-10",
+  "date": "2024-04-10",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled",
   "evidence": [
-   "EV-00683",
-   "EV-00684",
-   "EV-00685"
+   "EV-00689",
+   "EV-00690"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00306",
-  "projectKey": "pzc:24-30",
-  "docId": "shelton-pzc-minutes-2025-02-19",
-  "date": "2025-02-19",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "projectKey": "pzc:24-07",
+  "docId": "shelton-pzc-minutes-2024-05-22",
+  "date": "2024-05-22",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00686",
-   "EV-00687",
-   "EV-00688"
+   "EV-00691",
+   "EV-00692",
+   "EV-00693"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -4982,34 +4983,34 @@
  },
  {
   "id": "E-00307",
-  "projectKey": "pzc:24-30",
-  "docId": "shelton-pzc-minutes-2025-03-12",
-  "date": "2025-03-12",
+  "projectKey": "pzc:24-07",
+  "docId": "shelton-pzc-minutes-2024-06-19",
+  "date": "2024-06-19",
   "action": "hearing_continued",
-  "label": "Hearing continued (5–1)",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00689",
-   "EV-00690",
-   "EV-00691"
+   "EV-00694",
+   "EV-00695",
+   "EV-00696"
   ],
   "vote": {
-   "text": "The motion passed 5 to 1.",
-   "yes": 5,
-   "no": 1,
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00308",
-  "projectKey": "pzc:24-30",
-  "docId": "shelton-pzc-minutes-2025-03-19",
-  "date": "2025-03-19",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "projectKey": "pzc:24-07",
+  "docId": "shelton-pzc-minutes-2024-07-24",
+  "date": "2024-07-24",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00692",
-   "EV-00693",
-   "EV-00694"
+   "EV-00697",
+   "EV-00698",
+   "EV-00699"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5020,78 +5021,71 @@
  },
  {
   "id": "E-00309",
-  "projectKey": "pzc:24-30",
-  "docId": "shelton-pzc-minutes-2025-04-16",
-  "date": "2025-04-16",
+  "projectKey": "pzc:24-07",
+  "docId": "shelton-pzc-minutes-2024-08-14",
+  "date": "2024-08-14",
   "action": "hearing_opened",
   "label": "Public hearing opened",
   "evidence": [
-   "EV-00695"
+   "EV-00700"
   ],
   "vote": null
  },
  {
   "id": "E-00310",
   "projectKey": "pzc:24-07",
-  "docId": "shelton-pzc-minutes-2024-04-10",
-  "date": "2024-04-10",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled",
+  "docId": "shelton-pzc-minutes-2024-09-25",
+  "date": "2024-09-25",
+  "action": "tabled",
+  "label": "Tabled",
   "evidence": [
-   "EV-00699",
-   "EV-00700"
+   "EV-00701",
+   "EV-00702"
   ],
   "vote": null
  },
  {
   "id": "E-00311",
   "projectKey": "pzc:24-07",
-  "docId": "shelton-pzc-minutes-2024-05-22",
-  "date": "2024-05-22",
+  "docId": "shelton-pzc-minutes-2024-10-16",
+  "date": "2024-10-16",
   "action": "other",
-  "label": "Discussed (6–0)",
+  "label": "Discussed",
   "evidence": [
-   "EV-00701",
-   "EV-00702",
    "EV-00703"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00312",
   "projectKey": "pzc:24-07",
-  "docId": "shelton-pzc-minutes-2024-06-19",
-  "date": "2024-06-19",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "docId": "shelton-pzc-minutes-2024-01-22",
+  "date": "2025-01-22",
+  "action": "approved",
+  "label": "Approved (4–2)",
   "evidence": [
    "EV-00704",
    "EV-00705",
    "EV-00706"
   ],
   "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
+   "text": "The motion passed 4 to 2.",
+   "yes": 4,
+   "no": 2,
    "result": "passed"
   }
  },
  {
   "id": "E-00313",
-  "projectKey": "pzc:24-07",
-  "docId": "shelton-pzc-minutes-2024-07-24",
-  "date": "2024-07-24",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "projectKey": "pzc:24-35",
+  "docId": "shelton-pzc-minutes-2024-12-11",
+  "date": "2024-12-11",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00707",
-   "EV-00708",
-   "EV-00709"
+   "EV-00711",
+   "EV-00712",
+   "EV-00713"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5102,71 +5096,39 @@
  },
  {
   "id": "E-00314",
-  "projectKey": "pzc:24-07",
-  "docId": "shelton-pzc-minutes-2024-08-14",
-  "date": "2024-08-14",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "projectKey": "pzc:24-35",
+  "docId": "shelton-pzc-minutes-2024-01-22",
+  "date": "2025-01-22",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
   "evidence": [
-   "EV-00710"
+   "EV-00714"
   ],
   "vote": null
  },
  {
   "id": "E-00315",
-  "projectKey": "pzc:24-07",
-  "docId": "shelton-pzc-minutes-2024-09-25",
-  "date": "2024-09-25",
-  "action": "tabled",
-  "label": "Tabled",
+  "projectKey": "pzc:24-35",
+  "docId": "shelton-pzc-minutes-2025-02-05",
+  "date": "2025-02-05",
+  "action": "other",
+  "label": "Discussed",
   "evidence": [
-   "EV-00711",
-   "EV-00712"
+   "EV-00715"
   ],
   "vote": null
  },
  {
   "id": "E-00316",
-  "projectKey": "pzc:24-07",
-  "docId": "shelton-pzc-minutes-2024-10-16",
-  "date": "2024-10-16",
-  "action": "other",
-  "label": "Discussed",
+  "projectKey": "pzc:23-20",
+  "docId": "shelton-pzc-minutes-2024-02-14",
+  "date": "2024-02-14",
+  "action": "filed",
+  "label": "Accepted for review (6–0)",
   "evidence": [
-   "EV-00713"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00317",
-  "projectKey": "pzc:24-07",
-  "docId": "shelton-pzc-minutes-2024-01-22",
-  "date": "2025-01-22",
-  "action": "approved",
-  "label": "Approved (4–2)",
-  "evidence": [
-   "EV-00714",
-   "EV-00715",
-   "EV-00716"
-  ],
-  "vote": {
-   "text": "The motion passed 4 to 2.",
-   "yes": 4,
-   "no": 2,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00318",
-  "projectKey": "pzc:24-35",
-  "docId": "shelton-pzc-minutes-2024-12-11",
-  "date": "2024-12-11",
-  "action": "other",
-  "label": "Discussed (6–0)",
-  "evidence": [
-   "EV-00721",
-   "EV-00722",
-   "EV-00723"
+   "EV-00718",
+   "EV-00719",
+   "EV-00502"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5176,40 +5138,80 @@
   }
  },
  {
-  "id": "E-00319",
-  "projectKey": "pzc:24-35",
-  "docId": "shelton-pzc-minutes-2024-01-22",
-  "date": "2025-01-22",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
+  "id": "E-00317",
+  "projectKey": "pzc:23-20",
+  "docId": "shelton-pzc-minutes-2024-02-14",
+  "date": "2024-02-14",
+  "action": "tabled",
+  "label": "Tabled",
   "evidence": [
-   "EV-00724"
+   "EV-00718",
+   "EV-00720"
   ],
   "vote": null
+ },
+ {
+  "id": "E-00318",
+  "projectKey": "pzc:23-20",
+  "docId": "shelton-pzc-minutes-2024-02-14",
+  "date": "2024-02-14",
+  "action": "tabled",
+  "label": "Tabled",
+  "evidence": [
+   "EV-00718",
+   "EV-00721"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00319",
+  "projectKey": "pzc:23-20",
+  "docId": "shelton-pzc-minutes-2024-03-13",
+  "date": "2024-03-13",
+  "action": "approved",
+  "label": "Approved (5–0)",
+  "evidence": [
+   "EV-00722",
+   "EV-00723",
+   "EV-00638"
+  ],
+  "vote": {
+   "text": "The motion passed 5 to 0",
+   "yes": 5,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00320",
-  "projectKey": "pzc:24-35",
-  "docId": "shelton-pzc-minutes-2025-02-05",
-  "date": "2025-02-05",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00725"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00321",
-  "projectKey": "pzc:23-20",
+  "projectKey": "pzc:23-31",
   "docId": "shelton-pzc-minutes-2024-02-14",
   "date": "2024-02-14",
   "action": "filed",
   "label": "Accepted for review (6–0)",
   "evidence": [
-   "EV-00728",
-   "EV-00729",
-   "EV-00512"
+   "EV-00724",
+   "EV-00725",
+   "EV-00502"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00321",
+  "projectKey": "pzc:23-31",
+  "docId": "shelton-pzc-minutes-2024-02-14",
+  "date": "2024-02-14",
+  "action": "approved",
+  "label": "Approved (6–0)",
+  "evidence": [
+   "EV-00724",
+   "EV-00726",
+   "EV-00502"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5220,98 +5222,15 @@
  },
  {
   "id": "E-00322",
-  "projectKey": "pzc:23-20",
-  "docId": "shelton-pzc-minutes-2024-02-14",
-  "date": "2024-02-14",
-  "action": "tabled",
-  "label": "Tabled",
-  "evidence": [
-   "EV-00728",
-   "EV-00730"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00323",
-  "projectKey": "pzc:23-20",
-  "docId": "shelton-pzc-minutes-2024-02-14",
-  "date": "2024-02-14",
-  "action": "tabled",
-  "label": "Tabled",
-  "evidence": [
-   "EV-00728",
-   "EV-00731"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00324",
-  "projectKey": "pzc:23-20",
-  "docId": "shelton-pzc-minutes-2024-03-13",
-  "date": "2024-03-13",
-  "action": "approved",
-  "label": "Approved (5–0)",
-  "evidence": [
-   "EV-00732",
-   "EV-00733",
-   "EV-00648"
-  ],
-  "vote": {
-   "text": "The motion passed 5 to 0",
-   "yes": 5,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00325",
-  "projectKey": "pzc:23-31",
-  "docId": "shelton-pzc-minutes-2024-02-14",
-  "date": "2024-02-14",
-  "action": "filed",
-  "label": "Accepted for review (6–0)",
-  "evidence": [
-   "EV-00734",
-   "EV-00735",
-   "EV-00512"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00326",
-  "projectKey": "pzc:23-31",
-  "docId": "shelton-pzc-minutes-2024-02-14",
-  "date": "2024-02-14",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-00734",
-   "EV-00736",
-   "EV-00512"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00327",
   "projectKey": "pzc:24-02",
   "docId": "shelton-pzc-minutes-2024-02-14",
   "date": "2024-02-14",
   "action": "hearing_set",
   "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00738",
-   "EV-00739",
-   "EV-00512"
+   "EV-00728",
+   "EV-00729",
+   "EV-00502"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5321,16 +5240,92 @@
   }
  },
  {
-  "id": "E-00328",
+  "id": "E-00323",
   "projectKey": "pzc:24-02",
   "docId": "shelton-pzc-minutes-2024-02-2",
   "date": "2024-02-28",
   "action": "hearing_continued",
   "label": "Hearing continued (6–0)",
   "evidence": [
+   "EV-00730",
+   "EV-00731",
+   "EV-00645"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00324",
+  "projectKey": "pzc:24-02",
+  "docId": "shelton-pzc-minutes-2024-02-2",
+  "date": "2024-02-28",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00730",
+   "EV-00732",
+   "EV-00645"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00325",
+  "projectKey": "pzc:24-02",
+  "docId": "shelton-pzc-minutes-2027-03-27",
+  "date": "2024-03-27",
+  "action": "hearing_closed",
+  "label": "Hearing closed",
+  "evidence": [
+   "EV-00733",
+   "EV-00734"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00326",
+  "projectKey": "pzc:24-02",
+  "docId": "shelton-pzc-minutes-2024-04-17",
+  "date": "2024-04-17",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00735"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00327",
+  "projectKey": "pzc:czc:2024-03-13:debra palmieri 8 john dominick drive for an in law",
+  "docId": "shelton-pzc-minutes-2024-03-13",
+  "date": "2024-03-13",
+  "action": "approved",
+  "label": "Approved",
+  "evidence": [
+   "EV-00736",
+   "EV-00737"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00328",
+  "projectKey": "pzc:24-11",
+  "docId": "shelton-pzc-minutes-2024-06-12",
+  "date": "2024-06-12",
+  "action": "filed",
+  "label": "Accepted for review (6–0)",
+  "evidence": [
+   "EV-00739",
    "EV-00740",
-   "EV-00741",
-   "EV-00655"
+   "EV-00741"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5341,15 +5336,15 @@
  },
  {
   "id": "E-00329",
-  "projectKey": "pzc:24-02",
-  "docId": "shelton-pzc-minutes-2024-02-2",
-  "date": "2024-02-28",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:24-11",
+  "docId": "shelton-pzc-minutes-2024-06-12",
+  "date": "2024-06-12",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00740",
+   "EV-00739",
    "EV-00742",
-   "EV-00655"
+   "EV-00741"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5360,53 +5355,15 @@
  },
  {
   "id": "E-00330",
-  "projectKey": "pzc:24-02",
-  "docId": "shelton-pzc-minutes-2027-03-27",
-  "date": "2024-03-27",
-  "action": "hearing_closed",
-  "label": "Hearing closed",
-  "evidence": [
-   "EV-00743",
-   "EV-00744"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00331",
-  "projectKey": "pzc:24-02",
-  "docId": "shelton-pzc-minutes-2024-04-17",
-  "date": "2024-04-17",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00745"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00332",
-  "projectKey": "pzc:czc:2024-03-13:debra palmieri 8 john dominick drive for an in law",
-  "docId": "shelton-pzc-minutes-2024-03-13",
-  "date": "2024-03-13",
-  "action": "approved",
-  "label": "Approved",
-  "evidence": [
-   "EV-00746",
-   "EV-00747"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00333",
-  "projectKey": "pzc:24-11",
+  "projectKey": "pzc:24-12",
   "docId": "shelton-pzc-minutes-2024-06-12",
   "date": "2024-06-12",
-  "action": "filed",
-  "label": "Accepted for review (6–0)",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00749",
-   "EV-00750",
-   "EV-00751"
+   "EV-00744",
+   "EV-00745",
+   "EV-00741"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5416,16 +5373,61 @@
   }
  },
  {
-  "id": "E-00334",
-  "projectKey": "pzc:24-11",
-  "docId": "shelton-pzc-minutes-2024-06-12",
-  "date": "2024-06-12",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "id": "E-00331",
+  "projectKey": "pzc:24-12",
+  "docId": "shelton-pzc-minutes-2024-06-19",
+  "date": "2024-06-19",
+  "action": "denied",
+  "label": "Denied (6–0)",
   "evidence": [
-   "EV-00749",
-   "EV-00752",
-   "EV-00751"
+   "EV-00746",
+   "EV-00747",
+   "EV-00696"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00332",
+  "projectKey": "pzc:24-12",
+  "docId": "shelton-pzc-minutes-2024-06-19",
+  "date": "2024-06-19",
+  "action": "other",
+  "label": "Discussed",
+  "evidence": [
+   "EV-00746",
+   "EV-00748"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00333",
+  "projectKey": "pzc:24-12",
+  "docId": "shelton-pzc-minutes-2024-06-19",
+  "date": "2024-06-19",
+  "action": "other",
+  "label": "Discussed",
+  "evidence": [
+   "EV-00746",
+   "EV-00749"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00334",
+  "projectKey": "pzc:24-12",
+  "docId": "shelton-pzc-minutes-2024-07-24",
+  "date": "2024-07-24",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
+  "evidence": [
+   "EV-00750",
+   "EV-00751",
+   "EV-00699"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5437,33 +5439,39 @@
  {
   "id": "E-00335",
   "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-06-12",
-  "date": "2024-06-12",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
+  "docId": "shelton-pzc-minutes-2024-08-14",
+  "date": "2024-08-14",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00754",
-   "EV-00755",
-   "EV-00751"
+   "EV-00752"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00336",
   "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-06-19",
-  "date": "2024-06-19",
-  "action": "denied",
-  "label": "Denied (6–0)",
+  "docId": "shelton-pzc-minutes-2024-09-18",
+  "date": "2024-09-18",
+  "action": "tabled",
+  "label": "Tabled",
   "evidence": [
+   "EV-00753",
+   "EV-00754"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00337",
+  "projectKey": "pzc:24-12",
+  "docId": "shelton-pzc-minutes-2024-09-25",
+  "date": "2024-09-25",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00755",
    "EV-00756",
-   "EV-00757",
-   "EV-00706"
+   "EV-00757"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5473,42 +5481,35 @@
   }
  },
  {
-  "id": "E-00337",
-  "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-06-19",
-  "date": "2024-06-19",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00756",
-   "EV-00758"
-  ],
-  "vote": null
- },
- {
   "id": "E-00338",
   "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-06-19",
-  "date": "2024-06-19",
-  "action": "other",
-  "label": "Discussed",
+  "docId": "shelton-pzc-minutes-2024-09-25",
+  "date": "2024-09-25",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00756",
-   "EV-00759"
+   "EV-00755",
+   "EV-00758",
+   "EV-00757"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00339",
-  "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-07-24",
-  "date": "2024-07-24",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "projectKey": "pzc:24-15",
+  "docId": "shelton-pzc-minutes-2024-07-10",
+  "date": "2024-07-10",
+  "action": "filed",
+  "label": "Accepted for review (6–0)",
   "evidence": [
    "EV-00760",
    "EV-00761",
-   "EV-00709"
+   "EV-00762"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5519,40 +5520,47 @@
  },
  {
   "id": "E-00340",
-  "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-08-14",
-  "date": "2024-08-14",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "projectKey": "pzc:24-15",
+  "docId": "shelton-pzc-minutes-2024-07-10",
+  "date": "2024-07-10",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
+   "EV-00760",
+   "EV-00763",
    "EV-00762"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00341",
-  "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-09-18",
-  "date": "2024-09-18",
-  "action": "tabled",
-  "label": "Tabled",
+  "projectKey": "pzc:24-18",
+  "docId": "shelton-pzc-minutes-2024-07-10",
+  "date": "2024-07-10",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled",
   "evidence": [
-   "EV-00763",
-   "EV-00764"
+   "EV-00765",
+   "EV-00766"
   ],
   "vote": null
  },
  {
   "id": "E-00342",
-  "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-09-25",
-  "date": "2024-09-25",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:24-18",
+  "docId": "shelton-pzc-minutes-2024-08-28",
+  "date": "2024-08-28",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00765",
-   "EV-00766",
-   "EV-00767"
+   "EV-00767",
+   "EV-00768",
+   "EV-00769"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5563,15 +5571,15 @@
  },
  {
   "id": "E-00343",
-  "projectKey": "pzc:24-12",
-  "docId": "shelton-pzc-minutes-2024-09-25",
-  "date": "2024-09-25",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:24-18",
+  "docId": "shelton-pzc-minutes-2024-10-16",
+  "date": "2024-10-16",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00765",
-   "EV-00768",
-   "EV-00767"
+   "EV-00770",
+   "EV-00771",
+   "EV-00772"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5582,53 +5590,39 @@
  },
  {
   "id": "E-00344",
-  "projectKey": "pzc:czc:2024-06-12:proposal of the shelton planning zoning commission to amend ",
-  "docId": "shelton-pzc-minutes-2024-06-12",
-  "date": "2024-06-12",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
+  "projectKey": "pzc:24-18",
+  "docId": "shelton-pzc-minutes-2024-12-11",
+  "date": "2024-12-11",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00769",
-   "EV-00770",
-   "EV-00751"
+   "EV-00773"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00345",
-  "projectKey": "pzc:24-15",
-  "docId": "shelton-pzc-minutes-2024-07-10",
-  "date": "2024-07-10",
-  "action": "filed",
-  "label": "Accepted for review (6–0)",
+  "projectKey": "pzc:24-18",
+  "docId": "shelton-pzc-minutes-2025-01-08",
+  "date": "2025-01-08",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00772",
-   "EV-00773",
    "EV-00774"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00346",
-  "projectKey": "pzc:24-15",
-  "docId": "shelton-pzc-minutes-2024-07-10",
-  "date": "2024-07-10",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:24-16",
+  "docId": "shelton-pzc-minutes-2024-08-28",
+  "date": "2024-08-28",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00772",
    "EV-00775",
-   "EV-00774"
+   "EV-00776",
+   "EV-00769"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5639,28 +5633,27 @@
  },
  {
   "id": "E-00347",
-  "projectKey": "pzc:24-18",
-  "docId": "shelton-pzc-minutes-2024-07-10",
-  "date": "2024-07-10",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled",
+  "projectKey": "pzc:24-16",
+  "docId": "shelton-pzc-minutes-2024-09-11",
+  "date": "2024-09-11",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00777",
-   "EV-00778"
+   "EV-00777"
   ],
   "vote": null
  },
  {
   "id": "E-00348",
-  "projectKey": "pzc:24-18",
-  "docId": "shelton-pzc-minutes-2024-08-28",
-  "date": "2024-08-28",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "projectKey": "pzc:24-16",
+  "docId": "shelton-pzc-minutes-2024-09-25",
+  "date": "2024-09-25",
+  "action": "tabled",
+  "label": "Tabled (6–0)",
   "evidence": [
+   "EV-00778",
    "EV-00779",
-   "EV-00780",
-   "EV-00781"
+   "EV-00757"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5671,70 +5664,41 @@
  },
  {
   "id": "E-00349",
-  "projectKey": "pzc:24-18",
+  "projectKey": "pzc:24-16",
   "docId": "shelton-pzc-minutes-2024-10-16",
   "date": "2024-10-16",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "action": "other",
+  "label": "Discussed",
   "evidence": [
-   "EV-00782",
-   "EV-00783",
-   "EV-00784"
+   "EV-00780",
+   "EV-00781"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00350",
-  "projectKey": "pzc:24-18",
-  "docId": "shelton-pzc-minutes-2024-12-11",
-  "date": "2024-12-11",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "projectKey": "pzc:24-16",
+  "docId": "shelton-pzc-minutes-2024-10-16",
+  "date": "2024-10-16",
+  "action": "other",
+  "label": "Discussed",
   "evidence": [
-   "EV-00785"
+   "EV-00780",
+   "EV-00782"
   ],
   "vote": null
  },
  {
   "id": "E-00351",
-  "projectKey": "pzc:24-18",
-  "docId": "shelton-pzc-minutes-2025-01-08",
-  "date": "2025-01-08",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
-  "evidence": [
-   "EV-00786"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00352",
-  "projectKey": "pzc:czc:2024-07-24:proposal of the shelton planning zoning commission to amend ",
-  "docId": "shelton-pzc-minutes-2024-07-24",
-  "date": "2024-07-24",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00787"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00353",
   "projectKey": "pzc:24-16",
-  "docId": "shelton-pzc-minutes-2024-08-28",
-  "date": "2024-08-28",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "docId": "shelton-pzc-minutes-2024-11-20",
+  "date": "2024-11-20",
+  "action": "tabled",
+  "label": "Tabled (6–0)",
   "evidence": [
-   "EV-00788",
-   "EV-00789",
-   "EV-00781"
+   "EV-00783",
+   "EV-00784",
+   "EV-00785"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5744,28 +5708,66 @@
   }
  },
  {
-  "id": "E-00354",
+  "id": "E-00352",
   "projectKey": "pzc:24-16",
-  "docId": "shelton-pzc-minutes-2024-09-11",
-  "date": "2024-09-11",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "docId": "shelton-pzc-minutes-2024-12-11",
+  "date": "2024-12-11",
+  "action": "withdrawn",
+  "label": "Withdrawn (6–0)",
+  "evidence": [
+   "EV-00786",
+   "EV-00787",
+   "EV-00713"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00353",
+  "projectKey": "pzc:24-17",
+  "docId": "shelton-pzc-minutes-2024-09-25",
+  "date": "2024-09-25",
+  "action": "other",
+  "label": "Discussed",
   "evidence": [
    "EV-00790"
   ],
   "vote": null
  },
  {
-  "id": "E-00355",
-  "projectKey": "pzc:24-16",
-  "docId": "shelton-pzc-minutes-2024-09-25",
-  "date": "2024-09-25",
-  "action": "tabled",
-  "label": "Tabled (6–0)",
+  "id": "E-00354",
+  "projectKey": "pzc:24-17",
+  "docId": "shelton-pzc-minutes-2024-10-16",
+  "date": "2024-10-16",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
    "EV-00791",
    "EV-00792",
-   "EV-00767"
+   "EV-00772"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00355",
+  "projectKey": "pzc:24-17",
+  "docId": "shelton-pzc-minutes-2024-12-11",
+  "date": "2024-12-11",
+  "action": "withdrawn",
+  "label": "Withdrawn (6–0)",
+  "evidence": [
+   "EV-00793",
+   "EV-00787",
+   "EV-00713"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5776,41 +5778,53 @@
  },
  {
   "id": "E-00356",
-  "projectKey": "pzc:24-16",
-  "docId": "shelton-pzc-minutes-2024-10-16",
-  "date": "2024-10-16",
-  "action": "other",
-  "label": "Discussed",
+  "projectKey": "pzc:24-24",
+  "docId": "shelton-pzc-minutes-2024-10-09",
+  "date": "2024-10-09",
+  "action": "filed",
+  "label": "Accepted for review (6–0)",
   "evidence": [
-   "EV-00793",
-   "EV-00794"
+   "EV-00794",
+   "EV-00795",
+   "EV-00796"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00357",
-  "projectKey": "pzc:24-16",
-  "docId": "shelton-pzc-minutes-2024-10-16",
-  "date": "2024-10-16",
-  "action": "other",
-  "label": "Discussed",
+  "projectKey": "pzc:24-24",
+  "docId": "shelton-pzc-minutes-2024-10-09",
+  "date": "2024-10-09",
+  "action": "approved",
+  "label": "Approved (4–2)",
   "evidence": [
-   "EV-00793",
-   "EV-00795"
+   "EV-00794",
+   "EV-00797",
+   "EV-00798"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 4 to 2.",
+   "yes": 4,
+   "no": 2,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00358",
-  "projectKey": "pzc:24-16",
-  "docId": "shelton-pzc-minutes-2024-11-20",
-  "date": "2024-11-20",
-  "action": "tabled",
-  "label": "Tabled (6–0)",
+  "projectKey": "pzc:24-25",
+  "docId": "shelton-pzc-minutes-2024-10-09",
+  "date": "2024-10-09",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00796",
-   "EV-00797",
-   "EV-00798"
+   "EV-00800",
+   "EV-00801",
+   "EV-00796"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5821,15 +5835,15 @@
  },
  {
   "id": "E-00359",
-  "projectKey": "pzc:24-16",
-  "docId": "shelton-pzc-minutes-2024-12-11",
-  "date": "2024-12-11",
-  "action": "withdrawn",
-  "label": "Withdrawn (6–0)",
+  "projectKey": "pzc:24-25",
+  "docId": "shelton-pzc-minutes-2024-10-23",
+  "date": "2024-10-23",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00799",
-   "EV-00800",
-   "EV-00723"
+   "EV-00802",
+   "EV-00803",
+   "EV-00804"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5840,39 +5854,53 @@
  },
  {
   "id": "E-00360",
-  "projectKey": "pzc:czc:2024-09-11:proposal of the shelton planning zoning commission to amend ",
-  "docId": "shelton-pzc-minutes-2024-09-11",
-  "date": "2024-09-11",
-  "action": "other",
-  "label": "Discussed",
+  "projectKey": "pzc:24-25",
+  "docId": "shelton-pzc-minutes-2024-10-23",
+  "date": "2024-10-23",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00803"
+   "EV-00802",
+   "EV-00805",
+   "EV-00804"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00361",
-  "projectKey": "pzc:24-17",
-  "docId": "shelton-pzc-minutes-2024-09-25",
-  "date": "2024-09-25",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00805"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00362",
-  "projectKey": "pzc:24-17",
-  "docId": "shelton-pzc-minutes-2024-10-16",
-  "date": "2024-10-16",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "projectKey": "pzc:24-25",
+  "docId": "shelton-pzc-minutes-2025-02-05",
+  "date": "2025-02-05",
+  "action": "withdrawn",
+  "label": "Withdrawn (6–0)",
   "evidence": [
    "EV-00806",
    "EV-00807",
-   "EV-00784"
+   "EV-00675"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00362",
+  "projectKey": "pzc:24-25",
+  "docId": "shelton-pzc-minutes-2025-02-19",
+  "date": "2025-02-19",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00808",
+   "EV-00809",
+   "EV-00678"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5883,15 +5911,15 @@
  },
  {
   "id": "E-00363",
-  "projectKey": "pzc:24-17",
-  "docId": "shelton-pzc-minutes-2024-12-11",
-  "date": "2024-12-11",
-  "action": "withdrawn",
-  "label": "Withdrawn (6–0)",
+  "projectKey": "pzc:24-25",
+  "docId": "shelton-pzc-minutes-2025-02-19",
+  "date": "2025-02-19",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
    "EV-00808",
-   "EV-00800",
-   "EV-00723"
+   "EV-00810",
+   "EV-00678"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5902,15 +5930,15 @@
  },
  {
   "id": "E-00364",
-  "projectKey": "pzc:24-24",
+  "projectKey": "pzc:24-27",
   "docId": "shelton-pzc-minutes-2024-10-09",
   "date": "2024-10-09",
   "action": "filed",
   "label": "Accepted for review (6–0)",
   "evidence": [
-   "EV-00809",
-   "EV-00810",
-   "EV-00811"
+   "EV-00812",
+   "EV-00813",
+   "EV-00796"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5921,34 +5949,15 @@
  },
  {
   "id": "E-00365",
-  "projectKey": "pzc:24-24",
-  "docId": "shelton-pzc-minutes-2024-10-09",
-  "date": "2024-10-09",
+  "projectKey": "pzc:24-27",
+  "docId": "shelton-pzc-minutes-2024-10-23",
+  "date": "2024-10-23",
   "action": "approved",
-  "label": "Approved (4–2)",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00809",
-   "EV-00812",
-   "EV-00813"
-  ],
-  "vote": {
-   "text": "The motion passed 4 to 2.",
-   "yes": 4,
-   "no": 2,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00366",
-  "projectKey": "pzc:24-25",
-  "docId": "shelton-pzc-minutes-2024-10-09",
-  "date": "2024-10-09",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
-  "evidence": [
+   "EV-00814",
    "EV-00815",
-   "EV-00816",
-   "EV-00811"
+   "EV-00804"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5958,16 +5967,29 @@
   }
  },
  {
-  "id": "E-00367",
-  "projectKey": "pzc:24-25",
-  "docId": "shelton-pzc-minutes-2024-10-23",
-  "date": "2024-10-23",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "id": "E-00366",
+  "projectKey": "pzc:24-28",
+  "docId": "shelton-pzc-minutes-2024-11-13",
+  "date": "2024-11-13",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled",
   "evidence": [
    "EV-00817",
-   "EV-00818",
-   "EV-00819"
+   "EV-00818"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00367",
+  "projectKey": "pzc:24-28",
+  "docId": "shelton-pzc-minutes-2024-12-11",
+  "date": "2024-12-11",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00819",
+   "EV-00820",
+   "EV-00713"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -5978,34 +6000,28 @@
  },
  {
   "id": "E-00368",
-  "projectKey": "pzc:24-25",
-  "docId": "shelton-pzc-minutes-2024-10-23",
-  "date": "2024-10-23",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:24-33",
+  "docId": "shelton-pzc-minutes-2024-11-20",
+  "date": "2024-11-20",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled",
   "evidence": [
-   "EV-00817",
-   "EV-00820",
-   "EV-00819"
+   "EV-00821",
+   "EV-00822"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00369",
-  "projectKey": "pzc:24-25",
-  "docId": "shelton-pzc-minutes-2025-02-05",
-  "date": "2025-02-05",
+  "projectKey": "pzc:24-33",
+  "docId": "shelton-pzc-minutes-2025-01-15",
+  "date": "2025-01-15",
   "action": "withdrawn",
   "label": "Withdrawn (6–0)",
   "evidence": [
-   "EV-00821",
-   "EV-00822",
-   "EV-00685"
+   "EV-00823",
+   "EV-00824",
+   "EV-00669"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -6016,15 +6032,15 @@
  },
  {
   "id": "E-00370",
-  "projectKey": "pzc:24-25",
-  "docId": "shelton-pzc-minutes-2025-02-19",
-  "date": "2025-02-19",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:24-34",
+  "docId": "shelton-pzc-minutes-2024-12-11",
+  "date": "2024-12-11",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00823",
-   "EV-00824",
-   "EV-00688"
+   "EV-00826",
+   "EV-00827",
+   "EV-00713"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -6035,15 +6051,15 @@
  },
  {
   "id": "E-00371",
-  "projectKey": "pzc:24-25",
-  "docId": "shelton-pzc-minutes-2025-02-19",
-  "date": "2025-02-19",
+  "projectKey": "pzc:24-34",
+  "docId": "shelton-pzc-minutes-2025-02-05",
+  "date": "2025-02-05",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00823",
-   "EV-00825",
-   "EV-00688"
+   "EV-00828",
+   "EV-00829",
+   "EV-00675"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -6054,117 +6070,102 @@
  },
  {
   "id": "E-00372",
-  "projectKey": "pzc:24-27",
-  "docId": "shelton-pzc-minutes-2024-10-09",
-  "date": "2024-10-09",
-  "action": "filed",
-  "label": "Accepted for review (6–0)",
+  "projectKey": "pzc:24-34",
+  "docId": "shelton-pzc-minutes-2025-02-19",
+  "date": "2025-02-19",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00827",
-   "EV-00828",
-   "EV-00811"
+   "EV-00830"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00373",
-  "projectKey": "pzc:24-27",
-  "docId": "shelton-pzc-minutes-2024-10-23",
-  "date": "2024-10-23",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:24-34",
+  "docId": "shelton-pzc-minutes-2025-02-19",
+  "date": "2025-02-19",
+  "action": "other",
+  "label": "Discussed",
   "evidence": [
-   "EV-00829",
-   "EV-00830",
-   "EV-00819"
+   "EV-00831"
   ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00374",
-  "projectKey": "pzc:24-28",
-  "docId": "shelton-pzc-minutes-2024-11-13",
-  "date": "2024-11-13",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled",
+  "projectKey": "pzc:24-34",
+  "docId": "shelton-pzc-minutes-2025-04-09",
+  "date": "2025-04-09",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
    "EV-00832",
-   "EV-00833"
+   "EV-00833",
+   "EV-00834"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00375",
-  "projectKey": "pzc:24-28",
-  "docId": "shelton-pzc-minutes-2024-12-11",
-  "date": "2024-12-11",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:24-34",
+  "docId": "shelton-pzc-minutes-2025-05-14",
+  "date": "2025-05-14",
+  "action": "hearing_opened",
+  "label": "Public hearing opened",
   "evidence": [
-   "EV-00834",
-   "EV-00835",
-   "EV-00723"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00376",
-  "projectKey": "pzc:24-33",
-  "docId": "shelton-pzc-minutes-2024-11-20",
-  "date": "2024-11-20",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled",
-  "evidence": [
-   "EV-00836",
-   "EV-00837"
+   "EV-00835"
   ],
   "vote": null
  },
  {
-  "id": "E-00377",
-  "projectKey": "pzc:24-33",
-  "docId": "shelton-pzc-minutes-2025-01-15",
-  "date": "2025-01-15",
-  "action": "withdrawn",
-  "label": "Withdrawn (6–0)",
+  "id": "E-00376",
+  "projectKey": "pzc:24-34",
+  "docId": "shelton-pzc-minutes-2025-08-13",
+  "date": "2025-08-13",
+  "action": "denied",
+  "label": "Denied (6–0)",
   "evidence": [
-   "EV-00838",
-   "EV-00839",
-   "EV-00679"
+   "EV-00836",
+   "EV-00837",
+   "EV-00838"
   ],
   "vote": {
-   "text": "The motion passed 6 to 0.",
+   "text": "Motion passed 6 to 0.",
    "yes": 6,
    "no": 0,
    "result": "passed"
   }
  },
  {
+  "id": "E-00377",
+  "projectKey": "pzc:czc:2025-01-08:mark cody 33 hilltop drive for an adu",
+  "docId": "shelton-pzc-minutes-2025-01-08",
+  "date": "2025-01-08",
+  "action": "approved",
+  "label": "Approved",
+  "evidence": [
+   "EV-00841",
+   "EV-00842"
+  ],
+  "vote": null
+ },
+ {
   "id": "E-00378",
-  "projectKey": "pzc:24-34",
-  "docId": "shelton-pzc-minutes-2024-12-11",
-  "date": "2024-12-11",
+  "projectKey": "pzc:25-01",
+  "docId": "shelton-pzc-minutes-2025-03-12",
+  "date": "2025-03-12",
   "action": "hearing_set",
   "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00841",
-   "EV-00842",
-   "EV-00723"
+   "EV-00843",
+   "EV-00844",
+   "EV-00845"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -6175,15 +6176,15 @@
  },
  {
   "id": "E-00379",
-  "projectKey": "pzc:24-34",
-  "docId": "shelton-pzc-minutes-2025-02-05",
-  "date": "2025-02-05",
+  "projectKey": "pzc:25-01",
+  "docId": "shelton-pzc-minutes-2025-03-12",
+  "date": "2025-03-12",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
    "EV-00843",
-   "EV-00844",
-   "EV-00685"
+   "EV-00846",
+   "EV-00845"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -6194,39 +6195,53 @@
  },
  {
   "id": "E-00380",
-  "projectKey": "pzc:24-34",
-  "docId": "shelton-pzc-minutes-2025-02-19",
-  "date": "2025-02-19",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
+  "projectKey": "pzc:25-01",
+  "docId": "shelton-pzc-minutes-2025-03-12",
+  "date": "2025-03-12",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
+   "EV-00843",
+   "EV-00847",
    "EV-00845"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00381",
-  "projectKey": "pzc:24-34",
-  "docId": "shelton-pzc-minutes-2025-02-19",
-  "date": "2025-02-19",
-  "action": "other",
-  "label": "Discussed",
+  "projectKey": "pzc:25-01",
+  "docId": "shelton-pzc-minutes-2025-04-09",
+  "date": "2025-04-09",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00846"
+   "EV-00848",
+   "EV-00849",
+   "EV-00834"
   ],
-  "vote": null
+  "vote": {
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00382",
-  "projectKey": "pzc:24-34",
-  "docId": "shelton-pzc-minutes-2025-04-09",
-  "date": "2025-04-09",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "projectKey": "pzc:25-01",
+  "docId": "shelton-pzc-minutes-2025-05-14",
+  "date": "2025-05-14",
+  "action": "denied",
+  "label": "Denied (6–0)",
   "evidence": [
-   "EV-00847",
-   "EV-00848",
-   "EV-00849"
+   "EV-00850",
+   "EV-00851",
+   "EV-00852"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -6237,30 +6252,37 @@
  },
  {
   "id": "E-00383",
-  "projectKey": "pzc:24-34",
+  "projectKey": "pzc:25-01",
   "docId": "shelton-pzc-minutes-2025-05-14",
   "date": "2025-05-14",
-  "action": "hearing_opened",
-  "label": "Public hearing opened",
-  "evidence": [
-   "EV-00850"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00384",
-  "projectKey": "pzc:24-34",
-  "docId": "shelton-pzc-minutes-2025-08-13",
-  "date": "2025-08-13",
   "action": "denied",
   "label": "Denied (6–0)",
   "evidence": [
-   "EV-00851",
-   "EV-00852",
-   "EV-00853"
+   "EV-00850",
+   "EV-00853",
+   "EV-00852"
   ],
   "vote": {
-   "text": "Motion passed 6 to 0.",
+   "text": "The motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00384",
+  "projectKey": "pzc:25-03",
+  "docId": "shelton-pzc-minutes-2025-03-19",
+  "date": "2025-03-19",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
+  "evidence": [
+   "EV-00855",
+   "EV-00856",
+   "EV-00684"
+  ],
+  "vote": {
+   "text": "The motion passed 6 to 0.",
    "yes": 6,
    "no": 0,
    "result": "passed"
@@ -6268,28 +6290,27 @@
  },
  {
   "id": "E-00385",
-  "projectKey": "pzc:czc:2025-01-08:mark cody 33 hilltop drive for an adu",
-  "docId": "shelton-pzc-minutes-2025-01-08",
-  "date": "2025-01-08",
-  "action": "approved",
-  "label": "Approved",
+  "projectKey": "pzc:25-03",
+  "docId": "shelton-pzc-minutes-2025-04-16",
+  "date": "2025-04-16",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
   "evidence": [
-   "EV-00856",
    "EV-00857"
   ],
   "vote": null
  },
  {
   "id": "E-00386",
-  "projectKey": "pzc:25-01",
-  "docId": "shelton-pzc-minutes-2025-03-12",
-  "date": "2025-03-12",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
+  "projectKey": "pzc:25-03",
+  "docId": "shelton-pzc-minutes-2025-05-14",
+  "date": "2025-05-14",
+  "action": "withdrawn",
+  "label": "Withdrawn (6–0)",
   "evidence": [
    "EV-00858",
    "EV-00859",
-   "EV-00860"
+   "EV-00852"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -6300,15 +6321,15 @@
  },
  {
   "id": "E-00387",
-  "projectKey": "pzc:25-01",
-  "docId": "shelton-pzc-minutes-2025-03-12",
-  "date": "2025-03-12",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:25-07",
+  "docId": "shelton-pzc-minutes-2025-04-23",
+  "date": "2025-04-23",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00858",
+   "EV-00860",
    "EV-00861",
-   "EV-00860"
+   "EV-00862"
   ],
   "vote": {
    "text": "The motion passed 6 to 0.",
@@ -6319,172 +6340,27 @@
  },
  {
   "id": "E-00388",
-  "projectKey": "pzc:25-01",
-  "docId": "shelton-pzc-minutes-2025-03-12",
-  "date": "2025-03-12",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
-  "evidence": [
-   "EV-00858",
-   "EV-00862",
-   "EV-00860"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00389",
-  "projectKey": "pzc:25-01",
-  "docId": "shelton-pzc-minutes-2025-04-09",
-  "date": "2025-04-09",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
-  "evidence": [
-   "EV-00863",
-   "EV-00864",
-   "EV-00849"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00390",
-  "projectKey": "pzc:25-01",
-  "docId": "shelton-pzc-minutes-2025-05-14",
-  "date": "2025-05-14",
-  "action": "denied",
-  "label": "Denied (6–0)",
-  "evidence": [
-   "EV-00865",
-   "EV-00866",
-   "EV-00867"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00391",
-  "projectKey": "pzc:25-01",
-  "docId": "shelton-pzc-minutes-2025-05-14",
-  "date": "2025-05-14",
-  "action": "denied",
-  "label": "Denied (6–0)",
-  "evidence": [
-   "EV-00865",
-   "EV-00868",
-   "EV-00867"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00392",
-  "projectKey": "pzc:25-03",
-  "docId": "shelton-pzc-minutes-2025-03-19",
-  "date": "2025-03-19",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
-  "evidence": [
-   "EV-00870",
-   "EV-00871",
-   "EV-00694"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00393",
-  "projectKey": "pzc:25-03",
-  "docId": "shelton-pzc-minutes-2025-04-16",
-  "date": "2025-04-16",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00872"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00394",
-  "projectKey": "pzc:25-03",
-  "docId": "shelton-pzc-minutes-2025-05-14",
-  "date": "2025-05-14",
-  "action": "withdrawn",
-  "label": "Withdrawn (6–0)",
-  "evidence": [
-   "EV-00873",
-   "EV-00874",
-   "EV-00867"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00395",
-  "projectKey": "pzc:25-07",
-  "docId": "shelton-pzc-minutes-2025-04-23",
-  "date": "2025-04-23",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
-  "evidence": [
-   "EV-00875",
-   "EV-00876",
-   "EV-00877"
-  ],
-  "vote": {
-   "text": "The motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00396",
   "projectKey": "pzc:25-07",
   "docId": "shelton-pzc-minutes-2025-05-21",
   "date": "2025-05-21",
   "action": "hearing_opened",
   "label": "Public hearing opened",
   "evidence": [
-   "EV-00878"
+   "EV-00863"
   ],
   "vote": null
  },
  {
-  "id": "E-00397",
+  "id": "E-00389",
   "projectKey": "pzc:25-07",
   "docId": "shelton-pzc-minutes-2025-05-28",
   "date": "2025-05-28",
-  "action": "approved",
-  "label": "Approved (5–1)",
+  "action": "other",
+  "label": "Discussed (5–1)",
   "evidence": [
-   "EV-00879",
-   "EV-00880",
-   "EV-00881"
+   "EV-00864",
+   "EV-00865",
+   "EV-00866"
   ],
   "vote": {
    "text": "The motion passed 5 to 1.",
@@ -6494,16 +6370,16 @@
   }
  },
  {
-  "id": "E-00398",
+  "id": "E-00390",
   "projectKey": "pzc:bres-25-291",
   "docId": "shelton-pzc-minutes-2025-06-11",
   "date": "2025-06-11",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00883",
-   "EV-00884",
-   "EV-00885"
+   "EV-00868",
+   "EV-00869",
+   "EV-00870"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -6513,15 +6389,15 @@
   }
  },
  {
-  "id": "E-00399",
+  "id": "E-00391",
   "projectKey": "pzc:25-10",
   "docId": "shelton-pzc-minutes-2025-06-25",
   "date": "2025-06-25",
   "action": "hearing_closed",
   "label": "Hearing closed (5–0)",
   "evidence": [
-   "EV-00887",
-   "EV-00888",
+   "EV-00872",
+   "EV-00873",
    "EV-00152"
   ],
   "vote": {
@@ -6532,15 +6408,15 @@
   }
  },
  {
-  "id": "E-00400",
+  "id": "E-00392",
   "projectKey": "pzc:25-10",
   "docId": "shelton-pzc-minutes-2025-06-25",
   "date": "2025-06-25",
   "action": "approved",
   "label": "Approved (5–0)",
   "evidence": [
-   "EV-00887",
-   "EV-00889",
+   "EV-00872",
+   "EV-00874",
    "EV-00152"
   ],
   "vote": {
@@ -6551,16 +6427,154 @@
   }
  },
  {
-  "id": "E-00401",
+  "id": "E-00393",
   "projectKey": "pzc:bres-25-209",
   "docId": "shelton-pzc-minutes-2025-08-13",
   "date": "2025-08-13",
   "action": "approved",
   "label": "Approved (6–0)",
   "evidence": [
-   "EV-00891",
-   "EV-00892",
-   "EV-00853"
+   "EV-00876",
+   "EV-00877",
+   "EV-00838"
+  ],
+  "vote": {
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00394",
+  "projectKey": "pzc:bres-25-209",
+  "docId": "shelton-pzc-minutes-2025-08-27",
+  "date": "2025-08-27",
+  "action": "denied",
+  "label": "Denied (6–0)",
+  "evidence": [
+   "EV-00878",
+   "EV-00879",
+   "EV-00880"
+  ],
+  "vote": {
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00395",
+  "projectKey": "pzc:25-15",
+  "docId": "shelton-pzc-minutes-2025-08-13",
+  "date": "2025-08-13",
+  "action": "other",
+  "label": "Discussed",
+  "evidence": [
+   "EV-00882"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00396",
+  "projectKey": "pzc:25-15",
+  "docId": "shelton-pzc-minutes-2025-09-17",
+  "date": "2025-09-17",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00883"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00397",
+  "projectKey": "pzc:25-15",
+  "docId": "shelton-pzc-minutes-2025-10-08",
+  "date": "2025-10-08",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
+  "evidence": [
+   "EV-00884",
+   "EV-00885",
+   "EV-00886"
+  ],
+  "vote": {
+   "text": "The Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00398",
+  "projectKey": "pzc:25-15",
+  "docId": "shelton-pzc-minutes-2025-10-22",
+  "date": "2025-10-22",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00887",
+   "EV-00888",
+   "EV-00889"
+  ],
+  "vote": {
+   "text": "The Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00399",
+  "projectKey": "pzc:25-15",
+  "docId": "shelton-pzc-minutes-2025-10-22",
+  "date": "2025-10-22",
+  "action": "denied",
+  "label": "Denied (6–0)",
+  "evidence": [
+   "EV-00887",
+   "EV-00890",
+   "EV-00891"
+  ],
+  "vote": {
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00400",
+  "projectKey": "pzc:25-17",
+  "docId": "shelton-pzc-minutes-2025-08-13",
+  "date": "2025-08-13",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
+  "evidence": [
+   "EV-00900",
+   "EV-00901",
+   "EV-00838"
+  ],
+  "vote": {
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00401",
+  "projectKey": "pzc:25-17",
+  "docId": "shelton-pzc-minutes-2025-08-27",
+  "date": "2025-08-27",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00902",
+   "EV-00903",
+   "EV-00880"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -6571,15 +6585,15 @@
  },
  {
   "id": "E-00402",
-  "projectKey": "pzc:bres-25-209",
+  "projectKey": "pzc:25-17",
   "docId": "shelton-pzc-minutes-2025-08-27",
   "date": "2025-08-27",
-  "action": "denied",
-  "label": "Denied (6–0)",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00893",
-   "EV-00894",
-   "EV-00895"
+   "EV-00902",
+   "EV-00904",
+   "EV-00880"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -6590,58 +6604,65 @@
  },
  {
   "id": "E-00403",
-  "projectKey": "pzc:25-15",
-  "docId": "shelton-pzc-minutes-2025-08-13",
-  "date": "2025-08-13",
+  "projectKey": "pzc:25-17",
+  "docId": "shelton-pzc-minutes-2025-08-27",
+  "date": "2025-08-27",
   "action": "other",
-  "label": "Discussed",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00897"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00404",
-  "projectKey": "pzc:25-15",
-  "docId": "shelton-pzc-minutes-2025-09-17",
-  "date": "2025-09-17",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00898"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00405",
-  "projectKey": "pzc:25-15",
-  "docId": "shelton-pzc-minutes-2025-10-08",
-  "date": "2025-10-08",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
-  "evidence": [
-   "EV-00899",
-   "EV-00900",
-   "EV-00901"
+   "EV-00902",
+   "EV-00905",
+   "EV-00880"
   ],
   "vote": {
-   "text": "The Motion passed 6 to 0.",
+   "text": "Motion passed 6 to 0.",
    "yes": 6,
    "no": 0,
    "result": "passed"
   }
  },
  {
-  "id": "E-00406",
-  "projectKey": "pzc:25-15",
-  "docId": "shelton-pzc-minutes-2025-10-22",
-  "date": "2025-10-22",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "id": "E-00404",
+  "projectKey": "pzc:bres-25-608",
+  "docId": "shelton-pzc-minutes-2025-10-08",
+  "date": "2025-10-08",
+  "action": "tabled",
+  "label": "Tabled",
   "evidence": [
-   "EV-00902",
-   "EV-00903",
-   "EV-00904"
+   "EV-00906",
+   "EV-00907",
+   "EV-00908"
+  ],
+  "vote": {
+   "text": "The motion passed",
+   "yes": null,
+   "no": null,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00405",
+  "projectKey": "pzc:bres-25-608",
+  "docId": "shelton-pzc-minutes-2025-12-10",
+  "date": "2025-12-10",
+  "action": "other",
+  "label": "Discussed",
+  "evidence": [
+   "EV-00909"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00406",
+  "projectKey": "pzc:25-21",
+  "docId": "shelton-pzc-minutes-2025-10-08",
+  "date": "2025-10-08",
+  "action": "filed",
+  "label": "Accepted for review (6–0)",
+  "evidence": [
+   "EV-00910",
+   "EV-00911",
+   "EV-00886"
   ],
   "vote": {
    "text": "The Motion passed 6 to 0.",
@@ -6652,18 +6673,18 @@
  },
  {
   "id": "E-00407",
-  "projectKey": "pzc:25-15",
-  "docId": "shelton-pzc-minutes-2025-10-22",
-  "date": "2025-10-22",
-  "action": "denied",
-  "label": "Denied (6–0)",
+  "projectKey": "pzc:25-21",
+  "docId": "shelton-pzc-minutes-2025-10-08",
+  "date": "2025-10-08",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00902",
-   "EV-00905",
-   "EV-00906"
+   "EV-00910",
+   "EV-00912",
+   "EV-00886"
   ],
   "vote": {
-   "text": "Motion passed 6 to 0.",
+   "text": "The Motion passed 6 to 0.",
    "yes": 6,
    "no": 0,
    "result": "passed"
@@ -6671,15 +6692,15 @@
  },
  {
   "id": "E-00408",
-  "projectKey": "pzc:25-17",
-  "docId": "shelton-pzc-minutes-2025-08-13",
-  "date": "2025-08-13",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
+  "projectKey": "pzc:25-22",
+  "docId": "shelton-pzc-minutes-2025-11-12",
+  "date": "2025-11-12",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00915",
-   "EV-00916",
-   "EV-00853"
+   "EV-00913",
+   "EV-00914",
+   "EV-00915"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -6690,125 +6711,105 @@
  },
  {
   "id": "E-00409",
-  "projectKey": "pzc:25-17",
-  "docId": "shelton-pzc-minutes-2025-08-27",
-  "date": "2025-08-27",
-  "action": "other",
-  "label": "Discussed (6–0)",
-  "evidence": [
-   "EV-00917",
-   "EV-00918",
-   "EV-00895"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00410",
-  "projectKey": "pzc:25-17",
-  "docId": "shelton-pzc-minutes-2025-08-27",
-  "date": "2025-08-27",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-00917",
-   "EV-00919",
-   "EV-00895"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00411",
-  "projectKey": "pzc:25-17",
-  "docId": "shelton-pzc-minutes-2025-08-27",
-  "date": "2025-08-27",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-00917",
-   "EV-00920",
-   "EV-00895"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00412",
-  "projectKey": "pzc:bres-25-608",
-  "docId": "shelton-pzc-minutes-2025-10-08",
-  "date": "2025-10-08",
-  "action": "tabled",
-  "label": "Tabled",
-  "evidence": [
-   "EV-00921",
-   "EV-00922",
-   "EV-00923"
-  ],
-  "vote": {
-   "text": "The motion passed",
-   "yes": null,
-   "no": null,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00413",
-  "projectKey": "pzc:bres-25-608",
-  "docId": "shelton-pzc-minutes-2025-12-10",
-  "date": "2025-12-10",
+  "projectKey": "pzc:26-01",
+  "docId": "shelton-pzc-minutes-2026-01-14",
+  "date": "2026-01-14",
   "action": "other",
   "label": "Discussed",
   "evidence": [
-   "EV-00924"
+   "EV-00917"
   ],
   "vote": null
  },
  {
-  "id": "E-00414",
-  "projectKey": "pzc:25-21",
-  "docId": "shelton-pzc-minutes-2025-10-08",
-  "date": "2025-10-08",
-  "action": "filed",
-  "label": "Accepted for review (6–0)",
+  "id": "E-00410",
+  "projectKey": "pzc:26-04",
+  "docId": "shelton-pzc-minutes-2026-02-2",
+  "date": "2026-02-11",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
   "evidence": [
+   "EV-00918"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00411",
+  "projectKey": "pzc:26-05",
+  "docId": "shelton-pzc-minutes-2026-02-2",
+  "date": "2026-02-11",
+  "action": "withdrawn",
+  "label": "Withdrawn",
+  "evidence": [
+   "EV-00920",
+   "EV-00921"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00412",
+  "projectKey": "pzc:26-08",
+  "docId": "shelton-pzc-minutes-2026-03-11",
+  "date": "2026-03-11",
+  "action": "hearing_session",
+  "label": "Public hearing resumed",
+  "evidence": [
+   "EV-00923"
+  ],
+  "vote": null
+ },
+ {
+  "id": "E-00413",
+  "projectKey": "pzc:26-08",
+  "docId": "shelton-pzc-minutes-2026-03-25",
+  "date": "2026-03-25",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
+  "evidence": [
+   "EV-00924",
    "EV-00925",
-   "EV-00926",
-   "EV-00901"
+   "EV-00926"
   ],
   "vote": {
-   "text": "The Motion passed 6 to 0.",
+   "text": "Motion passed 6 to 0.",
    "yes": 6,
    "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00414",
+  "projectKey": "pzc:26-08",
+  "docId": "shelton-pzc-minutes-2026-03-25",
+  "date": "2026-03-25",
+  "action": "other",
+  "label": "Discussed (5–1)",
+  "evidence": [
+   "EV-00924",
+   "EV-00927",
+   "EV-00928"
+  ],
+  "vote": {
+   "text": "Motion passed 5 to 1.",
+   "yes": 5,
+   "no": 1,
    "result": "passed"
   }
  },
  {
   "id": "E-00415",
-  "projectKey": "pzc:25-21",
-  "docId": "shelton-pzc-minutes-2025-10-08",
-  "date": "2025-10-08",
+  "projectKey": "pzc:26-08",
+  "docId": "shelton-pzc-minutes-2026-04-08",
+  "date": "2026-04-08",
   "action": "approved",
   "label": "Approved (6–0)",
   "evidence": [
-   "EV-00925",
-   "EV-00927",
-   "EV-00901"
+   "EV-00929",
+   "EV-00930",
+   "EV-00931"
   ],
   "vote": {
-   "text": "The Motion passed 6 to 0.",
+   "text": "Motion passed 6 to 0.",
    "yes": 6,
    "no": 0,
    "result": "passed"
@@ -6816,15 +6817,34 @@
  },
  {
   "id": "E-00416",
-  "projectKey": "pzc:25-22",
-  "docId": "shelton-pzc-minutes-2025-11-12",
-  "date": "2025-11-12",
+  "projectKey": "pzc:26-15",
+  "docId": "shelton-pzc-minutes-2026-05-13",
+  "date": "2026-05-13",
   "action": "other",
-  "label": "Discussed (6–0)",
+  "label": "Discussed",
   "evidence": [
-   "EV-00928",
-   "EV-00929",
-   "EV-00930"
+   "EV-00936",
+   "EV-00937",
+   "EV-00938"
+  ],
+  "vote": {
+   "text": "Motion passed",
+   "yes": null,
+   "no": null,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00417",
+  "projectKey": "pzc:26-15",
+  "docId": "shelton-pzc-minutes-2026-05-13",
+  "date": "2026-05-13",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
+  "evidence": [
+   "EV-00936",
+   "EV-00939",
+   "EV-00940"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -6834,65 +6854,73 @@
   }
  },
  {
-  "id": "E-00417",
-  "projectKey": "pzc:26-01",
-  "docId": "shelton-pzc-minutes-2026-01-14",
-  "date": "2026-01-14",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00932"
-  ],
-  "vote": null
- },
- {
   "id": "E-00418",
-  "projectKey": "pzc:26-04",
-  "docId": "shelton-pzc-minutes-2026-02-2",
-  "date": "2026-02-11",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00933"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00419",
-  "projectKey": "pzc:26-05",
-  "docId": "shelton-pzc-minutes-2026-02-2",
-  "date": "2026-02-11",
-  "action": "withdrawn",
-  "label": "Withdrawn",
-  "evidence": [
-   "EV-00935",
-   "EV-00936"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00420",
-  "projectKey": "pzc:26-08",
-  "docId": "shelton-pzc-minutes-2026-03-11",
-  "date": "2026-03-11",
-  "action": "hearing_session",
-  "label": "Public hearing resumed",
-  "evidence": [
-   "EV-00938"
-  ],
-  "vote": null
- },
- {
-  "id": "E-00421",
-  "projectKey": "pzc:26-08",
-  "docId": "shelton-pzc-minutes-2026-03-25",
-  "date": "2026-03-25",
+  "projectKey": "pzc:26-15",
+  "docId": "shelton-pzc-minutes-2026-06-10",
+  "date": "2026-06-10",
   "action": "hearing_closed",
   "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00939",
-   "EV-00940",
-   "EV-00941"
+   "EV-00941",
+   "EV-00942",
+   "EV-00943"
+  ],
+  "vote": {
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00419",
+  "projectKey": "pzc:26-15",
+  "docId": "shelton-pzc-minutes-2026-06-10",
+  "date": "2026-06-10",
+  "action": "approved",
+  "label": "Approved (6–0)",
+  "evidence": [
+   "EV-00941",
+   "EV-00944",
+   "EV-00943"
+  ],
+  "vote": {
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00420",
+  "projectKey": "pzc:26-15",
+  "docId": "shelton-pzc-minutes-2026-07-22",
+  "date": "2026-07-22",
+  "action": "other",
+  "label": "Discussed (5–1)",
+  "evidence": [
+   "EV-00945",
+   "EV-00946",
+   "EV-00947"
+  ],
+  "vote": {
+   "text": "Motion passed 5 to 1.",
+   "yes": 5,
+   "no": 1,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00421",
+  "projectKey": "pzc:26-18",
+  "docId": "shelton-pzc-minutes-2026-07-22",
+  "date": "2026-07-22",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
+  "evidence": [
+   "EV-00952",
+   "EV-00953",
+   "EV-00954"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -6903,34 +6931,53 @@
  },
  {
   "id": "E-00422",
-  "projectKey": "pzc:26-08",
-  "docId": "shelton-pzc-minutes-2026-03-25",
-  "date": "2026-03-25",
+  "projectKey": "pzc:26-18",
+  "docId": "shelton-pzc-minutes-2026-08-19",
+  "date": "2026-08-19",
   "action": "other",
-  "label": "Discussed (5–1)",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00939",
-   "EV-00942",
-   "EV-00943"
+   "EV-00955",
+   "EV-00956",
+   "EV-00957"
   ],
   "vote": {
-   "text": "Motion passed 5 to 1.",
-   "yes": 5,
-   "no": 1,
+   "text": "Motion passed 6 to 0",
+   "yes": 6,
+   "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00423",
-  "projectKey": "pzc:26-08",
-  "docId": "shelton-pzc-minutes-2026-04-08",
-  "date": "2026-04-08",
+  "projectKey": "pzc:26-18",
+  "docId": "shelton-pzc-minutes-2026-08-19",
+  "date": "2026-08-19",
   "action": "approved",
   "label": "Approved (6–0)",
   "evidence": [
-   "EV-00944",
-   "EV-00945",
-   "EV-00946"
+   "EV-00955",
+   "EV-00958",
+   "EV-00957"
+  ],
+  "vote": {
+   "text": "Motion passed 6 to 0",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
+ },
+ {
+  "id": "E-00424",
+  "projectKey": "pzc:26-18",
+  "docId": "shelton-pzc-minutes-2026-10-14",
+  "date": "2026-10-14",
+  "action": "other",
+  "label": "Discussed (6–0)",
+  "evidence": [
+   "EV-00959",
+   "EV-00960",
+   "EV-00961"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -6940,47 +6987,35 @@
   }
  },
  {
-  "id": "E-00424",
-  "projectKey": "pzc:czc:2026-04-08:applicant sandra lopez presented the building plans for an a",
-  "docId": "shelton-pzc-minutes-2026-04-08",
-  "date": "2026-04-08",
-  "action": "other",
-  "label": "Discussed",
-  "evidence": [
-   "EV-00950"
-  ],
-  "vote": null
- },
- {
   "id": "E-00425",
-  "projectKey": "pzc:26-15",
-  "docId": "shelton-pzc-minutes-2026-05-13",
-  "date": "2026-05-13",
+  "projectKey": "pzc:26-18",
+  "docId": "shelton-pzc-minutes-2026-10-14",
+  "date": "2026-10-14",
   "action": "other",
-  "label": "Discussed",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00952",
-   "EV-00953",
-   "EV-00954"
+   "EV-00959",
+   "EV-00962",
+   "EV-00961"
   ],
   "vote": {
-   "text": "Motion passed",
-   "yes": null,
-   "no": null,
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00426",
-  "projectKey": "pzc:26-15",
-  "docId": "shelton-pzc-minutes-2026-05-13",
-  "date": "2026-05-13",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
+  "projectKey": "pzc:26-19",
+  "docId": "shelton-pzc-minutes-2026-07-22",
+  "date": "2026-07-22",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00952",
-   "EV-00955",
-   "EV-00956"
+   "EV-00965",
+   "EV-00966",
+   "EV-00954"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -6991,34 +7026,27 @@
  },
  {
   "id": "E-00427",
-  "projectKey": "pzc:26-15",
-  "docId": "shelton-pzc-minutes-2026-06-10",
-  "date": "2026-06-10",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
+  "projectKey": "pzc:26-19",
+  "docId": "shelton-pzc-minutes-2026-08-19",
+  "date": "2026-08-19",
+  "action": "other",
+  "label": "Discussed",
   "evidence": [
-   "EV-00957",
-   "EV-00958",
-   "EV-00959"
+   "EV-00967"
   ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
+  "vote": null
  },
  {
   "id": "E-00428",
-  "projectKey": "pzc:26-15",
-  "docId": "shelton-pzc-minutes-2026-06-10",
-  "date": "2026-06-10",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:26-23",
+  "docId": "shelton-pzc-minutes-2026-08-19",
+  "date": "2026-08-19",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00957",
-   "EV-00960",
-   "EV-00959"
+   "EV-00969",
+   "EV-00970",
+   "EV-00971"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -7029,34 +7057,34 @@
  },
  {
   "id": "E-00429",
-  "projectKey": "pzc:26-15",
-  "docId": "shelton-pzc-minutes-2026-07-22",
-  "date": "2026-07-22",
-  "action": "approved",
-  "label": "Approved (5–1)",
+  "projectKey": "pzc:26-23",
+  "docId": "shelton-pzc-minutes-2026-08-19",
+  "date": "2026-08-19",
+  "action": "hearing_set",
+  "label": "Accepted for review; hearing scheduled (6–0)",
   "evidence": [
-   "EV-00961",
-   "EV-00962",
-   "EV-00963"
+   "EV-00969",
+   "EV-00972",
+   "EV-00971"
   ],
   "vote": {
-   "text": "Motion passed 5 to 1.",
-   "yes": 5,
-   "no": 1,
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
    "result": "passed"
   }
  },
  {
   "id": "E-00430",
-  "projectKey": "pzc:26-18",
-  "docId": "shelton-pzc-minutes-2026-07-22",
-  "date": "2026-07-22",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
+  "projectKey": "pzc:26-23",
+  "docId": "shelton-pzc-minutes-2026-09-09",
+  "date": "2026-09-09",
+  "action": "hearing_continued",
+  "label": "Hearing continued (6–0)",
   "evidence": [
-   "EV-00968",
-   "EV-00969",
-   "EV-00970"
+   "EV-00973",
+   "EV-00974",
+   "EV-00975"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -7067,18 +7095,18 @@
  },
  {
   "id": "E-00431",
-  "projectKey": "pzc:26-18",
-  "docId": "shelton-pzc-minutes-2026-08-19",
-  "date": "2026-08-19",
+  "projectKey": "pzc:26-23",
+  "docId": "shelton-pzc-minutes-2026-10-14",
+  "date": "2026-10-14",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00971",
-   "EV-00972",
-   "EV-00973"
+   "EV-00976",
+   "EV-00977",
+   "EV-00961"
   ],
   "vote": {
-   "text": "Motion passed 6 to 0",
+   "text": "Motion passed 6 to 0.",
    "yes": 6,
    "no": 0,
    "result": "passed"
@@ -7086,18 +7114,18 @@
  },
  {
   "id": "E-00432",
-  "projectKey": "pzc:26-18",
-  "docId": "shelton-pzc-minutes-2026-08-19",
-  "date": "2026-08-19",
-  "action": "approved",
-  "label": "Approved (6–0)",
+  "projectKey": "pzc:26-23",
+  "docId": "shelton-pzc-minutes-2026-10-14",
+  "date": "2026-10-14",
+  "action": "hearing_closed",
+  "label": "Hearing closed (6–0)",
   "evidence": [
-   "EV-00971",
-   "EV-00974",
-   "EV-00973"
+   "EV-00976",
+   "EV-00978",
+   "EV-00961"
   ],
   "vote": {
-   "text": "Motion passed 6 to 0",
+   "text": "Motion passed 6 to 0.",
    "yes": 6,
    "no": 0,
    "result": "passed"
@@ -7105,15 +7133,15 @@
  },
  {
   "id": "E-00433",
-  "projectKey": "pzc:26-18",
-  "docId": "shelton-pzc-minutes-2026-10-14",
-  "date": "2026-10-14",
+  "projectKey": "pzc:26-23",
+  "docId": "shelton-pzc-minutes-2026-10-20",
+  "date": "2026-10-20",
   "action": "other",
   "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00975",
-   "EV-00976",
-   "EV-00977"
+   "EV-00979",
+   "EV-00980",
+   "EV-00981"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -7124,15 +7152,15 @@
  },
  {
   "id": "E-00434",
-  "projectKey": "pzc:26-18",
-  "docId": "shelton-pzc-minutes-2026-10-14",
-  "date": "2026-10-14",
-  "action": "other",
-  "label": "Discussed (6–0)",
+  "projectKey": "pzc:26-23",
+  "docId": "shelton-pzc-minutes-2026-10-20",
+  "date": "2026-10-20",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00975",
-   "EV-00978",
-   "EV-00977"
+   "EV-00979",
+   "EV-00982",
+   "EV-00981"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -7143,15 +7171,15 @@
  },
  {
   "id": "E-00435",
-  "projectKey": "pzc:26-19",
-  "docId": "shelton-pzc-minutes-2026-07-22",
-  "date": "2026-07-22",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
+  "projectKey": "pzc:bres-26-400",
+  "docId": "shelton-pzc-minutes-2026-09-09",
+  "date": "2026-09-09",
+  "action": "other",
+  "label": "Discussed (6–0)",
   "evidence": [
-   "EV-00981",
-   "EV-00982",
-   "EV-00970"
+   "EV-00986",
+   "EV-00987",
+   "EV-00975"
   ],
   "vote": {
    "text": "Motion passed 6 to 0.",
@@ -7162,210 +7190,46 @@
  },
  {
   "id": "E-00436",
-  "projectKey": "pzc:26-19",
-  "docId": "shelton-pzc-minutes-2026-08-19",
-  "date": "2026-08-19",
-  "action": "other",
-  "label": "Discussed",
+  "projectKey": "pzc:bres-26-400",
+  "docId": "shelton-pzc-minutes-2026-09-09",
+  "date": "2026-09-09",
+  "action": "approved",
+  "label": "Approved (6–0)",
   "evidence": [
-   "EV-00983"
+   "EV-00986",
+   "EV-00988",
+   "EV-00975"
   ],
-  "vote": null
+  "vote": {
+   "text": "Motion passed 6 to 0.",
+   "yes": 6,
+   "no": 0,
+   "result": "passed"
+  }
  },
  {
   "id": "E-00437",
-  "projectKey": "pzc:26-23",
-  "docId": "shelton-pzc-minutes-2026-08-19",
-  "date": "2026-08-19",
-  "action": "other",
-  "label": "Discussed (6–0)",
-  "evidence": [
-   "EV-00985",
-   "EV-00986",
-   "EV-00987"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00438",
-  "projectKey": "pzc:26-23",
-  "docId": "shelton-pzc-minutes-2026-08-19",
-  "date": "2026-08-19",
-  "action": "hearing_set",
-  "label": "Accepted for review; hearing scheduled (6–0)",
-  "evidence": [
-   "EV-00985",
-   "EV-00988",
-   "EV-00987"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00439",
-  "projectKey": "pzc:26-23",
-  "docId": "shelton-pzc-minutes-2026-09-09",
-  "date": "2026-09-09",
-  "action": "hearing_continued",
-  "label": "Hearing continued (6–0)",
-  "evidence": [
-   "EV-00989",
-   "EV-00990",
-   "EV-00991"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00440",
-  "projectKey": "pzc:26-23",
-  "docId": "shelton-pzc-minutes-2026-10-14",
-  "date": "2026-10-14",
-  "action": "other",
-  "label": "Discussed (6–0)",
-  "evidence": [
-   "EV-00992",
-   "EV-00993",
-   "EV-00977"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00441",
-  "projectKey": "pzc:26-23",
-  "docId": "shelton-pzc-minutes-2026-10-14",
-  "date": "2026-10-14",
-  "action": "hearing_closed",
-  "label": "Hearing closed (6–0)",
-  "evidence": [
-   "EV-00992",
-   "EV-00994",
-   "EV-00977"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00442",
-  "projectKey": "pzc:26-23",
-  "docId": "shelton-pzc-minutes-2026-10-20",
-  "date": "2026-10-20",
-  "action": "other",
-  "label": "Discussed (6–0)",
-  "evidence": [
-   "EV-00995",
-   "EV-00996",
-   "EV-00997"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00443",
-  "projectKey": "pzc:26-23",
-  "docId": "shelton-pzc-minutes-2026-10-20",
-  "date": "2026-10-20",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-00995",
-   "EV-00998",
-   "EV-00997"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00444",
-  "projectKey": "pzc:bres-26-400",
-  "docId": "shelton-pzc-minutes-2026-09-09",
-  "date": "2026-09-09",
-  "action": "other",
-  "label": "Discussed (6–0)",
-  "evidence": [
-   "EV-01002",
-   "EV-01003",
-   "EV-00991"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00445",
-  "projectKey": "pzc:bres-26-400",
-  "docId": "shelton-pzc-minutes-2026-09-09",
-  "date": "2026-09-09",
-  "action": "approved",
-  "label": "Approved (6–0)",
-  "evidence": [
-   "EV-01002",
-   "EV-01004",
-   "EV-00991"
-  ],
-  "vote": {
-   "text": "Motion passed 6 to 0.",
-   "yes": 6,
-   "no": 0,
-   "result": "passed"
-  }
- },
- {
-  "id": "E-00446",
   "projectKey": "zba:0626-04",
   "docId": "shelton-zba-minutes-15077a9c",
   "date": "2026-06-16",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-01006"
+   "EV-00990"
   ],
   "vote": null
  },
  {
-  "id": "E-00447",
+  "id": "E-00438",
   "projectKey": "zba:0626-04",
   "docId": "shelton-zba-minutes-15077a9c",
   "date": "2026-06-16",
   "action": "approved",
   "label": "Approved",
   "evidence": [
-   "EV-01006",
-   "EV-01007",
-   "EV-01008"
+   "EV-00990",
+   "EV-00991",
+   "EV-00992"
   ],
   "vote": {
    "text": "the Board unanimously voted",
@@ -7375,38 +7239,38 @@
   }
  },
  {
-  "id": "E-00448",
+  "id": "E-00439",
   "projectKey": "zba:0424-01",
   "docId": "shelton-zba-minutes-7f451692",
   "date": "2024-04-16",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-01011"
+   "EV-00995"
   ],
   "vote": null
  },
  {
-  "id": "E-00449",
+  "id": "E-00440",
   "projectKey": "zba:0323-02",
   "docId": "shelton-zba-minutes-91337a61",
   "date": "2023-03-21",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-01012"
+   "EV-00996"
   ],
   "vote": null
  },
  {
-  "id": "E-00450",
+  "id": "E-00441",
   "projectKey": "zba:1124-02",
   "docId": "shelton-zba-minutes-f5cfa10d",
   "date": "2024-11-19",
   "action": "hearing_session",
   "label": "Public hearing resumed",
   "evidence": [
-   "EV-01013"
+   "EV-00997"
   ],
   "vote": null
  }

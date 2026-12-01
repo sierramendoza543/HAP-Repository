@@ -133,7 +133,8 @@ for (const [key, blocks] of groups) {
   const first = blocks.find((b) => !/^continuation of/i.test(b.item.heading)) ?? blocks[0];
   if (/^applications for certificate of zoning compliance/i.test(first.item.heading)) continue;
   const quickUnits = findUnits(`${first.item.heading} ${first.item.body.slice(0, 1800)}`);
-  const isPolicy = !quickUnits && !addressOf(first.item.heading) && !/affordable district/i.test(first.item.heading) && /^proposal of|text (amendment|change)|\bamend\w*\b[^.]{0,80}\bregulations\b|\bregulations\b[^.]{0,80}\bamend/i.test(first.item.heading);
+  const textAmendmentAnywhere = blocks.some((b) => /text (amendment|change)/i.test(b.item.body.slice(0, 350)));
+  const isPolicy = (textAmendmentAnywhere && /^appl(ication|\.)\s*#[\d-]+,?\s+[A-Z]\.\s+appl/i.test(first.item.heading)) || !quickUnits && !addressOf(first.item.heading) && !/affordable district/i.test(first.item.heading) && /^proposal of|text (amendment|change)|\bamend\w*\b[^.]{0,80}\bregulations\b|\bregulations\b[^.]{0,80}\bamend/i.test(first.item.heading);
   const HOUSING_POLICY = /accessory|dwelling|residential|affordable|housing|multi-?family|apartment|in-law|8-30g|density|lot size|\bunits?\b/i;
   const housing = a.housing ?? (isPolicy ? HOUSING_POLICY.test(`${first.item.heading} ${first.item.body.slice(0, 1200)}`) : looksLikeHousing(first.item.heading, first.item.body.slice(0, 1500)));
   if (!housing) continue;
@@ -157,6 +158,10 @@ for (const [key, blocks] of groups) {
     }
   }
   const type = a.type ?? typeOf(first.item.heading, first.item.body, units);
+  if (type === "ADU / in-law") {
+    units = 1;
+    unitsEv = null;
+  }
   const address = addressOf(first.item.heading);
   const name = a.name ?? [nameOf(first.item.heading), address].filter(Boolean).join(", ") ?? first.item.heading.slice(0, 60);
 

@@ -3,6 +3,34 @@
 Honest log of the autonomous build. Each entry: what exists, how I checked it, what is weak.
 Newest first. Branch: `build-now-tracker`. Plan: `../plans/build-phases-shelton.md`.
 
+## CP6: Bigger audit (40 projects, stratified)
+Sampled 40 records (12 approved, 10 unknown, 8 denied/withdrawn, 4 open, 6 ADU/ZBA) and judged each
+against the raw minutes lines (verdicts in `data/shelton/audit.json`; sheet generator
+`scripts/audit-sheet.ts`). Sample is stratified, so do not read the totals as population rates.
+
+| Verdict | Count |
+|---|---|
+| Correct (outcome, units, dates as far as checkable) | 24 |
+| Error (at least one wrong field) | 8 |
+| Unverifiable from the minutes alone | 7 |
+| Uncertain (conflicting dates) | 1 |
+
+**Errors by kind:** 4 outcome missed (the project was decided but shows Unknown/Open: 22-25, 22-15,
+24-18, 26-04); 1 wrong decision date (26-15, a bond approval); 1 not a housing project (24-18,
+a text amendment); 1 wrong units (ADU "400" from a permit number); 1 non-application counted
+(an ADU discussion). **Zero wrong outcomes among the records labelled Approved, Denied or
+Withdrawn**; every outcome error is a decided project shown as Unknown or Open.
+
+**Fixed:** bond/extension motions no longer count as decisions; ADUs are 1 home; a discussion item
+is no longer an ADU request; a garbled agenda-list heading hiding a text amendment now goes to the
+policy list. **Not fixed:** denial wording like "Aye to deny" under a combined heading (24-18), an
+applicant withdrawing only the residential component (22-15), two applications decided in one
+block (26-04), and approvals referenced only later (22-25).
+
+**So what:** about 1 in 7 "Unknown/Open" records is really decided. Approval/denial rates among
+decided applications are trustworthy as far as this sample can tell; the share of applications with
+no recorded decision (about a quarter) is overstated. Counts after the fixes: 95 records (was 100).
+
 ## CP5: Full corpus, ZBA, fresh audit (final state of this build session)
 **Data:** 527 Shelton documents collected, 0 failed after one retry (the town's server returned
 transient HTTP 500s on 11 files the first time). 270 P&Z minutes, 24 ZBA minutes, plus agendas

@@ -132,3 +132,10 @@ test("a continuance-request letter is a continuance; a commercial re-subdivision
   assert.equal(looksLikeHousing("Appl. #26-10 for a Re-subdivision of Lot 3; creating lots 3A and 3B with lot 3B being the building identified as #779 Bridgeport Avenue.", ""), false);
   assert.equal(looksLikeHousing("Appl. #22-16 for a Subdivision in a R-2 zone for 9 building lots.", ""), true);
 });
+
+test("bond and extension motions are not decisions; accessory-unit discussions are not requests", () => {
+  assert.equal(classifyMotion("approve the Soil Erosion and Sediment Control Bond for Appl. #26-15"), "other");
+  assert.equal(classifyMotion("approve the resolution to deny Appl. #24-18"), "denied");
+  const items = segment("IV. Applications for Certificate of Zoning Compliance\n1. Marie Henry, 27 Deerfield Drive, for an in-law.\n2. Accessory dwelling units Attorney Teodosio noted units are the topic.");
+  assert.equal(items.length, 2);
+});
