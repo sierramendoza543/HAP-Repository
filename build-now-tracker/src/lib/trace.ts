@@ -14,10 +14,11 @@
  *   proj:<units|days|cont|sessions>:<project key>
  *   law:8-7d, method:min-n, meta:recompute
  */
-import { getDocuments, getEntitlementMeta, getEntitlementPlaces, getEvents, getEvidenceList, getPolicy, getProjects, getScoreboard, projectSlug } from "./data";
+import { getBuilt, getDecdPermits, getDocuments, getEntitlementMeta, getEntitlementPlaces, getEvents, getEvidenceList, getPolicy, getProjects, getScoreboard, projectSlug } from "./data";
 import { CURRENT_WINDOW_YEARS, growthForHgir, median as medianOf } from "./score";
 import { decided, eventsByProject, hadHearing, isFinalPlans, isFullProcess, MIN_N_FOR_PERCENT } from "./stats";
 import { int, pct, score, usd } from "./format";
+import { getTown } from "./towns";
 import type { PipelineEvent, Project, SourceDocument } from "./types";
 
 // ---- types -------------------------------------------------------------------------------------
@@ -240,6 +241,10 @@ export function traceNode(town: string, id: string): TraceNode | null {
       return medianNode(town, id, rest);
     case "proj":
       return projNode(town, id, rest);
+    case "permit":
+      return permitNode(town, id, rest);
+    case "built":
+      return builtNode(town, id, rest);
     case "law":
       return rest === "8-7d" ? lawNode(id) : null;
     case "method":
@@ -330,6 +335,15 @@ function scoreNode(town: string, name: string): TraceNode | null {
         caveat: "The formula comes from a secondary summary (CommunityScale), not the enacted text of Section 213.",
       };
     }
+    case "added":
+      return {
+        id, title: `Homes added, Apr 2020 to Dec 2024 (${b.displayName})`, value: int((b.homes2024 ?? 0) - (b.homes2020 ?? 0)),
+        formula: "homes added = H_2024 − H_2020",
+        steps: [`= ${int(b.homes2024)} − ${int(b.homes2020)}`, `= ${int((b.homes2024 ?? 0) - (b.homes2020 ?? 0))}`],
+        inputs: [{ label: "H_2020", value: int(b.homes2020), id: "score:homes2020" }, { label: "H_2024", value: int(b.homes2024), id: "score:homes2024" }],
+        cites: [sheetCite(b, 0, "homes2020"), sheetCite(b, 1, "homes2024")],
+        caveat: "Net change in Census address counts, so it already nets out demolitions and counts homes when an address exists.",
+      };
     case "gcurrent":
       return {
         id, title: `Annual housing growth, Apr 2020 to Dec 2024 (${b.displayName})`, value: pct(gCurrent),
@@ -517,6 +531,110 @@ function projNode(town: string, id: string, rest: string): TraceNode | null {
         ...list.slice(0, 4).flatMap((e) => evCites(e).slice(0, 1)),
         ...(list.length === 0 ? [...(events[0] ? evCites(events[0]).slice(0, 1) : []), { kind: "method" as const, label: `No ${what === "cont" ? "continuance" : "hearing meeting"} appears in the minutes for this application, so the count is 0. The quote above is the application heading the record was built from.` }] : []),
       ],
+    };
+  }
+  return null;
+}
+
+// ---- state data: permits and parcels -------------------------------------------------------------
+
+function permitCite(town: string, year: string): Cite {
+  const d = getDecdPermits();
+  const name = getTown(town)?.name ?? town;
+  return {
+    kind: "dataset",
+    label: `Connecticut Department of Economic and Community Development, “${d.source.name},” data.ct.gov dataset ${d.source.dataset}, row “${name}”, column ${year}. ${d.source.url} (data last updated ${d.source.rowsUpdatedAt.slice(0, 10)}; retrieved ${d.source.retrieved.slice(0, 10)}).`,
+    url: d.source.url,
+    note: d.source.note,
+  };
+}
+
+function townPermits(town: string): Record<string, number | null> | null {
+  const name = getTown(town)?.name;
+  return getDecdPermits().towns.find((t) => t.town === name)?.units ?? null;
+}
+
+function permitNode(town: string, id: string, rest: string): TraceNode | null {
+  const units = townPermits(town);
+  if (!units) return null;
+  const name = getTown(town)?.name ?? town;
+  const [kind, arg] = rest.split(":");
+  if (kind === "year") {
+    return {
+      id, title: `Housing units authorized by permit, ${arg} (${name})`, value: int(units[arg]),
+      explain: "Homes (units) authorized by building permits in the year, as reported by the town to the state. This counts permits issued, not homes completed.",
+      inputs: [],
+      cites: [permitCite(town, arg), { kind: "method", label: `Open-data API row: ${getDecdPermits().source.api}?towns=${name}` }],
+      caveat: "Through 2017 these figures come from the U.S. Census Bureau; from 2018 from a DECD permit survey. The series is town-reported and can be revised.",
+    };
+  }
+  if (kind === "sum") {
+    const [a, b] = arg.split("-").map(Number);
+    const ys = Array.from({ length: b - a + 1 }, (_, k) => String(a + k));
+    const total = ys.reduce((s, y) => s + (units[y] ?? 0), 0);
+    return {
+      id, title: `Housing units authorized by permit, ${a} to ${b} (${name})`, value: int(total),
+      formula: `sum of yearly permit totals, ${a} through ${b}`,
+      steps: [`= ${ys.map((y) => int(units[y])).join(" + ")}`, `= ${int(total)}`],
+      inputs: ys.map((y) => ({ label: y, value: int(units[y]), id: `permit:year:${y}` })),
+      cites: [permitCite(town, `${a}–${b}`)],
+      caveat: "Permits authorized are not homes built; some are never built and some completions lag by years.",
+    };
+  }
+  return null;
+}
+
+function parcelQueryUrl(dataset: string, where: string): string {
+  return `https://data.ct.gov/resource/${dataset}.json?$select=pid,location,state_use,number_of_units,ayb&$where=${encodeURIComponent(where)}`;
+}
+
+function builtCite(town: string, year: string, extra?: string): Cite {
+  const b = getBuilt(town)!;
+  const where = `upper(property_city)='SHELTON' AND state_use in('100','800') AND ayb like '${year}%'`;
+  return {
+    kind: "dataset",
+    label: `Connecticut Office of Policy and Management / CT GIS Office, “${b.source.name},” data.ct.gov dataset ${b.source.dataset}, Shelton parcels with state use 100 or 800 and actual year built ${year}${extra ? `, ${extra}` : ""}. ${b.source.url} (data last updated ${b.source.rowsUpdatedAt.slice(0, 10)}; retrieved ${b.source.retrieved.slice(0, 10)}). Reproduce: ${parcelQueryUrl(b.source.dataset, where)}`,
+    url: parcelQueryUrl(b.source.dataset, where),
+    note: "Owner, mailing and sale-party fields were not collected.",
+  };
+}
+
+function builtNode(town: string, id: string, rest: string): TraceNode | null {
+  const b = getBuilt(town);
+  if (!b) return null;
+  const [kind, ...r] = rest.split(":");
+  const arg = r.join(":");
+  const caveat = "Assessor-based proxy, not a certificate-of-occupancy count: the year built is entered by the assessor and new buildings, especially multi-unit ones, can appear late. Earlier years may be revised upward in later parcel files.";
+  if (kind === "year") {
+    const y = b.byYear[arg];
+    if (!y) return null;
+    return {
+      id, title: `Homes built in ${arg}, from parcel records (Shelton)`, value: int(y.homes),
+      formula: "homes = residential parcels (1 each) + units on apartment parcels",
+      steps: [`= ${int(y.residentialParcels)} residential parcels + ${int(y.apartmentUnits)} apartment units (${y.apartmentParcels} apartment parcels)`, `= ${int(y.homes)}`],
+      explain: b.rule, cites: [builtCite(town, arg), { kind: "method", label: "Summarized by scripts/build-parcel-summary.ts from the downloaded parcel file." }], caveat,
+    };
+  }
+  if (kind === "sum") {
+    const [a, c] = arg.split("-").map(Number);
+    const ys = Array.from({ length: c - a + 1 }, (_, k) => String(a + k));
+    const total = ys.reduce((s, y) => s + (b.byYear[y]?.homes ?? 0), 0);
+    return {
+      id, title: `Homes built ${a} to ${c}, from parcel records (Shelton)`, value: int(total),
+      formula: `sum of homes built per year, ${a} through ${c}`, steps: [`= ${ys.map((y) => int(b.byYear[y]?.homes ?? 0)).join(" + ")}`, `= ${int(total)}`],
+      inputs: ys.map((y) => ({ label: y, value: int(b.byYear[y]?.homes ?? 0), id: `built:year:${y}` })),
+      cites: [builtCite(town, `${a}–${c}`)], caveat,
+    };
+  }
+  if (kind === "parcel") {
+    const p = b.apartments.find((x) => x.pid === arg);
+    if (!p) return null;
+    const where = `upper(property_city)='SHELTON' AND location='${p.location}'`;
+    return {
+      id, title: `Apartment parcel: ${p.location} (${p.units} units, built ${p.ayb})`, value: `${p.units} units`,
+      explain: `One apartment parcel (state use 800) in the ${b.source.name} file with ${p.units} stated units and actual year built ${p.ayb}; zoning ${p.zone}.`,
+      cites: [{ kind: "dataset", label: `Connecticut OPM / CT GIS Office, “${b.source.name},” data.ct.gov dataset ${b.source.dataset}, parcel ${p.pid.replace(/\s+/g, " ")}, ${p.location}: number_of_units ${p.units}, ayb ${p.ayb}. ${b.source.url} (retrieved ${b.source.retrieved.slice(0, 10)}). Reproduce: ${parcelQueryUrl(b.source.dataset, where)}`, url: parcelQueryUrl(b.source.dataset, where) }],
+      caveat,
     };
   }
   return null;

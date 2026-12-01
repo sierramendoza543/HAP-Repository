@@ -135,3 +135,23 @@ export function FunnelBand({ stages, town }: { stages: Stage[]; town: string }) 
     </div>
   );
 }
+
+/** Bars by year where every value traces to its own source node. */
+export function YearBars({ rows, town, color }: { rows: Array<{ label: string; n: number; id: string }>; town: string; color?: string }) {
+  const max = Math.max(1, ...rows.map((r) => r.n));
+  return (
+    <div>
+      {rows.map((r) => (
+        <div key={r.label} style={{ display: "grid", gridTemplateColumns: "60px 1fr 70px", gap: 12, alignItems: "center", margin: "7px 0" }}>
+          <div>{r.label}</div>
+          <div className="bar" style={{ height: 14 }}>
+            <b style={{ width: `${(r.n / max) * 100}%`, background: color }} />
+          </div>
+          <div style={{ textAlign: "right" }}>
+            <Num town={town} id={r.id}>{r.n.toLocaleString("en-US")}</Num>
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}

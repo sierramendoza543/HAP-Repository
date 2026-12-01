@@ -3,6 +3,32 @@
 Honest log of the autonomous build. Each entry: what exists, how I checked it, what is weak.
 Newest first. Branch: `build-now-tracker`. Plan: `../plans/build-phases-shelton.md`.
 
+## CP8: Collecting the missing data sources
+Asked to collect every source that was marked "not collected yet". What happened, source by source:
+
+| Source | Result | Why |
+|---|---|---|
+| State permit counts (DECD, data.ct.gov) | **Collected**: all 170 towns, 1990-2025 | Open data, no login |
+| Statewide parcel / CAMA records | **Collected** for Shelton: 2022, 2024, 2025, 2026 (about 16.5k parcels each) | Open data. Owner, mailing and sale-party columns deliberately not requested (private individuals). 2023 file has a different layout and was skipped |
+| Inland Wetlands minutes and agendas | **Collected**: 14 minutes (5 scanned), 34 agendas, 2020-2026 | Same Shelton site. **Not parsed yet**, so wetlands decisions are not in the pipeline. 2 more files are not PDFs (likely Word) and were not collected |
+| Legal notices of decision | Already collected (P&Z 9, ZBA 20) | Not parsed yet |
+| Court case look-up (CT Judicial Branch) | **Not collected** | The site's robots.txt disallows all automated access except legal notices. I will not scrape it. Needs a manual lookup, a records request, or a data-sharing agreement |
+| Shelton permit portal (OpenGov) | **Not collected** | The portal address redirected to an unrelated status page. Needs checking in a real browser, or a records request for the application log |
+| Meeting video | **Not collected** | Hosted on YouTube. Needs downloading and transcribing video: a separate, heavy job |
+| Developer survey, land transfers, zoning-reader link, DEEP wetlands reports | **Not collected** | Need people (survey), the town land-records system, a join with the zoning reader output, or a request to DEEP |
+| Aerial imagery / footprints | **Not collected** | Different method (image processing) |
+
+**New in the app:** Permit and Built phase pages now show real data with traced numbers
+(state permits by year; parcel homes by year built; 2020-2024 compared three ways).
+
+**Lead found (not a conclusion):** parcel records show 278 homes built in 2025, 252 of them one
+apartment parcel at 453 River Road, which matches approval 23-17 (Oct 2023) by address. The score
+uses housing counts only through Dec 2024, so that building falls outside the window the sheet uses.
+Caveats: the year built is assessor-entered; the address match is unverified; the window HUD will
+actually use is not specified in the sources I have. Parcel records for 2020-2024 total 199 homes
+against 576 net homes in the Census counts and 729 permits, which shows the parcel file lags
+(especially for apartments) and cannot be treated as ground truth.
+
 ## CP7: Every number is traceable
 **Built:** a provenance system. Numbers across the Portfolio, town overview, pipeline funnel,
 nine phase pages, projects list, project pages and analysis tools are clickable (dotted underline).

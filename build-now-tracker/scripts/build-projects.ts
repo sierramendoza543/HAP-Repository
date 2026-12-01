@@ -77,7 +77,7 @@ interface Block {
 }
 const groups = new Map<string, Block[]>();
 for (const d of docs) {
-  if (d.kind !== "Minutes" || !d.date || d.id.includes("-zba-") || !existsSync(`work/shelton/text/${d.id}.txt`)) continue;
+  if (d.kind !== "Minutes" || !d.date || !d.id.includes("-pzc-") || !existsSync(`work/shelton/text/${d.id}.txt`)) continue;
   const key = "pzc";
   for (const item of segment(textOf(d.id))) {
     const events = eventsFromItem(item, { id: d.id, date: d.date, board: d.board, key });

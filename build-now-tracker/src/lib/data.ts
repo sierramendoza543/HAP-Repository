@@ -80,3 +80,23 @@ export interface EntitlementPlace {
 export function getEntitlementPlaces(): EntitlementPlace[] {
   return readJson<{ places: EntitlementPlace[] }>("entitlement.json").places;
 }
+
+// ---- state open data (permits) and parcel summary ----------------------------------------------
+
+export interface DecdPermits {
+  source: { dataset: string; name: string; url: string; api: string; agency: string; note: string; rowsUpdatedAt: string; retrieved: string };
+  years: string[];
+  towns: Array<{ town: string; county: string; units: Record<string, number | null> }>;
+}
+export const getDecdPermits = () => readJson<DecdPermits>("state/decd_permits.json");
+
+export interface BuiltSummary {
+  source: { dataset: string; name: string; url: string; retrieved: string; rowsUpdatedAt: string; rowsInTown: number };
+  rule: string;
+  byYear: Record<string, { homes: number; residentialParcels: number; apartmentParcels: number; apartmentUnits: number }>;
+  apartments: Array<{ pid: string; location: string; units: number; ayb: number; zone: string }>;
+}
+export function getBuilt(town: string): BuiltSummary | null {
+  const rel = `${town}/built-by-year.json`;
+  return existsSync(path.join(DATA, rel)) ? readJson<BuiltSummary>(rel) : null;
+}

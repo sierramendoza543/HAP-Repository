@@ -16,10 +16,10 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00033",
-   "E-00034",
-   "E-00035",
-   "E-00036"
+   "E-00038",
+   "E-00039",
+   "E-00040",
+   "E-00041"
   ],
   "reasons": [],
   "flags": [
@@ -43,9 +43,9 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00112",
-   "E-00113",
-   "E-00114"
+   "E-00085",
+   "E-00086",
+   "E-00087"
   ],
   "reasons": [],
   "flags": [
@@ -61,7 +61,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 100,
-  "unitsEvidence": "EV-00764",
+  "unitsEvidence": "EV-00733",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2024-07-10",
@@ -70,11 +70,11 @@
   "hearingSessions": 4,
   "continuances": 1,
   "events": [
-   "E-00341",
-   "E-00342",
-   "E-00343",
-   "E-00344",
-   "E-00345"
+   "E-00330",
+   "E-00331",
+   "E-00332",
+   "E-00333",
+   "E-00334"
   ],
   "reasons": [],
   "flags": [
@@ -98,19 +98,19 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00346",
-   "E-00347",
-   "E-00348",
-   "E-00349",
-   "E-00350",
-   "E-00351",
-   "E-00352"
+   "E-00335",
+   "E-00336",
+   "E-00337",
+   "E-00338",
+   "E-00339",
+   "E-00340",
+   "E-00341"
   ],
   "reasons": [
    {
     "code": "Affordable housing",
     "who": "commission",
-    "evidence": "EV-00788"
+    "evidence": "EV-00758"
    }
   ],
   "flags": [
@@ -125,7 +125,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 5,
-  "unitsEvidence": "EV-00664",
+  "unitsEvidence": "EV-00793",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2024-11-13",
@@ -134,25 +134,25 @@
   "hearingSessions": 5,
   "continuances": 4,
   "events": [
-   "E-00297",
-   "E-00298",
-   "E-00299",
-   "E-00300",
-   "E-00301",
-   "E-00302",
-   "E-00303",
-   "E-00304"
+   "E-00357",
+   "E-00358",
+   "E-00359",
+   "E-00360",
+   "E-00361",
+   "E-00362",
+   "E-00363",
+   "E-00364"
   ],
   "reasons": [
    {
     "code": "Incomplete or procedural",
     "who": "commission",
-    "evidence": "EV-00686"
+    "evidence": "EV-00813"
    },
    {
     "code": "Incomplete or procedural",
     "who": "commission",
-    "evidence": "EV-00687"
+    "evidence": "EV-00814"
    }
   ],
   "flags": [

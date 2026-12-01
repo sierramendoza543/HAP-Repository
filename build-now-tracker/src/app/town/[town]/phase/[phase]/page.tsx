@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getEvents, getPolicy, getProjects, projectSlug } from "@/lib/data";
+import { getBuilt, getDecdPermits, getEvents, getPolicy, getProjects, getScoreboard, projectSlug } from "@/lib/data";
+import { int } from "@/lib/format";
 import { PHASES, phaseById } from "@/lib/phases";
 import { decidedShare, eventsByProject, funnel, hadHearing, histogram, isFullProcess, median, outcomeCounts, reasonTally } from "@/lib/stats";
 import { getTown } from "@/lib/towns";
 import { PageHead } from "@/components/ui";
-import { BarList, SplitBar } from "@/components/viz";
+import { BarList, SplitBar, YearBars } from "@/components/viz";
 import { Num } from "@/components/Num";
 import { ratioId, setId } from "@/lib/traceLink";
 import type { Project } from "@/lib/types";
@@ -147,6 +148,78 @@ export default async function PhasePage({ params }: { params: Promise<{ town: st
         </div>
       </div>
     );
+  } else if (t.pipeline && info.id === "permit") {
+    const units = getDecdPermits().towns.find((x) => x.town === t.name)?.units ?? {};
+    const yrs = Array.from({ length: 11 }, (_, k) => String(2015 + k));
+    const sb = getScoreboard(town);
+    const permitSum = [2020, 2021, 2022, 2023, 2024].reduce((a, y) => a + (units[String(y)] ?? 0), 0);
+    const built = getBuilt(town);
+    const parcelSum = built ? [2020, 2021, 2022, 2023, 2024].reduce((a, y) => a + (built.byYear[String(y)]?.homes ?? 0), 0) : 0;
+    body = (
+      <div className="row r11">
+        <div className="card">
+          <div className="ch">Homes authorized by building permits, {t.name} <span className="r">state data</span></div>
+          <div className="cb">
+            <YearBars town={town} rows={yrs.map((y) => ({ label: y, n: units[y] ?? 0, id: `permit:year:${y}` }))} />
+            <p className="sm mut">Permits authorized, not homes completed. Town-wide totals only: they are not tied to individual approved projects.</p>
+          </div>
+        </div>
+        <div className="card">
+          <div className="ch">Three ways to count homes, 2020 to 2024</div>
+          <table>
+            <tbody>
+              <tr><td>Homes authorized by permit (state data)</td><td style={{ textAlign: "right" }}><Num town={town} id="permit:sum:2020-2024">{int(permitSum)}</Num></td></tr>
+              <tr><td>Net homes added, Apr 2020 to Dec 2024 (Census address counts, used for the score)</td><td style={{ textAlign: "right" }}>{sb ? <Num town={town} id="score:added">{int((sb.homes2024 ?? 0) - (sb.homes2020 ?? 0))}</Num> : "n/a"}</td></tr>
+              <tr><td>Homes with a 2020–2024 year built (assessor parcel records)</td><td style={{ textAlign: "right" }}><Num town={town} id="built:sum:2020-2024">{int(parcelSum)}</Num></td></tr>
+            </tbody>
+          </table>
+          <div className="cb sm mut">These measure different things and are not expected to match: permits are authorizations, the Census counts addresses (net of demolitions), and parcel records are entered by the assessor and lag, especially for apartment buildings.</div>
+        </div>
+      </div>
+    );
+  } else if (t.pipeline && info.id === "built") {
+    const built = getBuilt(town);
+    const yrs = Array.from({ length: 12 }, (_, k) => String(2015 + k));
+    const norm = (x: string) => x.toLowerCase().replace(/\broad\b/g, "rd").replace(/\bavenue\b/g, "ave").replace(/\bstreet\b/g, "st").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+    const big = built?.apartments[0];
+    const h2025 = built?.byYear["2025"]?.homes ?? 0;
+    body = built ? (
+      <>
+        <div className="row r11">
+          <div className="card">
+            <div className="ch">Homes built each year, from parcel records <span className="r">{t.name}</span></div>
+            <div className="cb">
+              <YearBars town={town} rows={yrs.map((y) => ({ label: y, n: built.byYear[y]?.homes ?? 0, id: `built:year:${y}` }))} />
+              <p className="sm mut">Assessor’s “actual year built”. A lagging proxy: new apartment buildings can appear a year or more late.</p>
+            </div>
+          </div>
+          <div className="card">
+            <div className="ch">Large apartment buildings built since 2020, and the approvals they match</div>
+            <table>
+              <thead><tr><th>Parcel</th><th>Units</th><th>Built</th><th>Approvals at the same address (address match, unverified)</th></tr></thead>
+              <tbody>
+                {built.apartments.map((a) => {
+                  const matches = projects.filter((p) => norm(`${p.name} ${p.address ?? ""}`).includes(norm(a.location)));
+                  return (
+                    <tr key={a.pid}>
+                      <td>{a.location}</td>
+                      <td><Num town={town} id={`built:parcel:${a.pid}`}>{a.units}</Num></td>
+                      <td>{a.ayb}</td>
+                      <td className="sm">{matches.length ? matches.map((m) => <div key={m.key}><Link href={`/town/${town}/projects/${projectSlug(m.key)}`}>{m.name.slice(0, 50)}</Link> · {m.outcome} {m.decisionDate ?? ""}</div>) : <span className="mut">none found</span>}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        {big && (
+          <div className="qbox" style={{ marginTop: 16 }}>
+            <b>A lead worth checking:</b> parcel records show <Num town={town} id="built:year:2025">{int(h2025)}</Num> homes built in 2025, and <Num town={town} id={`built:parcel:${big.pid}`}>{big.units}</Num> of them are one apartment parcel at {big.location}. The Census-based score uses housing counts only through Dec 2024, so completions in 2025 fall outside that window. This is a lead, not a conclusion: the year built is assessor-entered, and the window HUD will use is not specified in the sources we have.
+          </div>
+        )}
+      </>
+    ) : null;
   }
 
   return (

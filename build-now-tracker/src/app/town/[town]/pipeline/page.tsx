@@ -78,7 +78,7 @@ export default async function Pipeline({ params }: { params: Promise<{ town: str
       </div>
       <p className="sm mut">
         Not counted above: <Num town={town} id="set:cohort=adu">{adu}</Num> accessory-unit (in-law / ADU) requests (approved at commission meetings without a hearing), <Num town={town} id="set:cohort=final">{finals}</Num> final-plan records (second approvals for buildings the commission had already approved) and{" "}
-        <Num town={town} id="set:cohort=policy">{getPolicy(town).length}</Num> zoning text amendments (see the Rules phase). Stages after the decision (appeal, permit, built) have no data yet.
+        <Num town={town} id="set:cohort=policy">{getPolicy(town).length}</Num> zoning text amendments (see the Rules phase). After the decision: Appeal has no data; Permit and Built show town-wide totals (state permits, parcel records), not individual applications.
       </p>
     </>
   );

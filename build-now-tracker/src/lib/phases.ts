@@ -91,26 +91,26 @@ export const PHASES: PhaseInfo[] = [
     missing: "Court records are not collected yet.",
   },
   {
-    id: "permit", name: "Permit", status: "planned",
+    id: "permit", name: "Permit", status: "partial",
     question: "Did approved projects actually pull building permits?",
     intro: "An approved project still needs building permits. This is where approvals either become real construction or quietly stop.",
-    measures: ["Not measured yet", "Planned: Shelton's online permit portal and state permit counts", "Planned: approved homes versus permits issued"],
+    measures: ["Homes authorized by building permits in Shelton each year (state data)", "Permits, Census address growth and parcel records side by side for 2020 to 2024", "Not yet: permits tied to individual approved projects (the town permit portal could not be reached)"],
     sources: [
-      { name: "Shelton permit portal (OpenGov)", access: 3, note: "BRES-numbered permits appear in minutes for ADUs" },
-      { name: "State and Census permit counts", access: 5, note: "data.ct.gov; town totals only" },
+      { name: "Shelton permit portal (OpenGov)", access: 2, note: "Not collected: the portal address redirected away and could not be reached" },
+      { name: "State and Census permit counts", access: 5, note: "Collected: data.ct.gov, town totals by year" },
     ],
-    missing: "Permit records are not collected yet, so we cannot say how many approvals became permits.",
+    missing: "Permits are shown as town-wide yearly totals. They are not linked to individual approved projects, so we still cannot say how many specific approvals became permits.",
   },
   {
-    id: "built", name: "Built", status: "planned",
+    id: "built", name: "Built", status: "partial",
     question: "Did the homes get built?",
     intro: "The last step: homes completed and occupied. This is the outcome the Build Now Act actually scores, which is why the earlier phases matter only if they lead here.",
-    measures: ["Not measured yet", "Planned: year-over-year change in the statewide parcel layer", "Planned: net new homes (built minus demolished) checked against the growth numbers on the town overview"],
+    measures: ["Homes built each year according to assessor parcel records", "Large apartment buildings built since 2020, matched by address to approvals in the minutes", "Not yet: certificates of occupancy, demolitions and aerial imagery"],
     sources: [
-      { name: "Statewide parcel and assessor layers", access: 5, note: "Compare years to detect new homes" },
+      { name: "Statewide parcel and assessor layers", access: 5, note: "Collected for 2022, 2024, 2025 and 2026 (Shelton, housing columns only)" },
       { name: "Aerial imagery / footprints", access: 4, note: "Public" },
     ],
-    missing: "Completion data is not collected yet.",
+    missing: "Parcel year-built is a lagging proxy; certificates of occupancy, demolitions and imagery are not collected.",
   },
 ];
 

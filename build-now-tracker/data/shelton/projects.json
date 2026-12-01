@@ -16,7 +16,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00062"
+   "E-00001"
   ],
   "reasons": [],
   "flags": []
@@ -29,7 +29,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 29,
-  "unitsEvidence": "EV-00160",
+  "unitsEvidence": "EV-00003",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2020-01-14",
@@ -38,8 +38,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00063",
-   "E-00064"
+   "E-00002",
+   "E-00003"
   ],
   "reasons": [],
   "flags": []
@@ -61,8 +61,8 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00014",
-   "E-00015"
+   "E-00004",
+   "E-00005"
   ],
   "reasons": [],
   "flags": [
@@ -77,7 +77,7 @@
   "address": "502 Howe Ave",
   "type": "Multifamily (5+)",
   "units": 56,
-  "unitsEvidence": "EV-00221",
+  "unitsEvidence": "EV-00012",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2020-03-10",
@@ -86,8 +86,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00088",
-   "E-00089"
+   "E-00006",
+   "E-00007"
   ],
   "reasons": [],
   "flags": [
@@ -102,7 +102,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 30,
-  "unitsEvidence": "EV-00040",
+  "unitsEvidence": "EV-00018",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2020-04-23",
@@ -111,64 +111,64 @@
   "hearingSessions": 3,
   "continuances": 1,
   "events": [
-   "E-00016",
-   "E-00017",
-   "E-00018",
-   "E-00019",
-   "E-00020",
-   "E-00021",
-   "E-00022"
+   "E-00008",
+   "E-00009",
+   "E-00010",
+   "E-00011",
+   "E-00012",
+   "E-00013",
+   "E-00014"
   ],
   "reasons": [
    {
     "code": "Traffic / road safety",
     "who": "public",
-    "evidence": "EV-00060"
+    "evidence": "EV-00038"
    },
    {
     "code": "Traffic / road safety",
     "who": "public",
-    "evidence": "EV-00061"
+    "evidence": "EV-00039"
    },
    {
     "code": "Traffic / road safety",
     "who": "public",
-    "evidence": "EV-00062"
+    "evidence": "EV-00040"
    },
    {
     "code": "Neighborhood character",
     "who": "public",
-    "evidence": "EV-00063"
+    "evidence": "EV-00041"
    },
    {
     "code": "Neighborhood character",
     "who": "public",
-    "evidence": "EV-00064"
+    "evidence": "EV-00042"
    },
    {
     "code": "Parking",
     "who": "public",
-    "evidence": "EV-00065"
+    "evidence": "EV-00043"
    },
    {
     "code": "Traffic / road safety",
     "who": "public",
-    "evidence": "EV-00065"
+    "evidence": "EV-00043"
    },
    {
     "code": "Neighborhood character",
     "who": "public",
-    "evidence": "EV-00066"
+    "evidence": "EV-00044"
    },
    {
     "code": "Traffic / road safety",
     "who": "public",
-    "evidence": "EV-00067"
+    "evidence": "EV-00045"
    },
    {
     "code": "Neighborhood character",
     "who": "commission",
-    "evidence": "EV-00068"
+    "evidence": "EV-00046"
    }
   ],
   "flags": [
@@ -183,7 +183,7 @@
   "address": "1 Parrot Drive",
   "type": "Multifamily (5+)",
   "units": 206,
-  "unitsEvidence": "EV-00080",
+  "unitsEvidence": "EV-00047",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2020-04-23",
@@ -192,37 +192,37 @@
   "hearingSessions": 3,
   "continuances": 1,
   "events": [
-   "E-00028",
-   "E-00029",
-   "E-00030",
-   "E-00031",
-   "E-00032"
+   "E-00015",
+   "E-00016",
+   "E-00017",
+   "E-00018",
+   "E-00019"
   ],
   "reasons": [
    {
     "code": "Parking",
     "who": "commission",
-    "evidence": "EV-00090"
+    "evidence": "EV-00059"
    },
    {
     "code": "Traffic / road safety",
     "who": "commission",
-    "evidence": "EV-00090"
+    "evidence": "EV-00059"
    },
    {
     "code": "Traffic / road safety",
     "who": "commission",
-    "evidence": "EV-00091"
+    "evidence": "EV-00060"
    },
    {
     "code": "Traffic / road safety",
     "who": "commission",
-    "evidence": "EV-00092"
+    "evidence": "EV-00061"
    },
    {
     "code": "Neighborhood character",
     "who": "commission",
-    "evidence": "EV-00092"
+    "evidence": "EV-00061"
    }
   ],
   "flags": [
@@ -237,7 +237,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 56,
-  "unitsEvidence": "EV-00001",
+  "unitsEvidence": "EV-00062",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2020-06-10",
@@ -246,45 +246,45 @@
   "hearingSessions": 4,
   "continuances": 2,
   "events": [
-   "E-00001",
-   "E-00002",
-   "E-00003",
-   "E-00004",
-   "E-00005",
-   "E-00006",
-   "E-00007",
-   "E-00008",
-   "E-00009",
-   "E-00010",
-   "E-00011",
-   "E-00012",
-   "E-00013"
+   "E-00020",
+   "E-00021",
+   "E-00022",
+   "E-00023",
+   "E-00024",
+   "E-00025",
+   "E-00026",
+   "E-00027",
+   "E-00028",
+   "E-00029",
+   "E-00030",
+   "E-00031",
+   "E-00032"
   ],
   "reasons": [
    {
     "code": "Traffic / road safety",
     "who": "commission",
-    "evidence": "EV-00031"
+    "evidence": "EV-00090"
    },
    {
     "code": "Traffic / road safety",
     "who": "public",
-    "evidence": "EV-00032"
+    "evidence": "EV-00091"
    },
    {
     "code": "Traffic / road safety",
     "who": "commission",
-    "evidence": "EV-00033"
+    "evidence": "EV-00092"
    },
    {
     "code": "Density / scale",
     "who": "commission",
-    "evidence": "EV-00033"
+    "evidence": "EV-00092"
    },
    {
     "code": "Wetlands / environment",
     "who": "public",
-    "evidence": "EV-00034"
+    "evidence": "EV-00093"
    }
   ],
   "flags": []
@@ -306,26 +306,26 @@
   "hearingSessions": 3,
   "continuances": 1,
   "events": [
-   "E-00023",
-   "E-00024",
-   "E-00025",
-   "E-00026"
+   "E-00033",
+   "E-00034",
+   "E-00035",
+   "E-00036"
   ],
   "reasons": [
    {
     "code": "Wetlands / environment",
     "who": "public",
-    "evidence": "EV-00075"
+    "evidence": "EV-00100"
    },
    {
     "code": "Sewer / water capacity",
     "who": "public",
-    "evidence": "EV-00076"
+    "evidence": "EV-00101"
    },
    {
     "code": "Wetlands / environment",
     "who": "public",
-    "evidence": "EV-00077"
+    "evidence": "EV-00102"
    }
   ],
   "flags": [
@@ -350,7 +350,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00090"
+   "E-00037"
   ],
   "reasons": [],
   "flags": []
@@ -372,7 +372,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00027"
+   "E-00042"
   ],
   "reasons": [],
   "flags": [
@@ -388,7 +388,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 15,
-  "unitsEvidence": "EV-00247",
+  "unitsEvidence": "EV-00117",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2020-09-23",
@@ -397,7 +397,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00100"
+   "E-00043"
   ],
   "reasons": [],
   "flags": []
@@ -410,7 +410,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 16,
-  "unitsEvidence": "EV-00251",
+  "unitsEvidence": "EV-00121",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2020-09-23",
@@ -419,7 +419,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00101"
+   "E-00044"
   ],
   "reasons": [],
   "flags": []
@@ -432,7 +432,7 @@
   "address": "113-123 Canal Street",
   "type": "Multifamily (5+)",
   "units": 80,
-  "unitsEvidence": "EV-00110",
+  "unitsEvidence": "EV-00123",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2020-10-28",
@@ -441,11 +441,6 @@
   "hearingSessions": 8,
   "continuances": 3,
   "events": [
-   "E-00040",
-   "E-00041",
-   "E-00042",
-   "E-00043",
-   "E-00044",
    "E-00045",
    "E-00046",
    "E-00047",
@@ -461,28 +456,33 @@
    "E-00057",
    "E-00058",
    "E-00059",
-   "E-00060"
+   "E-00060",
+   "E-00061",
+   "E-00062",
+   "E-00063",
+   "E-00064",
+   "E-00065"
   ],
   "reasons": [
    {
     "code": "Density / scale",
     "who": "commission",
-    "evidence": "EV-00153"
+    "evidence": "EV-00166"
    },
    {
     "code": "Parking",
     "who": "public",
-    "evidence": "EV-00154"
+    "evidence": "EV-00167"
    },
    {
     "code": "Density / scale",
     "who": "public",
-    "evidence": "EV-00154"
+    "evidence": "EV-00167"
    },
    {
     "code": "Wetlands / environment",
     "who": "public",
-    "evidence": "EV-00154"
+    "evidence": "EV-00167"
    }
   ],
   "flags": []
@@ -504,7 +504,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00085"
+   "E-00066"
   ],
   "reasons": [],
   "flags": [
@@ -519,7 +519,7 @@
   "address": "85-97 River Road",
   "type": "Multifamily (5+)",
   "units": 36,
-  "unitsEvidence": "EV-00212",
+  "unitsEvidence": "EV-00171",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2020-11-24",
@@ -528,24 +528,24 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00086",
-   "E-00087"
+   "E-00067",
+   "E-00068"
   ],
   "reasons": [
    {
     "code": "Density / scale",
     "who": "commission",
-    "evidence": "EV-00218"
+    "evidence": "EV-00177"
    },
    {
     "code": "Density / scale",
     "who": "commission",
-    "evidence": "EV-00219"
+    "evidence": "EV-00178"
    },
    {
     "code": "Density / scale",
     "who": "commission",
-    "evidence": "EV-00220"
+    "evidence": "EV-00179"
    }
   ],
   "flags": [
@@ -560,7 +560,7 @@
   "address": "1039 Howe Avenue",
   "type": "Multifamily (5+)",
   "units": 28,
-  "unitsEvidence": "EV-00103",
+  "unitsEvidence": "EV-00180",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2020-12-08",
@@ -569,9 +569,9 @@
   "hearingSessions": 1,
   "continuances": 1,
   "events": [
-   "E-00037",
-   "E-00038",
-   "E-00039"
+   "E-00069",
+   "E-00070",
+   "E-00071"
   ],
   "reasons": [],
   "flags": [
@@ -595,7 +595,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00061"
+   "E-00072"
   ],
   "reasons": [],
   "flags": []
@@ -617,8 +617,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00091",
-   "E-00092"
+   "E-00073",
+   "E-00074"
   ],
   "reasons": [],
   "flags": [
@@ -633,7 +633,7 @@
   "address": "760 - 762 River Rd",
   "type": "Lot split / subdivision",
   "units": 2,
-  "unitsEvidence": "EV-00253",
+  "unitsEvidence": "EV-00193",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2021-02-09",
@@ -642,9 +642,9 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00102",
-   "E-00103",
-   "E-00104"
+   "E-00075",
+   "E-00076",
+   "E-00077"
   ],
   "reasons": [],
   "flags": []
@@ -666,7 +666,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00105"
+   "E-00078"
   ],
   "reasons": [],
   "flags": [
@@ -690,7 +690,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00106"
+   "E-00079"
   ],
   "reasons": [],
   "flags": []
@@ -712,11 +712,11 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00107",
-   "E-00108",
-   "E-00109",
-   "E-00110",
-   "E-00111"
+   "E-00080",
+   "E-00081",
+   "E-00082",
+   "E-00083",
+   "E-00084"
   ],
   "reasons": [],
   "flags": []
@@ -729,7 +729,7 @@
   "address": "1039 Howe",
   "type": "Multifamily (5+)",
   "units": 28,
-  "unitsEvidence": "EV-00278",
+  "unitsEvidence": "EV-00218",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2021-06-08",
@@ -738,8 +738,8 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00115",
-   "E-00116"
+   "E-00088",
+   "E-00089"
   ],
   "reasons": [],
   "flags": [
@@ -754,7 +754,7 @@
   "address": "85 River Road",
   "type": "Multifamily (5+)",
   "units": 36,
-  "unitsEvidence": "EV-00232",
+  "unitsEvidence": "EV-00222",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2021-07-13",
@@ -763,19 +763,19 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
+   "E-00090",
+   "E-00091",
+   "E-00092",
    "E-00093",
    "E-00094",
    "E-00095",
-   "E-00096",
-   "E-00097",
-   "E-00098",
-   "E-00099"
+   "E-00096"
   ],
   "reasons": [
    {
     "code": "Emergency services / schools",
     "who": "commission",
-    "evidence": "EV-00246"
+    "evidence": "EV-00236"
    }
   ],
   "flags": [
@@ -790,7 +790,7 @@
   "address": "204 Long Hill Avenue",
   "type": "2–4 units",
   "units": 2,
-  "unitsEvidence": "EV-00282",
+  "unitsEvidence": "EV-00237",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2021-08-10",
@@ -799,13 +799,13 @@
   "hearingSessions": 3,
   "continuances": 0,
   "events": [
-   "E-00117",
-   "E-00118",
-   "E-00119",
-   "E-00120",
-   "E-00121",
-   "E-00122",
-   "E-00123"
+   "E-00097",
+   "E-00098",
+   "E-00099",
+   "E-00100",
+   "E-00101",
+   "E-00102",
+   "E-00103"
   ],
   "reasons": [],
   "flags": []
@@ -818,7 +818,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 16,
-  "unitsEvidence": "EV-00294",
+  "unitsEvidence": "EV-00249",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2021-09-14",
@@ -827,17 +827,17 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00124",
-   "E-00125",
-   "E-00126",
-   "E-00127",
-   "E-00128"
+   "E-00104",
+   "E-00105",
+   "E-00106",
+   "E-00107",
+   "E-00108"
   ],
   "reasons": [
    {
     "code": "Emergency services / schools",
     "who": "staff",
-    "evidence": "EV-00304"
+    "evidence": "EV-00259"
    }
   ],
   "flags": []
@@ -859,11 +859,11 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00129",
-   "E-00130",
-   "E-00131",
-   "E-00132",
-   "E-00133"
+   "E-00109",
+   "E-00110",
+   "E-00111",
+   "E-00112",
+   "E-00113"
   ],
   "reasons": [],
   "flags": [
@@ -879,7 +879,7 @@
   "address": "7 Ivy Brook Road",
   "type": "Multifamily (5+)",
   "units": 63,
-  "unitsEvidence": "EV-00164",
+  "unitsEvidence": "EV-00269",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2021-11-09",
@@ -888,60 +888,60 @@
   "hearingSessions": 4,
   "continuances": 1,
   "events": [
-   "E-00065",
-   "E-00066",
-   "E-00067",
-   "E-00068",
-   "E-00069",
-   "E-00070",
-   "E-00071",
-   "E-00072"
+   "E-00114",
+   "E-00115",
+   "E-00116",
+   "E-00117",
+   "E-00118",
+   "E-00119",
+   "E-00120",
+   "E-00121"
   ],
   "reasons": [
    {
     "code": "Traffic / road safety",
     "who": "public",
-    "evidence": "EV-00178"
+    "evidence": "EV-00283"
    },
    {
     "code": "Parking",
     "who": "staff",
-    "evidence": "EV-00179"
+    "evidence": "EV-00284"
    },
    {
     "code": "Traffic / road safety",
     "who": "staff",
-    "evidence": "EV-00179"
+    "evidence": "EV-00284"
    },
    {
     "code": "Parking",
     "who": "staff",
-    "evidence": "EV-00180"
+    "evidence": "EV-00285"
    },
    {
     "code": "Traffic / road safety",
     "who": "staff",
-    "evidence": "EV-00180"
+    "evidence": "EV-00285"
    },
    {
     "code": "Drainage / stormwater",
     "who": "staff",
-    "evidence": "EV-00180"
+    "evidence": "EV-00285"
    },
    {
     "code": "Sewer / water capacity",
     "who": "staff",
-    "evidence": "EV-00180"
+    "evidence": "EV-00285"
    },
    {
     "code": "Sewer / water capacity",
     "who": "staff",
-    "evidence": "EV-00181"
+    "evidence": "EV-00286"
    },
    {
     "code": "Emergency services / schools",
     "who": "staff",
-    "evidence": "EV-00181"
+    "evidence": "EV-00286"
    }
   ],
   "flags": [
@@ -956,7 +956,7 @@
   "address": "113 Canal Street",
   "type": "Multifamily (5+)",
   "units": 30,
-  "unitsEvidence": "EV-00182",
+  "unitsEvidence": "EV-00287",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2022-01-11",
@@ -965,54 +965,54 @@
   "hearingSessions": 5,
   "continuances": 1,
   "events": [
-   "E-00073",
-   "E-00074",
-   "E-00075",
-   "E-00076",
-   "E-00077",
-   "E-00078",
-   "E-00079",
-   "E-00080",
-   "E-00081",
-   "E-00082",
-   "E-00083",
-   "E-00084"
+   "E-00122",
+   "E-00123",
+   "E-00124",
+   "E-00125",
+   "E-00126",
+   "E-00127",
+   "E-00128",
+   "E-00129",
+   "E-00130",
+   "E-00131",
+   "E-00132",
+   "E-00133"
   ],
   "reasons": [
    {
     "code": "Parking",
     "who": "staff",
-    "evidence": "EV-00202"
+    "evidence": "EV-00307"
    },
    {
     "code": "Parking",
     "who": "commission",
-    "evidence": "EV-00203"
+    "evidence": "EV-00308"
    },
    {
     "code": "Parking",
     "who": "commission",
-    "evidence": "EV-00204"
+    "evidence": "EV-00309"
    },
    {
     "code": "Parking",
     "who": "commission",
-    "evidence": "EV-00205"
+    "evidence": "EV-00310"
    },
    {
     "code": "Parking",
     "who": "public",
-    "evidence": "EV-00206"
+    "evidence": "EV-00311"
    },
    {
     "code": "Parking",
     "who": "commission",
-    "evidence": "EV-00207"
+    "evidence": "EV-00312"
    },
    {
     "code": "Parking",
     "who": "public",
-    "evidence": "EV-00208"
+    "evidence": "EV-00313"
    }
   ],
   "flags": [
@@ -1513,7 +1513,7 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00440"
+   "E-00437"
   ],
   "reasons": [],
   "flags": [
@@ -1960,7 +1960,7 @@
   "address": "113 Canal Street",
   "type": "Multifamily (5+)",
   "units": 30,
-  "unitsEvidence": "EV-00717",
+  "unitsEvidence": "EV-00664",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2024-02-14",
@@ -1969,10 +1969,10 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00316",
-   "E-00317",
-   "E-00318",
-   "E-00319"
+   "E-00297",
+   "E-00298",
+   "E-00299",
+   "E-00300"
   ],
   "reasons": [],
   "flags": [
@@ -1996,8 +1996,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00320",
-   "E-00321"
+   "E-00301",
+   "E-00302"
   ],
   "reasons": [],
   "flags": [
@@ -2012,7 +2012,7 @@
   "address": "745-801 Bridgeport Avenue",
   "type": "Multifamily (5+)",
   "units": 170,
-  "unitsEvidence": "EV-00727",
+  "unitsEvidence": "EV-00674",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2024-02-14",
@@ -2021,11 +2021,11 @@
   "hearingSessions": 3,
   "continuances": 1,
   "events": [
-   "E-00322",
-   "E-00323",
-   "E-00324",
-   "E-00325",
-   "E-00326"
+   "E-00303",
+   "E-00304",
+   "E-00305",
+   "E-00306",
+   "E-00307"
   ],
   "reasons": [],
   "flags": [
@@ -2051,7 +2051,7 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00327"
+   "E-00308"
   ],
   "reasons": [],
   "flags": []
@@ -2064,7 +2064,7 @@
   "address": "6 390 Shelton Avenue",
   "type": "Multifamily (5+)",
   "units": 16,
-  "unitsEvidence": "EV-00688",
+  "unitsEvidence": "EV-00685",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2024-04-10",
@@ -2073,30 +2073,30 @@
   "hearingSessions": 3,
   "continuances": 1,
   "events": [
-   "E-00305",
-   "E-00306",
-   "E-00307",
-   "E-00308",
    "E-00309",
    "E-00310",
    "E-00311",
-   "E-00312"
+   "E-00312",
+   "E-00313",
+   "E-00314",
+   "E-00315",
+   "E-00316"
   ],
   "reasons": [
    {
     "code": "Density / scale",
     "who": "commission",
-    "evidence": "EV-00707"
+    "evidence": "EV-00704"
    },
    {
     "code": "Density / scale",
     "who": "commission",
-    "evidence": "EV-00708"
+    "evidence": "EV-00705"
    },
    {
     "code": "Wetlands / environment",
     "who": "commission",
-    "evidence": "EV-00709"
+    "evidence": "EV-00706"
    }
   ],
   "flags": []
@@ -2118,7 +2118,7 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00439"
+   "E-00438"
   ],
   "reasons": [],
   "flags": [
@@ -2133,7 +2133,7 @@
   "address": "301 Old Bridgeport Avenue",
   "type": "Multifamily (5+)",
   "units": 39,
-  "unitsEvidence": "EV-00738",
+  "unitsEvidence": "EV-00707",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2024-06-12",
@@ -2142,8 +2142,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00328",
-   "E-00329"
+   "E-00317",
+   "E-00318"
   ],
   "reasons": [],
   "flags": [
@@ -2158,7 +2158,7 @@
   "address": "740 River Road",
   "type": "Multifamily (5+)",
   "units": 40,
-  "unitsEvidence": "EV-00743",
+  "unitsEvidence": "EV-00712",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2024-06-12",
@@ -2167,15 +2167,15 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00330",
-   "E-00331",
-   "E-00332",
-   "E-00333",
-   "E-00334",
-   "E-00335",
-   "E-00336",
-   "E-00337",
-   "E-00338"
+   "E-00319",
+   "E-00320",
+   "E-00321",
+   "E-00322",
+   "E-00323",
+   "E-00324",
+   "E-00325",
+   "E-00326",
+   "E-00327"
   ],
   "reasons": [],
   "flags": []
@@ -2188,7 +2188,7 @@
   "address": "303 Old Bridgeport Avenue",
   "type": "Multifamily (5+)",
   "units": 58,
-  "unitsEvidence": "EV-00759",
+  "unitsEvidence": "EV-00728",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2024-07-10",
@@ -2197,8 +2197,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00339",
-   "E-00340"
+   "E-00328",
+   "E-00329"
   ],
   "reasons": [],
   "flags": [
@@ -2213,7 +2213,7 @@
   "address": "85 River Road",
   "type": "Multifamily (5+)",
   "units": 40,
-  "unitsEvidence": "EV-00789",
+  "unitsEvidence": "EV-00759",
   "affordableNote": null,
   "outcome": "Withdrawn",
   "firstDate": "2024-09-25",
@@ -2222,9 +2222,9 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00353",
-   "E-00354",
-   "E-00355"
+   "E-00342",
+   "E-00343",
+   "E-00344"
   ],
   "reasons": [],
   "flags": []
@@ -2246,8 +2246,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00356",
-   "E-00357"
+   "E-00345",
+   "E-00346"
   ],
   "reasons": [],
   "flags": [
@@ -2262,7 +2262,7 @@
   "address": "275 Coram Road",
   "type": "Multifamily (5+)",
   "units": 100,
-  "unitsEvidence": "EV-00799",
+  "unitsEvidence": "EV-00769",
   "affordableNote": null,
   "outcome": "Withdrawn",
   "firstDate": "2024-10-09",
@@ -2271,12 +2271,12 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00358",
-   "E-00359",
-   "E-00360",
-   "E-00361",
-   "E-00362",
-   "E-00363"
+   "E-00347",
+   "E-00348",
+   "E-00349",
+   "E-00350",
+   "E-00351",
+   "E-00352"
   ],
   "reasons": [],
   "flags": [
@@ -2291,7 +2291,7 @@
   "address": "281 Canal Street",
   "type": "Multifamily (5+)",
   "units": 129,
-  "unitsEvidence": "EV-00811",
+  "unitsEvidence": "EV-00783",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2024-10-09",
@@ -2300,8 +2300,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00364",
-   "E-00365"
+   "E-00353",
+   "E-00354"
   ],
   "reasons": [],
   "flags": [
@@ -2316,7 +2316,7 @@
   "address": "390 Shelton Avenue",
   "type": "Multifamily (5+)",
   "units": 56,
-  "unitsEvidence": "EV-00816",
+  "unitsEvidence": "EV-00788",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2024-11-13",
@@ -2325,8 +2325,8 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00366",
-   "E-00367"
+   "E-00355",
+   "E-00356"
   ],
   "reasons": [],
   "flags": [
@@ -2350,7 +2350,7 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00441"
+   "E-00439"
   ],
   "reasons": [],
   "flags": [
@@ -2374,45 +2374,12 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00368",
-   "E-00369"
+   "E-00365",
+   "E-00366"
   ],
   "reasons": [],
   "flags": [
    "no unit count found in minutes"
-  ]
- },
- {
-  "key": "pzc:24-35",
-  "board": "Planning & Zoning Commission",
-  "appNumber": "24-35",
-  "name": "10 Long Hill Avenue",
-  "address": "10 Long Hill Avenue",
-  "type": "Multifamily (5+)",
-  "units": 17,
-  "unitsEvidence": "EV-00710",
-  "affordableNote": null,
-  "outcome": "Unknown",
-  "firstDate": "2024-12-11",
-  "decisionDate": null,
-  "daysToDecision": null,
-  "hearingSessions": 1,
-  "continuances": 0,
-  "events": [
-   "E-00313",
-   "E-00314",
-   "E-00315"
-  ],
-  "reasons": [
-   {
-    "code": "Wetlands / environment",
-    "who": "commission",
-    "evidence": "EV-00716"
-   }
-  ],
-  "flags": [
-   "no decision found in the minutes collected",
-   "final plans for an earlier approval, not a new project"
   ]
  },
  {
@@ -2423,7 +2390,7 @@
   "address": "390 Shelton Avenue",
   "type": "Multifamily (5+)",
   "units": 56,
-  "unitsEvidence": "EV-00825",
+  "unitsEvidence": "EV-00819",
   "affordableNote": null,
   "outcome": "Denied",
   "firstDate": "2024-12-11",
@@ -2432,32 +2399,65 @@
   "hearingSessions": 3,
   "continuances": 0,
   "events": [
+   "E-00367",
+   "E-00368",
+   "E-00369",
    "E-00370",
    "E-00371",
    "E-00372",
-   "E-00373",
+   "E-00373"
+  ],
+  "reasons": [
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00833"
+   },
+   {
+    "code": "Emergency services / schools",
+    "who": "commission",
+    "evidence": "EV-00833"
+   },
+   {
+    "code": "Traffic / road safety",
+    "who": "commission",
+    "evidence": "EV-00834"
+   }
+  ],
+  "flags": []
+ },
+ {
+  "key": "pzc:24-35",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-35",
+  "name": "10 Long Hill Avenue",
+  "address": "10 Long Hill Avenue",
+  "type": "Multifamily (5+)",
+  "units": 17,
+  "unitsEvidence": "EV-00835",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-12-11",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
    "E-00374",
    "E-00375",
    "E-00376"
   ],
   "reasons": [
    {
-    "code": "Traffic / road safety",
-    "who": "commission",
-    "evidence": "EV-00839"
-   },
-   {
-    "code": "Emergency services / schools",
-    "who": "commission",
-    "evidence": "EV-00839"
-   },
-   {
-    "code": "Traffic / road safety",
+    "code": "Wetlands / environment",
     "who": "commission",
     "evidence": "EV-00840"
    }
   ],
-  "flags": []
+  "flags": [
+   "no decision found in the minutes collected",
+   "final plans for an earlier approval, not a new project"
+  ]
  },
  {
   "key": "pzc:czc:2025-01-08:mark cody 33 hilltop drive for an adu",
@@ -2968,7 +2968,7 @@
   "address": "0 Waverly Road",
   "type": "Lot split / subdivision",
   "units": 2,
-  "unitsEvidence": "EV-00989",
+  "unitsEvidence": "EV-00992",
   "affordableNote": null,
   "outcome": "Approved",
   "firstDate": "2026-06-16",
@@ -2977,20 +2977,20 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00437",
-   "E-00438"
+   "E-00440",
+   "E-00441"
   ],
   "reasons": [
    {
     "code": "Other board finding",
     "who": "commission",
-    "evidence": "EV-00993",
+    "evidence": "EV-00996",
     "stance": "support"
    },
    {
     "code": "Consistent with the neighborhood",
     "who": "commission",
-    "evidence": "EV-00994",
+    "evidence": "EV-00997",
     "stance": "support"
    }
   ],

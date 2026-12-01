@@ -26,7 +26,9 @@ const LAST = Number(process.argv[3] ?? 2026);
 const BOARDS = [
   { key: "pzc", board: "Planning & Zoning Commission" as const, page: "/p/planning-and-zoning-commission" },
   { key: "zba", board: "Zoning Board of Appeals" as const, page: "/p/zoning-board-of-appeals" },
+  { key: "iwc", board: "Inland Wetlands" as const, page: "/p/inland-wetlands-commission-meetings-agendas" },
 ];
+const ONLY = process.argv[4]; // optional: collect a single board key, e.g. "iwc"
 
 const RAW = "work/shelton/raw";
 const TEXT = "work/shelton/text";
@@ -129,6 +131,7 @@ async function main() {
   let added = 0;
 
   for (const b of BOARDS) {
+    if (ONLY && b.key !== ONLY) continue;
     const page = await (await fetchRetry(BASE + b.page)).text();
     const mainId = page.match(/id="mainDid"[^>]*value="([0-9a-f-]{36})"/)?.[1];
     if (!mainId) throw new Error(`No archive root found for ${b.board}`);
