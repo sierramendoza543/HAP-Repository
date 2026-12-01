@@ -8,6 +8,12 @@
       "port": 8787
     },
     {
+      "name": "build-now-preview",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8790", "--directory", "plans/preview"],
+      "port": 8790
+    },
+    {
       "name": "ct4-zoning-site",
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev", "--prefix", "ct4-zoning-site", "--", "-p", "3311"],

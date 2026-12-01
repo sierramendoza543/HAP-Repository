@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Now Tracker — layout preview</title>
+<style>
+  :root{--ink:#1d2330;--muted:#667085;--line:#e4e7ec;--bg:#f6f7f9;--card:#fff;--blue:#2f5bea;--green:#1f8a5b;--red:#c2412d;--amber:#b7791f;}
+  *{box-sizing:border-box} body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+  .banner{background:#fff4d6;color:#6b4e00;text-align:center;padding:6px;font-size:12px;border-bottom:1px solid #f0dfa6}
+  header{background:var(--card);border-bottom:1px solid var(--line);padding:14px 28px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+  header h1{font-size:18px;margin:0} header .sub{color:var(--muted);font-size:12px}
+  .tabs{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+  .tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}
+  .tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  main{max-width:1180px;margin:0 auto;padding:22px 28px 60px}
+  h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:28px 0 10px}
+  .grid{display:grid;gap:14px} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:1fr 1fr}
+  @media(max-width:860px){.g4{grid-template-columns:1fr 1fr}.g2{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .k{color:var(--muted);font-size:12px} .v{font-size:26px;font-weight:650;margin-top:4px}
+  .ev{cursor:pointer;border-bottom:1px dashed #98a2b3} .ev:hover{color:var(--blue)}
+  .badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600}
+  .carrot{background:#e3f4ec;color:var(--green)} .stick{background:#fbe8e4;color:var(--red)}
+  .gauge{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#f3c9c0,#eee 50%,#c3e6d4);margin:18px 0 6px}
+  .gauge .cut{position:absolute;left:44%;top:-6px;bottom:-6px;width:2px;background:var(--ink)}
+  .gauge .dot{position:absolute;left:36%;top:-4px;width:22px;height:22px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+  .scale{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}
+  .bar{display:flex;align-items:center;gap:10px;margin:7px 0} .bar .lbl{width:150px;font-size:13px}
+  .bar .track{flex:1;background:#eef0f3;border-radius:5px;height:20px;position:relative}
+  .bar .fill{height:100%;border-radius:5px;background:var(--blue)} .bar .num{width:60px;text-align:right;color:var(--muted);font-size:12px}
+  .clock{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--red)}
+  .legend{font-size:11px;color:var(--muted);margin-top:6px}
+  table{width:100%;border-collapse:collapse} th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);font-size:13px}
+  th{color:var(--muted);font-weight:500;font-size:12px}
+  .chip{padding:2px 8px;border-radius:6px;font-size:11px;font-weight:600}
+  .ok{background:#e3f4ec;color:var(--green)} .no{background:#fbe8e4;color:var(--red)} .wd{background:#fdf0dc;color:var(--amber)} .open{background:#e8eefc;color:var(--blue)}
+  .src{color:var(--blue);cursor:pointer;font-size:12px}
+  .timeline{display:flex;gap:0;margin-top:8px}
+  .step{flex:1;text-align:center;font-size:11px;color:var(--muted);position:relative;padding-top:18px}
+  .step:before{content:"";position:absolute;top:6px;left:0;right:0;height:3px;background:#dfe3ea}
+  .step i{position:absolute;top:1px;left:50%;margin-left:-6px;width:12px;height:12px;border-radius:50%;background:#dfe3ea}
+  .step.done i,.step.done:before{background:var(--blue)} .step.stuck i{background:var(--red)}
+  .range{position:relative;height:30px;background:#eef0f3;border-radius:6px;margin-top:14px}
+  .range .band{position:absolute;left:30%;width:32%;top:0;bottom:0;background:#c9d6fb;border-radius:6px}
+  .range .mid{position:absolute;left:45%;top:-4px;bottom:-4px;width:3px;background:var(--blue)}
+  .range .cut{position:absolute;left:50%;top:-8px;bottom:-8px;width:2px;background:var(--ink)}
+  .lever{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+  #drawer{position:fixed;top:0;right:-420px;width:400px;height:100%;background:#fff;border-left:1px solid var(--line);box-shadow:-6px 0 20px rgba(0,0,0,.06);padding:22px;transition:right .2s;overflow:auto}
+  #drawer.on{right:0} #drawer h3{margin:0 0 4px;font-size:16px}
+  blockquote{margin:14px 0;padding:10px 12px;background:#f6f7f9;border-left:3px solid var(--blue);font-style:italic}
+  .x{float:right;cursor:pointer;border:none;background:none;font-size:20px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="banner">Layout preview only. Every name, number and quote below is placeholder text.</div>
+<header>
+  <div><h1>Build Now Tracker</h1><div class="sub">CT-4 housing pipeline · last refreshed [date]</div></div>
+  <div class="tabs" id="tabs">
+    <button class="tab on">Town A</button><button class="tab">Town B</button><button class="tab">Town C</button>
+    <button class="tab">Town D</button><button class="tab">Town E</button><button class="tab">Compare all</button>
+  </div>
+</header>
+
+<main>
+  <h2>1 · Where the town stands</h2>
+  <div class="grid g4">
+    <div class="card"><div class="k">Build Now status</div><div class="v"><span class="badge stick">Stick</span></div><div class="k" style="margin-top:8px">from [source sheet, row #]</div></div>
+    <div class="card"><div class="k">CDBG at stake</div><div class="v ev" data-ev="cdbg">−$XX,XXX</div><div class="k">per year, est.</div></div>
+    <div class="card"><div class="k">Growth score (HGIR)</div><div class="v ev" data-ev="hgir">−0.XX</div><div class="k">cutoff ≈ −0.XX</div></div>
+    <div class="card"><div class="k">Homes vs. the line</div><div class="v ev" data-ev="gap">XXX short</div><div class="k">over the last 5-year window</div></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <div class="k">Score vs. cutoff</div>
+    <div class="gauge"><div class="cut"></div><div class="dot"></div></div>
+    <div class="scale"><span>−1 · penalty side</span><span>cutoff</span><span>bonus side · +1</span></div>
+  </div>
+
+  <h2>2 · Where projects stop</h2>
+  <div class="grid g2">
+    <div class="card">
+      <div class="k">Funnel: projects since 2020 (units in parentheses)</div>
+      <div class="bar"><span class="lbl">Application filed</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="num ev" data-ev="f1">XX (XXX)</span></div>
+      <div class="bar"><span class="lbl">Reviews cleared</span><div class="track"><div class="fill" style="width:84%"></div></div><span class="num">XX (XXX)</span></div>
+      <div class="bar"><span class="lbl">Hearing closed</span><div class="track"><div class="fill" style="width:66%"></div></div><span class="num">XX (XXX)</span></div>
+      <div class="bar"><span class="lbl">Approved</span><div class="track"><div class="fill" style="width:52%"></div></div><span class="num">XX (XXX)</span></div>
+      <div class="bar"><span class="lbl">Permit issued</span><div class="track"><div class="fill" style="width:38%"></div></div><span class="num">XX (XXX)</span></div>
+      <div class="bar"><span class="lbl">Built</span><div class="track"><div class="fill" style="width:30%"></div></div><span class="num">XX (XXX)</span></div>
+      <div class="legend">Biggest drop: <b>[stage]</b> · mostly by <b>[withdrawal / denial]</b></div>
+    </div>
+    <div class="card">
+      <div class="k">Median days per stage vs. statutory clock</div>
+      <div class="bar"><span class="lbl">Filing → hearing</span><div class="track"><div class="fill" style="width:40%"></div><div class="clock" style="left:45%"></div></div><span class="num">XX d</span></div>
+      <div class="bar"><span class="lbl">Hearing</span><div class="track"><div class="fill" style="width:70%;background:var(--red)"></div><div class="clock" style="left:30%"></div></div><span class="num ev" data-ev="days">XX d</span></div>
+      <div class="bar"><span class="lbl">Decision</span><div class="track"><div class="fill" style="width:35%"></div><div class="clock" style="left:45%"></div></div><span class="num">XX d</span></div>
+      <div class="bar"><span class="lbl">Approval → permit</span><div class="track"><div class="fill" style="width:55%"></div></div><span class="num">XX d</span></div>
+      <div class="legend"><span style="color:var(--red)">|</span> = legal deadline (CGS §8-7d). Red bar = over the deadline.</div>
+    </div>
+  </div>
+
+  <h2>3 · Why: most cited reasons</h2>
+  <div class="grid g2">
+    <div class="card">
+      <div class="k">In commission decisions (denials + conditions)</div>
+      <div class="bar"><span class="lbl">[Reason 1]</span><div class="track"><div class="fill" style="width:90%"></div></div><span class="num ev" data-ev="r1">X of XX</span></div>
+      <div class="bar"><span class="lbl">[Reason 2]</span><div class="track"><div class="fill" style="width:62%"></div></div><span class="num">X of XX</span></div>
+      <div class="bar"><span class="lbl">[Reason 3]</span><div class="track"><div class="fill" style="width:45%"></div></div><span class="num">X of XX</span></div>
+      <div class="bar"><span class="lbl">[Reason 4]</span><div class="track"><div class="fill" style="width:25%"></div></div><span class="num">X of XX</span></div>
+    </div>
+    <div class="card">
+      <div class="k">Raised by the public at hearings</div>
+      <div class="bar"><span class="lbl">[Concern 1]</span><div class="track"><div class="fill" style="width:80%;background:#8b9bb4"></div></div><span class="num">X of XX</span></div>
+      <div class="bar"><span class="lbl">[Concern 2]</span><div class="track"><div class="fill" style="width:58%;background:#8b9bb4"></div></div><span class="num">X of XX</span></div>
+      <div class="bar"><span class="lbl">[Concern 3]</span><div class="track"><div class="fill" style="width:40%;background:#8b9bb4"></div></div><span class="num">X of XX</span></div>
+      <div class="bar"><span class="lbl">[Concern 4]</span><div class="track"><div class="fill" style="width:20%;background:#8b9bb4"></div></div><span class="num">X of XX</span></div>
+    </div>
+  </div>
+
+  <h2>4 · Projects</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>Address</th><th>Type</th><th>Units</th><th>Stage now</th><th>Outcome</th><th>Days</th><th>Evidence</th></tr></thead>
+      <tbody>
+        <tr><td>[000 Example St]</td><td>Multifamily</td><td>XX</td><td>Hearing (continued ×3)</td><td><span class="chip open">Open</span></td><td>XXX</td><td><span class="src" data-ev="p1">3 docs</span></td></tr>
+        <tr><td>[000 Sample Ave]</td><td>ADU</td><td>1</td><td>Decision</td><td><span class="chip no">Denied</span></td><td>XX</td><td><span class="src" data-ev="p2">2 docs</span></td></tr>
+        <tr><td>[000 Placeholder Rd]</td><td>Lot split</td><td>2</td><td>Permit</td><td><span class="chip ok">Approved</span></td><td>XXX</td><td><span class="src" data-ev="p3">4 docs</span></td></tr>
+        <tr><td>[000 Demo Ln]</td><td>Single-family</td><td>1</td><td>Decision</td><td><span class="chip wd">Withdrawn</span></td><td>XX</td><td><span class="src" data-ev="p4">1 doc</span></td></tr>
+      </tbody>
+    </table>
+    <div class="k" style="margin-top:14px">Selected project timeline: [000 Example St]</div>
+    <div class="timeline">
+      <div class="step done"><i></i>Filed</div><div class="step done"><i></i>Reviews</div><div class="step stuck"><i></i>Hearing</div>
+      <div class="step"><i></i>Decision</div><div class="step"><i></i>Appeal</div><div class="step"><i></i>Permit</div><div class="step"><i></i>Built</div>
+    </div>
+  </div>
+
+  <h2>5 · Forecast: next HUD run</h2>
+  <div class="grid g2">
+    <div class="card">
+      <div class="k">Projected growth score (likely range)</div>
+      <div class="range"><div class="band"></div><div class="mid"></div><div class="cut"></div></div>
+      <div class="scale" style="margin-top:6px"><span>penalty</span><span>cutoff</span><span>bonus</span></div>
+      <div class="v" style="font-size:20px;margin-top:12px">Chance of bonus: <span class="ev" data-ev="fc">XX%</span></div>
+    </div>
+    <div class="card">
+      <div class="k">What would move the needle</div>
+      <div class="lever"><span>Decide the [X] projects stuck in hearing 90+ days</span><b>XX% → XX%</b></div>
+      <div class="lever"><span>[Rule change, e.g. allow ADUs without special permit]</span><b>XX% → XX%</b></div>
+      <div class="lever"><span>Approved projects pull permits on time</span><b>XX% → XX%</b></div>
+      <div class="legend">Each scenario reruns the same simulation with one change.</div>
+    </div>
+  </div>
+</main>
+
+<aside id="drawer">
+  <button class="x" onclick="drawer.classList.remove('on')">×</button>
+  <h3>Evidence</h3>
+  <div class="k" id="evTitle">[Number clicked]</div>
+  <blockquote>"[Verbatim quote from the source document appears here, matched word for word.]"</blockquote>
+  <div class="k">Source: [Board] minutes, [date] · page X</div>
+  <p><span class="src">Open source document ↗</span></p>
+  <div class="k" style="margin-top:18px">Projects behind this number</div>
+  <ul style="padding-left:18px;font-size:13px"><li>[Project 1]</li><li>[Project 2]</li><li>[Project 3]</li></ul>
+  <div class="k">Quote check: <span class="chip ok">verified</span></div>
+</aside>
+
+<script>
+  const drawer=document.getElementById('drawer');
+  document.querySelectorAll('[data-ev]').forEach(el=>el.addEventListener('click',()=>{
+    document.getElementById('evTitle').textContent='Behind: '+el.textContent.trim();drawer.classList.add('on');}));
+  document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');}));
+</script>
+</body>
+</html>
