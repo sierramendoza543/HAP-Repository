@@ -5,6 +5,7 @@ import { getTown } from "@/lib/towns";
 import { int } from "@/lib/format";
 import { NotReady, PageHead } from "@/components/ui";
 import { Num } from "@/components/Num";
+import { DotFigure } from "@/components/DotFigure";
 
 const OUT_CLASS: Record<string, string> = { Approved: "c-green", Denied: "c-red", Withdrawn: "c-amber", Open: "c-blue", Unknown: "c-gray" };
 const TYPES = ["ADU / in-law", "Lot split / subdivision", "Single-family", "2–4 units", "Multifamily (5+)", "Housing, type unclear"];
@@ -49,6 +50,7 @@ export default async function Projects({ params, searchParams }: { params: Promi
   return (
     <>
       <PageHead crumbs={[["Portfolio", "/"], [t.name, `/town/${town}`], ["Projects"]]} title="Projects" sub={`${t.name} · ${rows.length} of ${all.length} housing applications and requests`} />
+      <DotFigure town={town} />
       <div className="card">
         <div className="ctl">
           <label>

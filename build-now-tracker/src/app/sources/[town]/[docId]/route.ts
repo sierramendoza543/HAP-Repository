@@ -5,7 +5,8 @@ import { getDocuments } from "@/lib/data";
 /**
  * Serves a collected source PDF from work/<town>/raw/. These files are not committed to git
  * (they are large public records); run `npm run collect:<town>` to download them. If a file is
- * missing, we send the browser to the original location instead.
+ * missing (for example on the deployed site), the server fetches the same public record from the
+ * town's own website and passes it through, so the viewer can still highlight the quote.
  */
 export async function GET(_req: Request, { params }: { params: Promise<{ town: string; docId: string }> }) {
   const { town, docId } = await params;
@@ -17,6 +18,20 @@ export async function GET(_req: Request, { params }: { params: Promise<{ town: s
     });
   }
   const doc = getDocuments(town).find((d) => d.id === docId);
-  if (doc) return Response.redirect(doc.url, 302);
+  if (doc) {
+    try {
+      const u = new URL(doc.url);
+      // Only fetch from the town's own site, never from an arbitrary address.
+      if (u.protocol === "https:" && u.hostname.endsWith(".gov")) {
+        const res = await fetch(u, { next: { revalidate: 86400 } });
+        if (res.ok && (res.headers.get("content-type") ?? "").includes("pdf")) {
+          return new Response(res.body, { headers: { "content-type": "application/pdf", "cache-control": "public, max-age=86400" } });
+        }
+      }
+    } catch {
+      // fall through to the redirect
+    }
+    return Response.redirect(doc.url, 302);
+  }
   return new Response("Not found", { status: 404 });
 }

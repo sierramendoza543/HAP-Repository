@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { int } from "@/lib/format";
 import { notFound } from "next/navigation";
 import { getDocuments, getEvents, getEvidenceList, getPolicy, getProjectBySlug, getProjects, getWetlands, projectSlug } from "@/lib/data";
 import { getTown } from "@/lib/towns";
@@ -59,7 +60,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ town: 
           </div>
           <p className="sm mut" style={{ marginBottom: 0 }}>
             {p.firstDate && <>First on record {p.firstDate}. </>}
-            {p.daysToDecision !== null && <>Decision <Num town={town} id={`proj:days:${p.key}`}>{p.daysToDecision} days</Num> later. </>}
+            {p.daysToDecision !== null && <>Decision <Num town={town} id={`proj:days:${p.key}`}>{int(p.daysToDecision)} days</Num> later. </>}
             {p.hearingSessions > 0 && <><Num town={town} id={`proj:sessions:${p.key}`}>{p.hearingSessions}</Num> meeting{p.hearingSessions === 1 ? "" : "s"} with hearing activity, <Num town={town} id={`proj:cont:${p.key}`}>{p.continuances}</Num> continuance{p.continuances === 1 ? "" : "s"}.</>}
           </p>
         </div>

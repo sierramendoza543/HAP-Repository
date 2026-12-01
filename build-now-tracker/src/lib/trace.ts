@@ -14,6 +14,7 @@
  *   proj:<units|days|cont|sessions>:<project key>
  *   law:8-7d, method:min-n, meta:recompute
  */
+import { approvedUnits, approvedWithUnits } from "./dots";
 import { getBuilt, getDecdPermits, getDocuments, getEntitlementMeta, getEntitlementPlaces, getEvents, getEvidenceList, getPolicy, getProjects, getScoreboard, getWetlands, projectSlug } from "./data";
 import { CURRENT_WINDOW_YEARS, growthForHgir, median as medianOf } from "./score";
 import { decided, eventsByProject, hadHearing, isFinalPlans, isFullProcess, MIN_N_FOR_PERCENT } from "./stats";
@@ -567,6 +568,32 @@ function permitNode(town: string, id: string, rest: string): TraceNode | null {
       inputs: [],
       cites: [permitCite(town, arg), { kind: "method", label: `Open-data API row: ${getDecdPermits().source.api}?towns=${name}` }],
       caveat: "Through 2017 these figures come from the U.S. Census Bureau; from 2018 from a DECD permit survey. The series is town-reported and can be revised.",
+    };
+  }
+  if (kind === "approvedunits") {
+    const list = approvedWithUnits(town, Number(arg));
+    const total = list.reduce((a, p) => a + (p.units ?? 0), 0);
+    return {
+      id, title: `Homes in applications approved in ${arg} (${name})`, value: int(total),
+      formula: "sum of the stated number of homes in each full-process application approved in the year",
+      steps: [list.length ? `= ${list.map((p) => int(p.units)).join(" + ")}` : "= no approved application with a stated home count", `= ${int(total)}`],
+      explain: "Each record is an application approved by P&Z or the ZBA in that year whose minutes state a number of homes. Applications with no stated count are left out, and final-plan records and accessory-unit requests are not included.",
+      records: recordsFor(town, list), allCitations: allCitationsFor(town, list), cites: sourceCitesForRecords(town, list),
+      caveat: "Counts homes in approvals, which are not permits or completions.",
+    };
+  }
+  if (kind === "byright") {
+    const P = units[arg] ?? 0;
+    const A = approvedUnits(town, Number(arg));
+    const R = Math.max(0, P - A);
+    return {
+      id, title: `Estimated by-right homes permitted in ${arg} (${name})`, value: int(R),
+      formula: "by-right estimate = max(0, homes permitted − homes in applications approved that year)",
+      steps: [`= max(0, ${int(P)} − ${int(A)})`, `= ${int(R)}`],
+      explain: "Homes that were permitted but are not covered by that year's approvals are assumed to have gone straight to a building permit without a discretionary hearing. This is a rough estimate, not a record of individual permits.",
+      inputs: [{ label: `Homes permitted in ${arg}`, value: int(P), id: `permit:year:${arg}` }, { label: `Homes in applications approved in ${arg}`, value: int(A), id: `permit:approvedunits:${arg}` }],
+      cites: [{ kind: "method", label: "Computed by the platform from the two inputs above; no source document states this number." }],
+      caveat: "Approvals usually come months or years before permits, so one year's figure can be too high or too low. The estimate is floored at zero, so a year with more approved homes than permits shows none even if some by-right homes were permitted.",
     };
   }
   if (kind === "sum") {
