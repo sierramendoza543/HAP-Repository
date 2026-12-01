@@ -139,3 +139,36 @@ test("bond and extension motions are not decisions; accessory-unit discussions a
   const items = segment("IV. Applications for Certificate of Zoning Compliance\n1. Marie Henry, 27 Deerfield Drive, for an in-law.\n2. Accessory dwelling units Attorney Teodosio noted units are the topic.");
   assert.equal(items.length, 2);
 });
+
+test("units: a street number before 'Apartments' is not a unit count; spelled-out numbers work", () => {
+  assert.equal(findUnits("301 OLD BRIDGEPORT AVENUE APARTMENTS - 301 OLD BRIDGEPORT AVENUE. Proposal to construct a 43-unit apartment")?.units, 43);
+  assert.equal(findUnits("Proposal to construct four dwellings involving road construction")?.units, 4);
+  assert.equal(findUnits("Proposal to create an 18-lot DRD residential development")?.units, 18);
+  assert.equal(findUnits("Weybossett Street Housing"), null);
+});
+
+test("wetlands: both motion wordings and non-application motions", async () => {
+  const { wetlandsMotions, wetlandsRequests, sameAddress } = await import("./lib/wetlands.ts");
+  const old = "1. PERMIT-APPLICATION #22-03, 740 RIVER ROAD MIX USE DEVELOPMENT \u2013 740 RIVER ROAD. Proposal to construct 41 units.\n\nVice Chairman Wilson motioned to approve PERMIT-APPLICATION #22-03, 740 RIVER ROAD MIX USE DEVELOPMENT. Commissioner Dunford second the motion. A voice vote was taken, motion passed unanimously.\nCommissioner Dunford motioned to adjourn. Commissioner X second the motion. A voice vote was taken; motion passed unanimously.";
+  const m1 = wetlandsMotions(old);
+  assert.deepEqual(m1.map((m) => `${m.appNo}:${m.action}`), ["22-03:approved"]);
+  assert.equal(wetlandsRequests(old)[0].appNo, "22-03");
+  const nw = "Permit Appl. #22-16, Weybossett Street.\nMotion made by Comm. Kawalautzki, seconded by Comm. Cristiano, to accept Appl. #22-16. On a voice vote, the Inland Wetlands Commission voted unanimously to approve the motion.\nMotion made by Comm. Kawalautzki, seconded by Comm. Cristiano to approve the minutes of 11/10/22. On a voice vote, the Inland Wetlands Commission voted unanimously to approve the motion.";
+  assert.deepEqual(wetlandsMotions(nw).map((m) => m.action), ["filed"]);
+  // Address matching needs the same street number AND street name
+  assert.equal(sameAddress("Oak Hill Estates, 390 Shelton Avenue", "Prestige Builders at 390-402 Long Hill Avenue"), false);
+  assert.equal(sameAddress("Oak Hill Estates, 390 Shelton Avenue", "390 Shelton Avenue"), true);
+  assert.equal(sameAddress("BROOKVIEW APARTMENTS - 303/309 OLD BRIDGEPORT AVENUE", "303 Old Bridgeport Avenue"), true);
+  assert.equal(sameAddress("0 & 453 River Road", "Application at 0 & 453 River Road and portions of 253 & 257 Coram Road"), true);
+});
+
+test("wetlands: an application paragraph stops at the next application heading; map numbers and building counts are not units", async () => {
+  const { wetlandsRequests } = await import("./lib/wetlands.ts");
+  const text = "1. PERMIT-APPLICATION #22-05, BROOKVIEW APARTMENTS - 303/309 OLD BRIDGEPORT AVENUE. Proposal to construct 30 apartment buildings\nin the upland review area.\n2. PERMIT-APPLICATION #22-06, 301 OLD BRIDGEPORT AVENUE APARTMENTS. Proposal to construct a 43-unit apartment building.";
+  const r = wetlandsRequests(text);
+  assert.equal(r.length, 2);
+  assert.equal(r[0].request.includes("43-unit"), false);
+  assert.equal(findUnits(r[0].request), null);
+  assert.equal(findUnits("MAPLE LANE MAP 47 - LOT 75. Proposal to construct single family dwelling"), null);
+  assert.equal(findUnits(r[1].request)?.units, 43);
+});

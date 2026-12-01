@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getBuilt, getDecdPermits, getEvents, getPolicy, getProjects, getScoreboard, projectSlug } from "@/lib/data";
+import { getBuilt, getDecdPermits, getEvents, getPolicy, getProjects, getScoreboard, getWetlands, projectSlug } from "@/lib/data";
 import { int } from "@/lib/format";
 import { PHASES, phaseById } from "@/lib/phases";
 import { decidedShare, eventsByProject, funnel, hadHearing, histogram, isFullProcess, median, outcomeCounts, reasonTally } from "@/lib/stats";
@@ -139,14 +139,41 @@ export default async function PhasePage({ params }: { params: Promise<{ town: st
     const codes = ["Drainage / stormwater", "Wetlands / environment", "Sewer / water capacity", "Emergency services / schools", "Traffic / road safety"];
     const tally = reasonTally(cohort).filter((x) => codes.includes(x.code));
     const merged = codes.map((c) => ({ code: c, n: new Set(tally.filter((x) => x.code === c).flatMap((x) => x.projects)).size }));
+    const wet = getWetlands(town);
+    const wetApproved = wet.filter((w) => w.outcome === "Approved").length;
     body = (
-      <div className="card">
-        <div className="ch">Applications where a review-type concern was voiced at the commission</div>
-        <div className="cb">
-          <BarList town={town} totalSpec="cohort=full" total={cohort.length} rows={merged.map((m) => ({ label: m.code, n: m.n, spec: `cohort=full&reasoncode=${m.code}` }))} />
-          <p className="sm mut">Counts applications with at least one detected sentence. These are statements at P&amp;Z, not the outside agencies’ own decisions.</p>
+      <>
+        <div className="card" style={{ marginBottom: 16 }}>
+          <div className="ch">Inland Wetlands Commission: housing-related permit applications <span className="r">from minutes posted on the city website</span></div>
+          <div className="cb" style={{ paddingBottom: 4 }}>
+            <Num town={town} id="set:cohort=wetlands">{wet.length}</Num> housing-related wetlands applications appear in the minutes; <Num town={town} id="set:cohort=wetlands&outcome=Approved">{wetApproved}</Num> were approved there. Coverage is thin: only a handful of wetlands meetings have minutes posted for 2020 to 2026, so many applications show no outcome. These are not the same applications as the P&amp;Z list; where the street address matches, the related record is linked (match unverified).
+          </div>
+          <table>
+            <thead><tr><th>Application</th><th>First in minutes</th><th>Homes</th><th>Outcome at wetlands</th><th>Same address at P&amp;Z / ZBA</th></tr></thead>
+            <tbody>
+              {wet.map((w) => {
+                const rel = (w.links ?? []).map((k) => getProjects(town).find((p) => p.key === k)).filter(Boolean);
+                return (
+                  <tr key={w.key}>
+                    <td><Link href={`/town/${town}/projects/${projectSlug(w.key)}`}>{w.name.replace(/^\d+\.\s*|^[A-Z]\.\s*/, "").slice(0, 70)}</Link></td>
+                    <td>{w.firstDate}</td>
+                    <td>{w.units === null ? <span className="mut">unknown</span> : <Num town={town} id={`proj:units:${w.key}`}>{w.units}</Num>}</td>
+                    <td>{w.outcome}</td>
+                    <td className="sm">{rel.length ? rel.map((p) => <div key={p!.key}><Link href={`/town/${town}/projects/${projectSlug(p!.key)}`}>{p!.name.slice(0, 40)}</Link> · {p!.outcome}</div>) : <span className="mut">none found</span>}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
         </div>
-      </div>
+        <div className="card">
+          <div className="ch">Applications where a review-type concern was voiced at the commission</div>
+          <div className="cb">
+            <BarList town={town} totalSpec="cohort=full" total={cohort.length} rows={merged.map((m) => ({ label: m.code, n: m.n, spec: `cohort=full&reasoncode=${m.code}` }))} />
+            <p className="sm mut">Counts applications with at least one detected sentence. These are statements at P&amp;Z, not the outside agencies’ own decisions.</p>
+          </div>
+        </div>
+      </>
     );
   } else if (t.pipeline && info.id === "permit") {
     const units = getDecdPermits().towns.find((x) => x.town === t.name)?.units ?? {};

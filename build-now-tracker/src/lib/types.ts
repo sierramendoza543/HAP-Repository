@@ -132,4 +132,6 @@ export interface Project {
   events: string[]; // event ids, in date order
   reasons: ReasonQuote[];
   flags: string[]; // honest caveats, e.g. "no unit count in minutes"
+  /** Related records on other boards, matched by street address (unverified). */
+  links?: string[];
 }

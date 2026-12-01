@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getDocuments, getEvents, getEvidenceList, getProjectBySlug } from "@/lib/data";
+import { getDocuments, getEvents, getEvidenceList, getPolicy, getProjectBySlug, getProjects, getWetlands, projectSlug } from "@/lib/data";
 import { getTown } from "@/lib/towns";
 import { PageHead } from "@/components/ui";
 import { EvLink } from "@/components/viz";
@@ -28,6 +28,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ town: 
   const reasons = reasonsAll.filter((r) => r.stance !== "support");
   const supports = reasonsAll.filter((r) => r.stance === "support");
   const usedDocs = [...new Set(events.map((e) => e.docId))].map((id) => docs.get(id)).filter(Boolean);
+  const everything = [...getProjects(town), ...getWetlands(town), ...getPolicy(town)];
+  const related = (p.links ?? []).map((k) => everything.find((x) => x.key === k)).filter(Boolean);
   return (
     <>
       <PageHead
@@ -79,6 +81,24 @@ export default async function ProjectPage({ params }: { params: Promise<{ town: 
           </tbody>
         </table>
       </div>
+
+      {related.length > 0 && (
+        <div className="card" style={{ marginBottom: 16 }}>
+          <div className="ch">Related records at the same street address <span className="r">address match, not verified</span></div>
+          <table>
+            <tbody>
+              {related.map((r) => (
+                <tr key={r!.key}>
+                  <td><Link href={`/town/${town}/projects/${projectSlug(r!.key)}`}>{r!.name.replace(/^\d+\.\s*|^[A-Z]\.\s*/, "").slice(0, 80)}</Link></td>
+                  <td>{r!.board === "Inland Wetlands" ? "Inland Wetlands" : r!.board === "Zoning Board of Appeals" ? "ZBA" : "P&Z"}</td>
+                  <td>{r!.outcome}</td>
+                  <td>{r!.firstDate}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
 
       <div className="row r11">
         <div className="card">

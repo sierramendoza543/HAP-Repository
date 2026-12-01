@@ -20,8 +20,8 @@ npm run build        # production build (also type-checks)
 | Portfolio, town overview | Build Now status, score, grant change, homes vs. the line | The research team's entitlement spreadsheet (`data/entitlement.json`, built by `scripts/build-scoreboard.ts`). Score math in `src/lib/score.ts`. |
 | Pipeline, phases, projects, analysis, evidence | Shelton Planning & Zoning Commission applications, hearings, votes, concerns | Minutes posted at shelton-ct.gov, collected by `scripts/collect-shelton.ts` and parsed by `scripts/build-projects.ts` |
 
-Also collected: state permit counts, Shelton parcel records (`npm run collect:state`), wetlands minutes (not parsed yet).
-Not built yet: wetlands parsing, appeals (court data cannot be scraped), project-level permits, other towns.
+Also collected: state permit counts, Shelton parcel records (`npm run collect:state`), wetlands minutes (parsed; coverage is thin).
+Not built yet: wetlands agendas, appeals (court data cannot be scraped), project-level permits, other towns.
 
 ## Rebuilding the data
 

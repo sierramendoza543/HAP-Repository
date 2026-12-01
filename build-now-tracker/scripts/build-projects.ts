@@ -13,6 +13,7 @@ import { eventsFromItem, type CandidateEvent } from "./lib/events.ts";
 import { addressOf, findUnits, looksLikeHousing, nameOf, typeOf } from "./lib/housing.ts";
 import { findReasons } from "./lib/reasons.ts";
 import { zbaContinued, zbaDecisions, zbaLooksLikeHousing, zbaRequests } from "./lib/zba.ts";
+import { sameAddress, wetlandsMotions, wetlandsRequests } from "./lib/wetlands.ts";
 
 interface Annotation {
   housing?: boolean; // force in or out
@@ -113,6 +114,27 @@ for (const d of docs) {
   }
 }
 
+// ---- Inland Wetlands minutes: applications, commission motions, voice votes ----------------------
+const IWC_ACTION: Record<string, CandidateEvent["action"]> = { approved: "approved", denied: "denied", tabled: "tabled", filed: "filed", hearing: "hearing_session", other: "other" };
+for (const d of docs) {
+  if (d.kind !== "Minutes" || !d.date || !d.id.includes("-iwc-") || d.words < 300 || !existsSync(`work/shelton/text/${d.id}.txt`)) continue;
+  const text = textOf(d.id);
+  const reqs = new Map(wetlandsRequests(text).map((r) => [r.appNo, r.request]));
+  const mos = wetlandsMotions(text);
+  const nos = new Set([...reqs.keys(), ...mos.map((m) => m.appNo)]);
+  for (const appNo of nos) {
+    const own = mos.filter((m) => m.appNo === appNo);
+    const request = reqs.get(appNo) ?? (own[0] ? own[0].quote.slice(0, 260) : "");
+    if (!request) continue;
+    const appKey = `iwc:${appNo}`;
+    const base = { docId: d.id, date: d.date, board: d.board, appKey, appNumber: appNo, heading: request, page: 1, section: "IWC" };
+    const events: CandidateEvent[] = [{ ...base, action: "other", motionText: "", voteText: null, result: null, yes: null, no: null }];
+    for (const m of own) events.push({ ...base, action: IWC_ACTION[m.action], motionText: m.quote, voteText: m.vote, result: m.result, yes: null, no: null });
+    const item: Item = { section: "IWC", number: "", heading: request, body: `${request} ${own.map((m) => m.quote).join(" ")}`, page: 1, motions: [] };
+    (groups.get(appKey) ?? groups.set(appKey, []).get(appKey)!).push({ docId: d.id, date: d.date, item, events });
+  }
+}
+
 // ---- build projects ----------------------------------------------------------------------------
 const LABEL: Record<EventAction, string> = {
   filed: "Accepted for review", hearing_set: "Accepted for review; hearing scheduled", hearing_opened: "Public hearing opened",
@@ -123,11 +145,13 @@ const days = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)
 
 const projects: Project[] = [];
 const policy: Project[] = [];
+const wetlands: Project[] = [];
 const events: PipelineEvent[] = [];
 let evCount = 0;
 const lastDocDate = docs.reduce((m, d) => (d.date && d.date > m ? d.date : m), "0000");
 
 for (const [key, blocks] of groups) {
+  const isIwc = key.startsWith("iwc:");
   blocks.sort((a, b) => a.date.localeCompare(b.date));
   const a = ann[key] ?? {};
   const first = blocks.find((b) => !/^continuation of/i.test(b.item.heading)) ?? blocks[0];
@@ -235,7 +259,7 @@ for (const [key, blocks] of groups) {
     }
   }
 
-  (isPolicy ? policy : projects).push({
+  (isIwc ? wetlands : isPolicy ? policy : projects).push({
     key, board, appNumber, name: name || first.item.heading.slice(0, 80), address, type, units, unitsEvidence: unitsEv,
     affordableNote: null, outcome, firstDate, decisionDate,
     daysToDecision: firstDate && decisionDate ? days(firstDate, decisionDate) : null,
@@ -248,11 +272,22 @@ policy.sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""));
 
 writeFileSync("data/shelton/evidence.json", JSON.stringify(evidence, null, 1));
 writeFileSync("data/shelton/events.json", JSON.stringify(events, null, 1));
+// Link wetlands applications to P&Z / ZBA projects at the same street address (unverified match).
+wetlands.sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""));
+for (const w of wetlands) {
+  for (const p of projects) {
+    if (sameAddress(`${w.name} ${w.address ?? ""}`, `${p.name} ${p.address ?? ""}`)) {
+      (w.links ??= []).push(p.key);
+      (p.links ??= []).push(w.key);
+    }
+  }
+}
 writeFileSync("data/shelton/projects.json", JSON.stringify(projects, null, 1));
+writeFileSync("data/shelton/wetlands.json", JSON.stringify(wetlands, null, 1));
 writeFileSync("data/shelton/policy.json", JSON.stringify(policy, null, 1));
 
 const bad = evidence.filter((e) => !e.verified).length;
 const out: Record<string, number> = {};
 for (const p of projects) out[p.outcome] = (out[p.outcome] ?? 0) + 1;
-console.log(`policy items: ${policy.length}; projects: ${projects.length}, events: ${events.length}, evidence: ${evidence.length} (unverified: ${bad})`);
+console.log(`wetlands applications: ${wetlands.length}; policy items: ${policy.length}; projects: ${projects.length}, events: ${events.length}, evidence: ${evidence.length} (unverified: ${bad})`);
 console.log("outcomes:", out);

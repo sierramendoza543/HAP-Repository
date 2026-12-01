@@ -1949,7 +1949,7 @@
   "ocr": true,
   "words": 55103,
   "dateFromName": "2020-05-07",
-  "dateSource": "filename"
+  "dateSource": "header"
  },
  {
   "id": "shelton-pzc-minutes-0982dd51",
@@ -2813,7 +2813,7 @@
   "ocr": true,
   "words": 7971,
   "dateFromName": "2021-05-06",
-  "dateSource": "filename"
+  "dateSource": "header"
  },
  {
   "id": "shelton-iwc-minutes-2021-05-11",

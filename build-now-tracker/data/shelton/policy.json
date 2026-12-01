@@ -16,10 +16,10 @@
   "hearingSessions": 1,
   "continuances": 0,
   "events": [
-   "E-00038",
    "E-00039",
    "E-00040",
-   "E-00041"
+   "E-00041",
+   "E-00042"
   ],
   "reasons": [],
   "flags": [
@@ -43,9 +43,9 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00085",
    "E-00086",
-   "E-00087"
+   "E-00087",
+   "E-00088"
   ],
   "reasons": [],
   "flags": [
@@ -61,7 +61,7 @@
   "address": null,
   "type": "Multifamily (5+)",
   "units": 100,
-  "unitsEvidence": "EV-00733",
+  "unitsEvidence": "EV-00738",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2024-07-10",
@@ -70,11 +70,11 @@
   "hearingSessions": 4,
   "continuances": 1,
   "events": [
-   "E-00330",
    "E-00331",
    "E-00332",
    "E-00333",
-   "E-00334"
+   "E-00334",
+   "E-00335"
   ],
   "reasons": [],
   "flags": [
@@ -98,19 +98,19 @@
   "hearingSessions": 2,
   "continuances": 0,
   "events": [
-   "E-00335",
    "E-00336",
    "E-00337",
    "E-00338",
    "E-00339",
    "E-00340",
-   "E-00341"
+   "E-00341",
+   "E-00342"
   ],
   "reasons": [
    {
     "code": "Affordable housing",
     "who": "commission",
-    "evidence": "EV-00758"
+    "evidence": "EV-00763"
    }
   ],
   "flags": [
@@ -124,8 +124,8 @@
   "name": "Application #24-30, Steve Bellis for Stephen Shapiro, proposal to amend the Shel",
   "address": null,
   "type": "Multifamily (5+)",
-  "units": 5,
-  "unitsEvidence": "EV-00793",
+  "units": 7,
+  "unitsEvidence": "EV-00798",
   "affordableNote": null,
   "outcome": "Unknown",
   "firstDate": "2024-11-13",
@@ -134,25 +134,25 @@
   "hearingSessions": 5,
   "continuances": 4,
   "events": [
-   "E-00357",
    "E-00358",
    "E-00359",
    "E-00360",
    "E-00361",
    "E-00362",
    "E-00363",
-   "E-00364"
+   "E-00364",
+   "E-00365"
   ],
   "reasons": [
    {
     "code": "Incomplete or procedural",
     "who": "commission",
-    "evidence": "EV-00813"
+    "evidence": "EV-00818"
    },
    {
     "code": "Incomplete or procedural",
     "who": "commission",
-    "evidence": "EV-00814"
+    "evidence": "EV-00819"
    }
   ],
   "flags": [
@@ -176,10 +176,10 @@
   "hearingSessions": 0,
   "continuances": 0,
   "events": [
-   "E-00400",
    "E-00401",
    "E-00402",
-   "E-00403"
+   "E-00403",
+   "E-00404"
   ],
   "reasons": [],
   "flags": [

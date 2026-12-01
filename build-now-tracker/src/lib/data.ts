@@ -49,6 +49,7 @@ function townFile<T>(town: string, name: string, fallback: T): T {
 
 export const getProjects = (town: string) => townFile<Project[]>(town, "projects", []);
 export const getPolicy = (town: string) => townFile<Project[]>(town, "policy", []);
+export const getWetlands = (town: string) => townFile<Project[]>(town, "wetlands", []);
 export const getEvents = (town: string) => townFile<PipelineEvent[]>(town, "events", []);
 export const getDocuments = (town: string) => townFile<SourceDocument[]>(town, "documents", []);
 export const getEvidenceList = (town: string) => townFile<Evidence[]>(town, "evidence", []);
@@ -56,7 +57,7 @@ export const getEvidenceList = (town: string) => townFile<Evidence[]>(town, "evi
 export const projectSlug = (key: string) => key.replace(/[^a-z0-9-]+/gi, "_").replace(/^_+|_+$/g, "");
 
 export function getProjectBySlug(town: string, slug: string): Project | undefined {
-  return getProjects(town).concat(getPolicy(town)).find((p) => projectSlug(p.key) === slug);
+  return getProjects(town).concat(getPolicy(town), getWetlands(town)).find((p) => projectSlug(p.key) === slug);
 }
 
 /** Looks an evidence id up across towns. Evidence ids are unique per town file; the town is part of the URL. */

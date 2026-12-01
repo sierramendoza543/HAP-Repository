@@ -8,6 +8,8 @@ const NOT_HOUSING = /storage|self[- ]storage|hotel|medical|professional offices?
 export function looksLikeHousing(heading: string, bodyStart: string): boolean {
   // A re-subdivision of an existing commercial lot ("creating lots 3A and 3B") is not housing.
   if (/re-?subdivi/i.test(heading) && !/residential|dwelling|apartment|town ?house|single[- ]family|\bhomes?\b|\bhouses?\b|\bR-\d|\bunits?\b/i.test(heading)) return false;
+  // A stated residential count in the heading wins over commercial words (mixed-use projects).
+  if (/\b\d+[\s-]*(unit|apartment|dwelling|townhouse|condominium)s?\b|multi-?\s?family/i.test(heading) && !/\bfor an? (monument |wall )?sign\b/i.test(heading)) return true;
   // A subdivision or lot split "for offices" is not housing.
   if (NOT_HOUSING.test(heading) && !/residential|dwelling|apartment|town ?house|single[- ]family|in-law|\bunits?\b/i.test(heading)) return false;
   if (/\bfor an? (monument |wall |projecting )?sign\b|\bfacade\b|\bawnings?\b/i.test(heading)) return false;
@@ -40,11 +42,20 @@ export function findUnits(text: string): UnitsFound | null {
     const index = m.index ?? 0;
     const ctx = text.slice(Math.max(0, index - 6), index + m[0].length + 8);
     if (!n || n > 2000) continue;
+    // "301 Old Bridgeport Avenue Apartments" is an address, not 301 apartments.
+    if (/\b(road|avenue|street|drive|lane|court|parkway|boulevard|rd|ave|blvd)\b/i.test(m[0])) continue;
+    // "30 apartment buildings" counts buildings, and "MAP 47 - LOT 75" is a map number.
+    if (!/unit/i.test(m[0]) && /^\s*buildings\b/i.test(text.slice(index + m[0].length))) continue;
+    if (/\bmap\s*$/i.test(text.slice(Math.max(0, index - 6), index))) continue;
     if (/parking|spaces|sq\.? ?ft|square|acre|feet|storage|office|bays?|\bfloor/i.test(ctx)) continue;
-    if (/lots?\b/i.test(m[0]) && !/subdivi|resubdivi|lot (split|subdivision)/i.test(text)) continue;
+    if (/lots?\b/i.test(m[0]) && !/subdivi|resubdivi|lot (split|subdivision)|residential|dwelling|single[- ]family|\bhomes?\b/i.test(text)) continue;
     hits.push({ n, index, end: index + m[0].length });
   }
   if (!hits.length) {
+    // Spelled-out numbers: "four dwellings", "twelve units".
+    const words: Record<string, number> = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 };
+    const w = text.match(new RegExp(`\\b(${Object.keys(words).join("|")})[\\s-]+${FILL}(?:units?|townhouses?|apartments?|dwellings?|condominiums?|homes?|houses?)\\b`, "i"));
+    if (w && !/parking|storage|office/i.test(w[0])) return { units: words[w[1].toLowerCase()], quote: w[0].trim() };
     const sub = text.match(/(\d{1,3})[- ]lot subdivision|subdivi\w+[^.]{0,80}?(\d{1,3}) lots/i);
     if (sub) return { units: Number(sub[1] ?? sub[2]), quote: sub[0].trim() };
     for (const [w, n] of Object.entries(WORDNUM)) {

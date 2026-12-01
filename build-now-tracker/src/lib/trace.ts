@@ -14,7 +14,7 @@
  *   proj:<units|days|cont|sessions>:<project key>
  *   law:8-7d, method:min-n, meta:recompute
  */
-import { getBuilt, getDecdPermits, getDocuments, getEntitlementMeta, getEntitlementPlaces, getEvents, getEvidenceList, getPolicy, getProjects, getScoreboard, projectSlug } from "./data";
+import { getBuilt, getDecdPermits, getDocuments, getEntitlementMeta, getEntitlementPlaces, getEvents, getEvidenceList, getPolicy, getProjects, getScoreboard, getWetlands, projectSlug } from "./data";
 import { CURRENT_WINDOW_YEARS, growthForHgir, median as medianOf } from "./score";
 import { decided, eventsByProject, hadHearing, isFinalPlans, isFullProcess, MIN_N_FOR_PERCENT } from "./stats";
 import { int, pct, score, usd } from "./format";
@@ -125,7 +125,7 @@ export function parseQuery(q: string): URLSearchParams {
 
 export function members(town: string, spec: URLSearchParams): Project[] {
   const cohort = spec.get("cohort") ?? "full";
-  let list = cohort === "policy" ? getPolicy(town) : getProjects(town);
+  let list = cohort === "policy" ? getPolicy(town) : cohort === "wetlands" ? getWetlands(town) : getProjects(town);
   if (cohort === "full") list = list.filter(isFullProcess);
   else if (cohort === "adu") list = list.filter((p) => p.type === "ADU / in-law");
   else if (cohort === "final") list = list.filter(isFinalPlans);
@@ -163,6 +163,7 @@ const COHORT_TEXT: Record<string, string> = {
   adu: "accessory-unit / in-law requests",
   final: "final-plan records (second approvals for buildings already approved)",
   policy: "housing-related zoning text amendments",
+  wetlands: "housing-related Inland Wetlands Commission permit applications (from the minutes posted online)",
 };
 
 export function describeSpec(spec: URLSearchParams): string {
@@ -438,7 +439,7 @@ function shortSpec(spec: URLSearchParams): string {
   if (spec.get("reason")) bits.push(`concern: ${spec.get("reason")!.split("|")[0]}`);
   if (spec.get("reasoncode")) bits.push(`concern: ${spec.get("reasoncode")}`);
   const cohort = spec.get("cohort") ?? "full";
-  const noun = cohort === "adu" ? "accessory-unit requests" : cohort === "final" ? "final-plan records" : cohort === "policy" ? "zoning text amendments" : cohort === "all" ? "records" : "applications";
+  const noun = cohort === "adu" ? "accessory-unit requests" : cohort === "final" ? "final-plan records" : cohort === "policy" ? "zoning text amendments" : cohort === "wetlands" ? "wetlands applications" : cohort === "all" ? "records" : "applications";
   return `${noun}${bits.length ? ` (${bits.join(", ")})` : ""}`;
 }
 
@@ -492,7 +493,7 @@ function medianNode(town: string, id: string, rest: string): TraceNode | null {
 function projNode(town: string, id: string, rest: string): TraceNode | null {
   const [what, ...k] = rest.split(":");
   const key = k.join(":");
-  const p = getProjects(town).concat(getPolicy(town)).find((x) => x.key === key);
+  const p = getProjects(town).concat(getPolicy(town), getWetlands(town)).find((x) => x.key === key);
   if (!p) return null;
   const events = getEvents(town).filter((e) => e.projectKey === p.key);
   const evCites = (e: PipelineEvent) => e.evidence.map((x) => evidenceCite(town, x)).filter(Boolean) as Cite[];

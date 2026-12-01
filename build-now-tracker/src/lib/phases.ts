@@ -54,13 +54,13 @@ export const PHASES: PhaseInfo[] = [
     id: "rev", name: "Reviews", status: "partial",
     question: "Which outside review (wetlands, sewer, drainage, fire, traffic) slows or stops a project?",
     intro: "Before or during the hearing, outside reviewers (wetlands, sewer, drainage, fire, traffic) weigh in and can add conditions or stop a project. This phase looks for which reviews come up most.",
-    measures: ["Applications where a drainage, wetlands, sewer, emergency-access or traffic concern was voiced at the commission", "These are statements at the commission, not the outside agencies' own decisions"],
+    measures: ["Housing-related Inland Wetlands permit applications found in the minutes, and their outcomes", "Applications where a drainage, wetlands, sewer, emergency-access or traffic concern was voiced at the commission", "Same-address links between wetlands applications and P&Z / ZBA records"],
     sources: [
       { name: "Concerns raised in P&Z minutes", access: 4, note: "Auto-detected sentences (live)" },
-      { name: "Inland Wetlands Commission minutes", access: 4, note: "Same site; not collected yet" },
+      { name: "Inland Wetlands Commission minutes", access: 3, note: "Collected and parsed. Only 9 meetings have real minutes posted for 2020 to 2026, so coverage is thin" },
       { name: "State wetlands activity reports (DEEP)", access: 2, note: "Needs a request to DEEP" },
     ],
-    missing: "Wetlands and WPCA decisions are not collected yet; only review-type concerns voiced at P&Z are shown.",
+    missing: "Wetlands coverage is thin: the city posts minutes for only a handful of meetings, so most applications show no outcome. State wetlands reports (DEEP) are not collected, and WPCA / sewer decisions are not collected.",
   },
   {
     id: "hear", name: "Hearing", status: "live",

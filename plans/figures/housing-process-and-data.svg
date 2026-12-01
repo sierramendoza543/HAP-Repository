@@ -64,7 +64,7 @@
 <circle cx="582" cy="485.0" r="3.5" fill="#e8a200"/>
 <text x="596" y="490.0" font-size="16" fill="#202124">Concerns voiced in P&amp;Z minutes</text>
 <circle cx="582" cy="507.0" r="3.5" fill="#e8a200"/>
-<text x="596" y="512.0" font-size="16" fill="#202124">Inland Wetlands minutes; state (DEEP) wetlands reports</text>
+<text x="596" y="512.0" font-size="16" fill="#202124">Inland Wetlands minutes (thin); DEEP reports not collected</text>
 <rect x="916" y="452" width="148" height="20" rx="10" fill="#ffffff" stroke="#e8a200" stroke-width="1.5"/>
 <text x="990.0" y="466" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8a5a00" letter-spacing="0.6">PARTLY COLLECTED</text>
 <g filter="url(#sh)"><rect x="40" y="566" width="380" height="74" rx="12" fill="#1a73e8"/></g>
@@ -104,36 +104,34 @@
 <line x1="426" y1="811.0" x2="554" y2="811.0" stroke="#bdc1c6" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#right)"/>
 <g filter="url(#sh)"><rect x="560" y="774" width="520" height="74" rx="12" fill="#f1f3f4" stroke="#9aa0a6" stroke-width="2"/></g>
 <circle cx="582" cy="808.0" r="3.5" fill="#9aa0a6"/>
-<text x="596" y="813.0" font-size="16" fill="#202124">CT Judicial Branch court case look-up</text>
+<text x="596" y="813.0" font-size="16" fill="#202124">CT court case look-up (site bars automated access)</text>
 <rect x="918" y="764" width="146" height="20" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
 <text x="991.0" y="778" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5f6368" letter-spacing="0.6">NOT COLLECTED YET</text>
-<g filter="url(#sh)"><rect x="40" y="878" width="380" height="74" rx="12" fill="#9aa0a6"/></g>
+<g filter="url(#sh)"><rect x="40" y="878" width="380" height="74" rx="12" fill="#e8a200"/></g>
 <circle cx="80" cy="915.0" r="22" fill="#ffffff"/>
-<text x="80" y="923.0" text-anchor="middle" font-size="22" font-weight="700" fill="#5f6368">8</text>
+<text x="80" y="923.0" text-anchor="middle" font-size="22" font-weight="700" fill="#8a5a00">8</text>
 <text x="116" y="910.0" font-size="23" font-weight="700" fill="#ffffff">Permit</text>
 <text x="116" y="934.0" font-size="15" fill="#ffffff" fill-opacity="0.92">Did approvals become permits</text>
 <polygon points="225.0,956 235.0,956 235.0,965 244.0,965 230.0,978 216.0,965 225.0,965" fill="#5f6368"/>
 <line x1="426" y1="915.0" x2="554" y2="915.0" stroke="#bdc1c6" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#right)"/>
-<g filter="url(#sh)"><rect x="560" y="878" width="520" height="74" rx="12" fill="#f1f3f4" stroke="#9aa0a6" stroke-width="2"/></g>
-<circle cx="582" cy="901.0" r="3.5" fill="#9aa0a6"/>
-<text x="596" y="906.0" font-size="16" fill="#202124">Shelton permit portal (OpenGov)</text>
-<circle cx="582" cy="923.0" r="3.5" fill="#9aa0a6"/>
-<text x="596" y="928.0" font-size="16" fill="#202124">State and Census permit counts</text>
-<rect x="918" y="868" width="146" height="20" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
-<text x="991.0" y="882" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5f6368" letter-spacing="0.6">NOT COLLECTED YET</text>
-<g filter="url(#sh)"><rect x="40" y="982" width="380" height="74" rx="12" fill="#9aa0a6"/></g>
+<g filter="url(#sh)"><rect x="560" y="878" width="520" height="74" rx="12" fill="#fef7e0" stroke="#e8a200" stroke-width="2"/></g>
+<circle cx="582" cy="912.0" r="3.5" fill="#e8a200"/>
+<text x="596" y="917.0" font-size="16" fill="#202124">State permit counts (collected); permit portal (not reachable)</text>
+<rect x="916" y="868" width="148" height="20" rx="10" fill="#ffffff" stroke="#e8a200" stroke-width="1.5"/>
+<text x="990.0" y="882" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8a5a00" letter-spacing="0.6">PARTLY COLLECTED</text>
+<g filter="url(#sh)"><rect x="40" y="982" width="380" height="74" rx="12" fill="#e8a200"/></g>
 <circle cx="80" cy="1019.0" r="22" fill="#ffffff"/>
-<text x="80" y="1027.0" text-anchor="middle" font-size="22" font-weight="700" fill="#5f6368">9</text>
+<text x="80" y="1027.0" text-anchor="middle" font-size="22" font-weight="700" fill="#8a5a00">9</text>
 <text x="116" y="1014.0" font-size="23" font-weight="700" fill="#ffffff">Built</text>
 <text x="116" y="1038.0" font-size="15" fill="#ffffff" fill-opacity="0.92">Were the homes built</text>
 <line x1="426" y1="1019.0" x2="554" y2="1019.0" stroke="#bdc1c6" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round" marker-end="url(#right)"/>
-<g filter="url(#sh)"><rect x="560" y="982" width="520" height="74" rx="12" fill="#f1f3f4" stroke="#9aa0a6" stroke-width="2"/></g>
-<circle cx="582" cy="1005.0" r="3.5" fill="#9aa0a6"/>
-<text x="596" y="1010.0" font-size="16" fill="#202124">Statewide parcel and assessor layers</text>
-<circle cx="582" cy="1027.0" r="3.5" fill="#9aa0a6"/>
-<text x="596" y="1032.0" font-size="16" fill="#202124">Aerial imagery and building footprints</text>
-<rect x="918" y="972" width="146" height="20" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
-<text x="991.0" y="986" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5f6368" letter-spacing="0.6">NOT COLLECTED YET</text>
+<g filter="url(#sh)"><rect x="560" y="982" width="520" height="74" rx="12" fill="#fef7e0" stroke="#e8a200" stroke-width="2"/></g>
+<circle cx="582" cy="1005.0" r="3.5" fill="#e8a200"/>
+<text x="596" y="1010.0" font-size="16" fill="#202124">Statewide parcel and assessor records (collected)</text>
+<circle cx="582" cy="1027.0" r="3.5" fill="#e8a200"/>
+<text x="596" y="1032.0" font-size="16" fill="#202124">Aerial imagery (not collected)</text>
+<rect x="916" y="972" width="148" height="20" rx="10" fill="#ffffff" stroke="#e8a200" stroke-width="1.5"/>
+<text x="990.0" y="986" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8a5a00" letter-spacing="0.6">PARTLY COLLECTED</text>
 <text x="40" y="1099" font-size="14" fill="#5f6368">Colour shows how much of that phase has real data in the tracker today (Shelton pilot):</text>
 <rect x="600" y="1085" width="18" height="18" rx="4" fill="#1a73e8"/>
 <text x="626" y="1099" font-size="14" fill="#202124">Data collected</text>

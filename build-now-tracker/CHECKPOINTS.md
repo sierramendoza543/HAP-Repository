@@ -3,6 +3,34 @@
 Honest log of the autonomous build. Each entry: what exists, how I checked it, what is weak.
 Newest first. Branch: `build-now-tracker`. Plan: `../plans/build-phases-shelton.md`.
 
+## CP9: Wetlands minutes parsed
+**What was there:** 14 files in the wetlands folder, but only 9 are real meeting minutes (4 are
+cancellation notices, 1 is P&Z minutes filed in the wrong folder). Three of the real ones were scans
+that came out as garbage because the pages are rotated 90 degrees; a new orientation-aware OCR step
+(`scripts/reocr.ts`) fixed them (e.g. 4,114 readable words from a 12-page file that had none).
+
+**Built:** `scripts/lib/wetlands.ts` reads application headings and the commission's motions in four
+wordings, with voice votes. Wetlands applications are now records in `data/shelton/wetlands.json`
+(12 housing-related applications, 5 approved there), with quotes verified like every other record,
+and they are linked to P&Z / ZBA records at the same street address (10 P&Z records now carry a link;
+matches are unverified). They appear on the Reviews phase and on project pages, and the trace system
+understands them as a record set.
+
+**Bugs I found in my own output while doing this (all fixed, with tests, now 33 passing):**
+- a street number before "Apartments" was read as a unit count ("301 Old Bridgeport Avenue
+  Apartments" became 301 units);
+- one application's paragraph ran into the next one's, borrowing its unit count;
+- "30 apartment buildings" and "MAP 47 - LOT 75" were read as unit counts;
+- the address matcher linked Oak Hill Estates (390 *Shelton* Ave) to a *Long Hill* Ave project, so
+  matches now need the same street number AND street name;
+- a mixed-use project (40 homes plus an office and a supermarket) was dropped as non-housing.
+The housing fix also added one P&Z record that had been missed (pzc:20-02, 5 units): 96 records now.
+
+**Honest limits:** the city posts minutes for only about 9 wetlands meetings in 6.5 years, so most
+wetlands applications have no recorded outcome, and absence here says little about what the
+commission did. The agendas (34) were collected but are not parsed. State (DEEP) wetlands reports
+are not collected. Same-address links are a heuristic.
+
 ## CP8: Collecting the missing data sources
 Asked to collect every source that was marked "not collected yet". What happened, source by source:
 
@@ -10,7 +38,7 @@ Asked to collect every source that was marked "not collected yet". What happened
 |---|---|---|
 | State permit counts (DECD, data.ct.gov) | **Collected**: all 170 towns, 1990-2025 | Open data, no login |
 | Statewide parcel / CAMA records | **Collected** for Shelton: 2022, 2024, 2025, 2026 (about 16.5k parcels each) | Open data. Owner, mailing and sale-party columns deliberately not requested (private individuals). 2023 file has a different layout and was skipped |
-| Inland Wetlands minutes and agendas | **Collected**: 14 minutes (5 scanned), 34 agendas, 2020-2026 | Same Shelton site. **Not parsed yet**, so wetlands decisions are not in the pipeline. 2 more files are not PDFs (likely Word) and were not collected |
+| Inland Wetlands minutes and agendas | **Collected and parsed** (see CP9): 9 real minutes, 34 agendas (not parsed) | Same Shelton site. 2 more files are not PDFs (likely Word) and were not collected |
 | Legal notices of decision | Already collected (P&Z 9, ZBA 20) | Not parsed yet |
 | Court case look-up (CT Judicial Branch) | **Not collected** | The site's robots.txt disallows all automated access except legal notices. I will not scrape it. Needs a manual lookup, a records request, or a data-sharing agreement |
 | Shelton permit portal (OpenGov) | **Not collected** | The portal address redirected to an unrelated status page. Needs checking in a real browser, or a records request for the application log |
