@@ -159,8 +159,22 @@ export default async function PhasePage({ params }: { params: Promise<{ town: st
           </Link>
         ))}
       </div>
-      <div className="qbox">
-        <b>Question this phase answers:</b> {info.question} &nbsp; <span className={`chip ${statusClass}`}>{statusLabel}</span>
+      <div className="card" style={{ marginBottom: 16 }}>
+        <div className="ch">
+          About this phase <span className="r"><span className={`chip ${statusClass}`}>{statusLabel}</span></span>
+        </div>
+        <div className="cb">
+          <p style={{ margin: "0 0 10px" }}>{info.intro}</p>
+          <p style={{ margin: "0 0 6px" }}>
+            <b>Question it answers:</b> {info.question}
+          </p>
+          <div className="sm mut" style={{ marginTop: 8 }}>What the tracker measures here</div>
+          <ul style={{ margin: "4px 0 0", paddingLeft: 20 }}>
+            {info.measures.map((m) => (
+              <li key={m}>{m}</li>
+            ))}
+          </ul>
+        </div>
       </div>
       {body}
       {info.missing && (
