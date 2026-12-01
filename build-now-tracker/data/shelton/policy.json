@@ -1,0 +1,145 @@
+[
+ {
+  "key": "pzc:24-30",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-30",
+  "name": "Application #24-30, Steve Bellis for Stephen Shapiro, proposal to amend the Shel",
+  "address": null,
+  "type": "Multifamily (5+)",
+  "units": 40,
+  "unitsEvidence": "EV-00285",
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-01-22",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 7,
+  "continuances": 1,
+  "events": [
+   "E-00160",
+   "E-00161",
+   "E-00162",
+   "E-00163",
+   "E-00164",
+   "E-00165",
+   "E-00166",
+   "E-00167"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected"
+  ]
+ },
+ {
+  "key": "pzc:czc:2024-06-12:proposal of the shelton planning zoning commission to amend ",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "Proposal of the Shelton Planning & Zoning Commission to amend Shelton Zoning Reg",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-06-12",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 0,
+  "continuances": 0,
+  "events": [
+   "E-00225"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:czc:2024-07-24:proposal of the shelton planning zoning commission to amend ",
+  "board": "Planning & Zoning Commission",
+  "appNumber": null,
+  "name": "Proposal of the Shelton Planning & Zoning Commission to amend Shelton Zoning Reg",
+  "address": null,
+  "type": "ADU / in-law",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2024-07-24",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 1,
+  "continuances": 0,
+  "events": [
+   "E-00222"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:24-16",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "24-16",
+  "name": "Initiation of Application #24-16, Dominick Thomas for Daybreak Ridge LLC., for a",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Withdrawn",
+  "firstDate": "2024-08-28",
+  "decisionDate": "2024-12-11",
+  "daysToDecision": 105,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00193",
+   "E-00194",
+   "E-00195",
+   "E-00196",
+   "E-00197",
+   "E-00198",
+   "E-00199"
+  ],
+  "reasons": [
+   {
+    "code": "Affordable housing",
+    "who": "commission",
+    "evidence": "EV-00347"
+   }
+  ],
+  "flags": [
+   "no unit count found in minutes"
+  ]
+ },
+ {
+  "key": "pzc:25-17",
+  "board": "Planning & Zoning Commission",
+  "appNumber": "25-17",
+  "name": "Appl. #25-17, Robert Bellitto for TJ Donohue for a Text amendment to Schedule A,",
+  "address": null,
+  "type": "Housing, type unclear",
+  "units": null,
+  "unitsEvidence": null,
+  "affordableNote": null,
+  "outcome": "Unknown",
+  "firstDate": "2025-08-13",
+  "decisionDate": null,
+  "daysToDecision": null,
+  "hearingSessions": 2,
+  "continuances": 0,
+  "events": [
+   "E-00126",
+   "E-00127"
+  ],
+  "reasons": [],
+  "flags": [
+   "no decision found in the minutes collected",
+   "no unit count found in minutes"
+  ]
+ }
+]

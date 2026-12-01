@@ -1,0 +1,199 @@
+/**
+ * Builds the Shelton pipeline data from collected minutes:
+ *   data/shelton/evidence.json  verbatim quotes, each checked against the document text
+ *   data/shelton/events.json    one event per motion or hearing mention
+ *   data/shelton/projects.json  one project per application, with stage dates and reasons
+ *
+ * Usage: node --experimental-strip-types --no-warnings scripts/build-projects.ts
+ */
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import type { Evidence, EventAction, Outcome, PipelineEvent, Project, ReasonQuote, SourceDocument } from "../src/lib/types.ts";
+import { norm, pageOfQuote, quoteInText, segment, type Item } from "./lib/segment.ts";
+import { eventsFromItem, type CandidateEvent } from "./lib/events.ts";
+import { addressOf, findUnits, looksLikeHousing, nameOf, typeOf } from "./lib/housing.ts";
+import { findReasons } from "./lib/reasons.ts";
+
+interface Annotation {
+  housing?: boolean; // force in or out
+  type?: Project["type"];
+  units?: number | null;
+  unitsQuote?: string;
+  name?: string;
+  note?: string;
+}
+const annPath = "data/shelton/annotations.json";
+const ann: Record<string, Annotation> = existsSync(annPath) ? JSON.parse(readFileSync(annPath, "utf8")) : {};
+
+const docs: SourceDocument[] = JSON.parse(readFileSync("data/shelton/documents.json", "utf8"));
+const docById = new Map(docs.map((d) => [d.id, d]));
+const textCache = new Map<string, string>();
+const textOf = (id: string) => {
+  if (!textCache.has(id)) textCache.set(id, readFileSync(`work/shelton/text/${id}.txt`, "utf8"));
+  return textCache.get(id)!;
+};
+
+// ---- evidence registry -------------------------------------------------------------------------
+const evidence: Evidence[] = [];
+const evIndex = new Map<string, string>();
+function ev(docId: string, quote: string): string | null {
+  const q = norm(quote);
+  if (q.length < 8) return null;
+  const k = `${docId}|${q}`;
+  const hit = evIndex.get(k);
+  if (hit) return hit;
+  const text = textOf(docId);
+  const verified = quoteInText(text, q);
+  const id = `EV-${String(evidence.length + 1).padStart(5, "0")}`;
+  evidence.push({ id, docId, page: verified ? pageOfQuote(text, q) : null, quote: q, verified });
+  evIndex.set(k, id);
+  return id;
+}
+
+// ---- gather blocks -----------------------------------------------------------------------------
+interface Block {
+  docId: string;
+  date: string;
+  item: Item;
+  events: CandidateEvent[];
+}
+const groups = new Map<string, Block[]>();
+for (const d of docs) {
+  if (d.kind !== "Minutes" || !d.date || !existsSync(`work/shelton/text/${d.id}.txt`)) continue;
+  const key = d.id.includes("-zba-") ? "zba" : "pzc";
+  for (const item of segment(textOf(d.id))) {
+    const events = eventsFromItem(item, { id: d.id, date: d.date, board: d.board, key });
+    if (!events.length) continue;
+    const appKey = events[0].appKey;
+    (groups.get(appKey) ?? groups.set(appKey, []).get(appKey)!).push({ docId: d.id, date: d.date, item, events });
+  }
+}
+
+// ---- build projects ----------------------------------------------------------------------------
+const LABEL: Record<EventAction, string> = {
+  filed: "Accepted for review", hearing_set: "Accepted for review; hearing scheduled", hearing_opened: "Public hearing opened",
+  hearing_session: "Public hearing resumed", hearing_continued: "Hearing continued", hearing_closed: "Hearing closed",
+  approved: "Approved", denied: "Denied", withdrawn: "Withdrawn", tabled: "Tabled", other: "Discussed",
+};
+const days = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000);
+
+const projects: Project[] = [];
+const policy: Project[] = [];
+const events: PipelineEvent[] = [];
+let evCount = 0;
+const lastDocDate = docs.reduce((m, d) => (d.date && d.date > m ? d.date : m), "0000");
+
+for (const [key, blocks] of groups) {
+  blocks.sort((a, b) => a.date.localeCompare(b.date));
+  const a = ann[key] ?? {};
+  const first = blocks.find((b) => !/^continuation of/i.test(b.item.heading)) ?? blocks[0];
+  if (/^applications for certificate of zoning compliance/i.test(first.item.heading)) continue;
+  const quickUnits = findUnits(`${first.item.heading} ${first.item.body.slice(0, 1800)}`);
+  const isPolicy = !quickUnits && !addressOf(first.item.heading) && !/affordable district/i.test(first.item.heading) && /^proposal of|text amendment|\bamend\w*\b[^.]{0,80}\bregulations\b|\bregulations\b[^.]{0,80}\bamend/i.test(first.item.heading);
+  const HOUSING_POLICY = /accessory|dwelling|residential|affordable|housing|multi-?family|apartment|in-law|8-30g|density|lot size|\bunits?\b/i;
+  const housing = a.housing ?? (isPolicy ? HOUSING_POLICY.test(`${first.item.heading} ${first.item.body.slice(0, 1200)}`) : blocks.some((b) => looksLikeHousing(b.item.heading, b.item.body.slice(0, 1500))));
+  if (!housing) continue;
+  const board = docById.get(first.docId)!.board;
+  const appNumber = first.events[0].appNumber;
+
+  // Units: stated in the heading or early body text of the first appearance, else any appearance.
+  let unitsEv: string | null = null;
+  let units: number | null = null;
+  if (a.units !== undefined) {
+    units = a.units;
+    if (a.unitsQuote) unitsEv = ev(first.docId, a.unitsQuote);
+  } else {
+    for (const b of [first, ...blocks]) {
+      const f = findUnits(`${b.item.heading} ${b.item.body.slice(0, 1800)}`);
+      if (f) {
+        units = f.units;
+        unitsEv = ev(b.docId, f.quote);
+        break;
+      }
+    }
+  }
+  const type = a.type ?? typeOf(first.item.heading, first.item.body, units);
+  const address = addressOf(first.item.heading);
+  const name = a.name ?? [nameOf(first.item.heading), address].filter(Boolean).join(", ") ?? first.item.heading.slice(0, 60);
+
+  // Events
+  const evIds: string[] = [];
+  const seenEv = new Set<string>();
+  for (const b of blocks) {
+    for (const ce of b.events) {
+      const dedupe = `${ce.date}|${ce.action}|${ce.motionText}`;
+      if (seenEv.has(dedupe)) continue;
+      seenEv.add(dedupe);
+      const evidenceIds = [ev(b.docId, b.item.heading), ce.motionText ? ev(b.docId, ce.motionText) : null, ce.voteText ? ev(b.docId, ce.voteText) : null].filter(Boolean) as string[];
+      const pe: PipelineEvent = {
+        id: `E-${String(++evCount).padStart(5, "0")}`,
+        projectKey: key,
+        docId: b.docId,
+        date: ce.date,
+        action: ce.action as EventAction,
+        label: LABEL[ce.action as EventAction] + (ce.yes !== null ? ` (${ce.yes}–${ce.no})` : "") + (ce.result === "failed" ? " — motion failed" : ""),
+        evidence: evidenceIds,
+        vote: ce.voteText && ce.result ? { text: ce.voteText, yes: ce.yes, no: ce.no, result: ce.result } : null,
+      };
+      events.push(pe);
+      evIds.push(pe.id);
+    }
+  }
+  const mine = events.filter((e) => e.projectKey === key);
+
+  // Outcome
+  const decisive = [...mine].reverse().find(
+    (e) => (e.action === "approved" && e.vote?.result !== "failed") || (e.action === "denied" && e.vote?.result === "passed") || e.action === "withdrawn" || (e.action === "approved" && e.vote?.result === "failed"),
+  );
+  let outcome: Outcome = "Open";
+  const flags: string[] = [];
+  if (decisive) {
+    outcome = decisive.action === "approved" && decisive.vote?.result !== "failed" ? "Approved" : decisive.action === "withdrawn" ? "Withdrawn" : "Denied";
+    if (decisive.action === "approved" && decisive.vote?.result === "failed") flags.push("motion to approve failed");
+  }
+  const lastEvent = mine[mine.length - 1];
+  if (outcome === "Open" && lastEvent?.date && days(lastEvent.date, lastDocDate) > 400) {
+    outcome = "Unknown";
+    flags.push("no decision found in the minutes collected");
+  }
+  if (units === null) flags.push("no unit count found in minutes");
+  if (a.note) flags.push(a.note);
+
+  // Dates
+  const dates = mine.map((e) => e.date).filter(Boolean) as string[];
+  const firstDate = dates[0] ?? null;
+  const decisionDate = decisive?.date ?? null;
+  const hearingDates = new Set(mine.filter((e) => ["hearing_opened", "hearing_session", "hearing_continued", "hearing_closed"].includes(e.action)).map((e) => e.date));
+
+  // Reasons (auto-detected sentences from the deliberation text)
+  const reasons: ReasonQuote[] = [];
+  const seenReason = new Set<string>();
+  for (const b of blocks) {
+    for (const r of findReasons(b.item.body)) {
+      const id = ev(b.docId, r.sentence);
+      if (!id || seenReason.has(id + r.code)) continue;
+      seenReason.add(id + r.code);
+      reasons.push({ code: r.code, who: r.who, evidence: id });
+    }
+  }
+
+  (isPolicy ? policy : projects).push({
+    key, board, appNumber, name: name || first.item.heading.slice(0, 80), address, type, units, unitsEvidence: unitsEv,
+    affordableNote: null, outcome, firstDate, decisionDate,
+    daysToDecision: firstDate && decisionDate ? days(firstDate, decisionDate) : null,
+    hearingSessions: hearingDates.size, continuances: mine.filter((e) => e.action === "hearing_continued").length,
+    events: mine.map((e) => e.id), reasons: reasons.slice(0, 40), flags,
+  });
+}
+projects.sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""));
+policy.sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""));
+
+writeFileSync("data/shelton/evidence.json", JSON.stringify(evidence, null, 1));
+writeFileSync("data/shelton/events.json", JSON.stringify(events, null, 1));
+writeFileSync("data/shelton/projects.json", JSON.stringify(projects, null, 1));
+writeFileSync("data/shelton/policy.json", JSON.stringify(policy, null, 1));
+
+const bad = evidence.filter((e) => !e.verified).length;
+const out: Record<string, number> = {};
+for (const p of projects) out[p.outcome] = (out[p.outcome] ?? 0) + 1;
+console.log(`policy items: ${policy.length}; projects: ${projects.length}, events: ${events.length}, evidence: ${evidence.length} (unverified: ${bad})`);
+console.log("outcomes:", out);

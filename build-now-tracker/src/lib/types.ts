@@ -25,6 +25,8 @@ export interface SourceDocument {
   /** Relative path under /public if the file is mirrored for the viewer. */
   mirror: string | null;
   ocr: boolean;
+  /** Words of extracted text (a near-zero count on a long file means a scan that needs OCR). */
+  words: number;
 }
 
 export type Board = "Planning & Zoning Commission" | "Zoning Board of Appeals" | "Inland Wetlands" | "Dataset";
@@ -65,4 +67,64 @@ export interface Scoreboard {
   cutoff: number;
   inputs: ScoreInput[];
   sheet: { file: string; sheetName: string; row: number };
+}
+
+// ---------------------------------------------------------------------------------------------
+// Pipeline data
+// ---------------------------------------------------------------------------------------------
+
+export type EventAction =
+  | "filed"
+  | "hearing_set"
+  | "hearing_opened"
+  | "hearing_session"
+  | "hearing_continued"
+  | "hearing_closed"
+  | "approved"
+  | "denied"
+  | "withdrawn"
+  | "tabled"
+  | "other";
+
+export interface PipelineEvent {
+  id: string; // "EV-00123"
+  projectKey: string;
+  docId: string;
+  date: string | null;
+  action: EventAction;
+  /** One-line description shown in timelines. */
+  label: string;
+  /** Evidence rows backing this event (heading, motion, vote). */
+  evidence: string[];
+  vote: { text: string; yes: number | null; no: number | null; result: "passed" | "failed" } | null;
+}
+
+export type ProjectType = "ADU / in-law" | "Lot split / subdivision" | "Single-family" | "2–4 units" | "Multifamily (5+)" | "Housing, type unclear";
+export type Outcome = "Approved" | "Denied" | "Withdrawn" | "Open" | "Unknown";
+
+export interface ReasonQuote {
+  code: string; // from the reason codebook
+  who: "commission" | "public" | "staff";
+  evidence: string; // evidence id
+}
+
+export interface Project {
+  key: string; // "pzc:23-13"
+  board: Board;
+  appNumber: string | null;
+  name: string; // short human label, e.g. 'Fountain Square, 745-795 Bridgeport Avenue'
+  address: string | null;
+  type: ProjectType;
+  units: number | null;
+  unitsEvidence: string | null; // evidence id
+  affordableNote: string | null;
+  outcome: Outcome;
+  firstDate: string | null;
+  decisionDate: string | null;
+  daysToDecision: number | null;
+  hearingSessions: number; // meetings at which the hearing was opened, continued or resumed
+  continuances: number;
+  events: string[]; // event ids, in date order
+  reasons: ReasonQuote[];
+  flags: string[]; // honest caveats, e.g. "no unit count in minutes"
 }

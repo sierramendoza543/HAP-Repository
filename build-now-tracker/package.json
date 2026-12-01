@@ -8,7 +8,9 @@
     "start": "next start -p 3320",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "node --experimental-strip-types --test scripts/*.test.ts"
+    "test": "node --experimental-strip-types --test scripts/*.test.ts",
+    "collect:shelton": "node --experimental-strip-types --no-warnings scripts/collect-shelton.ts",
+    "build:scoreboard": "node --experimental-strip-types --no-warnings scripts/build-scoreboard.ts"
   },
   "dependencies": {
     "next": "16.4.6",
