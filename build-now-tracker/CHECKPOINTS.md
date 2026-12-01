@@ -10,12 +10,12 @@ against the raw minutes lines (verdicts in `data/shelton/audit.json`; sheet gene
 
 | Verdict | Count |
 |---|---|
-| Correct (outcome, units, dates as far as checkable) | 24 |
-| Error (at least one wrong field) | 8 |
-| Unverifiable from the minutes alone | 7 |
+| Correct (outcome, units, dates as far as checkable) | 27 |
+| Error (at least one wrong field) | 7 |
+| Unverifiable from the minutes alone | 5 |
 | Uncertain (conflicting dates) | 1 |
 
-**Errors by kind:** 4 outcome missed (the project was decided but shows Unknown/Open: 22-25, 22-15,
+**Errors by kind** (7 records; 24-18 had two problems): 4 outcome missed (the project was decided but shows Unknown/Open: 22-25, 22-15,
 24-18, 26-04); 1 wrong decision date (26-15, a bond approval); 1 not a housing project (24-18,
 a text amendment); 1 wrong units (ADU "400" from a permit number); 1 non-application counted
 (an ADU discussion). **Zero wrong outcomes among the records labelled Approved, Denied or
