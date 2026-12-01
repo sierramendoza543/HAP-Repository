@@ -12,7 +12,8 @@
     "collect:shelton": "node --experimental-strip-types --no-warnings scripts/collect-shelton.ts",
     "build:scoreboard": "node --experimental-strip-types --no-warnings scripts/build-scoreboard.ts",
     "build:projects": "node --experimental-strip-types --no-warnings scripts/build-projects.ts",
-    "crawl": "node --experimental-strip-types --no-warnings scripts/crawl.ts"
+    "crawl": "node --experimental-strip-types --no-warnings scripts/crawl.ts",
+    "trace:check": "node --experimental-strip-types --no-warnings scripts/trace-check.ts"
   },
   "dependencies": {
     "next": "16.4.6",

@@ -1,7 +1,9 @@
+import Link from "next/link";
 import { pct } from "@/lib/format";
+import { traceHref } from "@/lib/traceLink";
 
 /** Annualized growth in the prior and current windows, with the growth needed to sit on the line. */
-export default function GrowthBars({ prior, current, needed }: { prior: number; current: number; needed: number }) {
+export default function GrowthBars({ prior, current, needed, town }: { prior: number; current: number; needed: number; town: string }) {
   const max = Math.max(Math.abs(prior), Math.abs(current), Math.abs(needed), 0.001) * 1.25;
   const H = 150;
   const y0 = 170; // baseline for zero
@@ -20,16 +22,22 @@ export default function GrowthBars({ prior, current, needed }: { prior: number; 
       <text x="345" y="228" textAnchor="middle" fontSize="13" fill="#5f6368">
         2020–2024
       </text>
-      <text x="155" y={bar(prior) + (prior >= 0 ? 20 : -8)} textAnchor="middle" fontSize="13" fill="#174ea6">
-        {pct(prior)}/yr
-      </text>
-      <text x="345" y={bar(current) + (current >= 0 ? 20 : -8)} textAnchor="middle" fontSize="13" fill="#fff">
-        {pct(current)}/yr
-      </text>
+      <Link href={traceHref(town, "score:gprior")}>
+        <text x="155" y={bar(prior) + (prior >= 0 ? 20 : -8)} textAnchor="middle" fontSize="13" fill="#174ea6" textDecoration="underline" style={{ cursor: "pointer" }}>
+          {pct(prior)}/yr
+        </text>
+      </Link>
+      <Link href={traceHref(town, "score:gcurrent")}>
+        <text x="345" y={bar(current) + (current >= 0 ? 20 : -8)} textAnchor="middle" fontSize="13" fill="#fff" textDecoration="underline" style={{ cursor: "pointer" }}>
+          {pct(current)}/yr
+        </text>
+      </Link>
       <line x1="40" y1="246" x2="70" y2="246" stroke="#d93025" strokeDasharray="5 4" />
-      <text x="78" y="250" fontSize="12" fill="#5f6368">
-        growth needed to sit exactly on the line: {pct(needed)}/yr
-      </text>
+      <Link href={traceHref(town, "score:gneeded")}>
+        <text x="78" y="250" fontSize="12" fill="#5f6368" textDecoration="underline" style={{ cursor: "pointer" }}>
+          growth needed to sit exactly on the line: {pct(needed)}/yr
+        </text>
+      </Link>
     </svg>
   );
 }

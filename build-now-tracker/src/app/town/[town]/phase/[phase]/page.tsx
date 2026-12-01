@@ -6,6 +6,8 @@ import { decidedShare, eventsByProject, funnel, hadHearing, histogram, isFullPro
 import { getTown } from "@/lib/towns";
 import { PageHead } from "@/components/ui";
 import { BarList, SplitBar } from "@/components/viz";
+import { Num } from "@/components/Num";
+import { ratioId, setId } from "@/lib/traceLink";
 import type { Project } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -39,13 +41,13 @@ export default async function PhasePage({ params }: { params: Promise<{ town: st
         <div className="card">
           <div className="ch">Applications by type</div>
           <div className="cb">
-            <BarList total={projects.length} rows={[...types].sort((a, b) => b[1].length - a[1].length).map(([k, v]) => ({ label: k, n: v.length }))} />
+            <BarList town={town} totalSpec="cohort=all" total={projects.length} rows={[...types].sort((a, b) => b[1].length - a[1].length).map(([k, v]) => ({ label: k, n: v.length, spec: `cohort=all&type=${k}` }))} />
           </div>
         </div>
         <div className="card">
           <div className="ch">Applications by year first on record</div>
           <div className="cb">
-            <BarList total={cohort.length} rows={[...years].sort().map(([y, n]) => ({ label: y, n }))} />
+            <BarList town={town} totalSpec="cohort=full" total={cohort.length} rows={[...years].sort().map(([y, n]) => ({ label: y, n, spec: `cohort=full&year=${y}` }))} />
             <p className="sm mut">The first year of the collection may be incomplete.</p>
           </div>
         </div>
@@ -62,15 +64,15 @@ export default async function PhasePage({ params }: { params: Promise<{ town: st
         <div className="card">
           <div className="ch">Continuances per application that reached a hearing</div>
           <div className="cb">
-            <BarList total={heard.length} rows={conts.map((v, i) => ({ label: i === 3 ? "3 or more" : `${i} continuance${i === 1 ? "" : "s"}`, n: v.length }))} />
+            <BarList town={town} totalSpec="cohort=full&hearing=1" total={heard.length} rows={conts.map((v, i) => ({ label: i === 3 ? "3 or more" : `${i} continuance${i === 1 ? "" : "s"}`, n: v.length, spec: `cohort=full&hearing=1&cont=${i}` }))} />
           </div>
         </div>
         <div className="card">
           <div className="ch">Days from first appearance to decision</div>
           <div className="cb">
-            <BarList total={days.length} rows={labels.map((l, i) => ({ label: l, n: h[i] }))} />
+            <BarList town={town} totalSpec="cohort=full&hearing=1&days=0-" total={days.length} rows={labels.map((l, i) => ({ label: l, n: h[i], spec: `cohort=full&hearing=1&days=${[0, 30, 60, 90, 120, 180, 270][i]}-${[30, 60, 90, 120, 180, 270, ""][i]}` }))} />
             <p className="sm mut">
-              {days.length} applications; median {median(days.map((p) => p.daysToDecision as number)) ?? "n/a"} days. Measured from the first minutes that mention the
+              <Num town={town} id={setId("cohort=full&hearing=1&days=0-")}>{days.length}</Num> applications; median <Num town={town} id="median:days:cohort=full&hearing=1&days=0-">{median(days.map((p) => p.daysToDecision as number)) ?? "n/a"} days</Num>. Measured from the first minutes that mention the
               application, which can be later than the actual filing date.
             </p>
           </div>
@@ -86,18 +88,26 @@ export default async function PhasePage({ params }: { params: Promise<{ town: st
     body = (
       <div className="row r11">
         <div className="card">
-          <div className="ch">Outcomes ({cohort.length} applications)</div>
+          <div className="ch">Outcomes (<Num town={town} id={setId("cohort=full")}>{cohort.length}</Num> applications)</div>
           <div className="cb">
-            <SplitBar parts={[{ label: "Approved", n: c.approved, color: "#34a853" }, { label: "Denied", n: c.denied, color: "#ea4335" }, { label: "Withdrawn", n: c.withdrawn, color: "#fbbc04" }, { label: "Still open", n: c.open, color: "#4285f4" }, { label: "No decision in minutes", n: c.unknown, color: "#bdc1c6" }]} />
+            <SplitBar town={town} parts={[{ label: "Approved", n: c.approved, color: "#34a853", spec: "cohort=full&outcome=Approved" }, { label: "Denied", n: c.denied, color: "#ea4335", spec: "cohort=full&outcome=Denied" }, { label: "Withdrawn", n: c.withdrawn, color: "#fbbc04", spec: "cohort=full&outcome=Withdrawn" }, { label: "Still open", n: c.open, color: "#4285f4", spec: "cohort=full&outcome=Open" }, { label: "No decision in minutes", n: c.unknown, color: "#bdc1c6", spec: "cohort=full&outcome=Unknown" }]} />
             <p className="sm mut">
-              {share ? `Of ${share.n} decided: ${Math.round(share.approved * 100)}% approved, ${Math.round(share.denied * 100)}% denied, ${Math.round(share.withdrawn * 100)}% withdrawn.` : `Only ${f[2].keys.length} decided, below the ${10} needed to show percentages.`}
+              {share ? (
+                <>
+                  Of <Num town={town} id={setId("cohort=full&decided=1")}>{share.n}</Num> decided: <Num town={town} id={ratioId("cohort=full&outcome=Approved", "cohort=full&decided=1")}>{Math.round(share.approved * 100)}%</Num> approved, <Num town={town} id={ratioId("cohort=full&outcome=Denied", "cohort=full&decided=1")}>{Math.round(share.denied * 100)}%</Num> denied, <Num town={town} id={ratioId("cohort=full&outcome=Withdrawn", "cohort=full&decided=1")}>{Math.round(share.withdrawn * 100)}%</Num> withdrawn.
+                </>
+              ) : (
+                <>
+                  Only <Num town={town} id={setId("cohort=full&decided=1")}>{f[2].keys.length}</Num> decided, below the <Num town={town} id="method:min-n">10</Num> needed to show percentages.
+                </>
+              )}
             </p>
           </div>
         </div>
         <div className="card">
           <div className="ch">Commission concerns on denied or withdrawn applications</div>
           <div className="cb">
-            {tally.length ? <BarList total={stopped.length} rows={tally.map((x) => ({ label: x.code, n: x.projects.length }))} /> : <p>No concerns detected.</p>}
+            {tally.length ? <BarList town={town} totalSpec="cohort=full&outcome=Denied,Withdrawn" total={stopped.length} rows={tally.map((x) => ({ label: x.code, n: x.projects.length, spec: `cohort=full&outcome=Denied,Withdrawn&reason=${x.code}|commission` }))} /> : <p>No concerns detected.</p>}
             <p className="sm mut">Auto-detected from commissioners’ statements in the minutes. Open a project to read the quotes.</p>
           </div>
         </div>
@@ -132,7 +142,7 @@ export default async function PhasePage({ params }: { params: Promise<{ town: st
       <div className="card">
         <div className="ch">Applications where a review-type concern was voiced at the commission</div>
         <div className="cb">
-          <BarList total={cohort.length} rows={merged.map((m) => ({ label: m.code, n: m.n }))} />
+          <BarList town={town} totalSpec="cohort=full" total={cohort.length} rows={merged.map((m) => ({ label: m.code, n: m.n, spec: `cohort=full&reasoncode=${m.code}` }))} />
           <p className="sm mut">Counts applications with at least one detected sentence. These are statements at P&amp;Z, not the outside agencies’ own decisions.</p>
         </div>
       </div>

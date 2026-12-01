@@ -4,6 +4,7 @@ import { getDocuments, getEvents, getEvidenceList, getProjectBySlug } from "@/li
 import { getTown } from "@/lib/towns";
 import { PageHead } from "@/components/ui";
 import { EvLink } from "@/components/viz";
+import { Num } from "@/components/Num";
 
 const OUT_CLASS: Record<string, string> = { Approved: "c-green", Denied: "c-red", Withdrawn: "c-amber", Open: "c-blue", Unknown: "c-gray" };
 const STEPS = [
@@ -32,7 +33,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ town: 
       <PageHead
         crumbs={[["Portfolio", "/"], [t.name, `/town/${town}`], ["Projects", `/town/${town}/projects`], [p.appNumber ? `#${p.appNumber}` : p.name.slice(0, 40)]]}
         title={p.name}
-        sub={<><span className={`chip ${OUT_CLASS[p.outcome]}`}>{p.outcome}</span> &nbsp; {p.type} · {p.units === null ? "number of homes not stated" : `${p.units} homes`}{p.unitsEvidence && <> · {<EvLink town={town} id={p.unitsEvidence}>source</EvLink>}</>}</>}
+        sub={<><span className={`chip ${OUT_CLASS[p.outcome]}`}>{p.outcome}</span> &nbsp; {p.type} · {p.units === null ? "number of homes not stated" : <><Num town={town} id={`proj:units:${p.key}`}>{p.units}</Num> homes</>}{p.unitsEvidence && <> · {<EvLink town={town} id={p.unitsEvidence}>source</EvLink>}</>}</>}
       />
       {p.flags.length > 0 && (
         <div className="qbox" style={{ background: "var(--amber-l)", color: "var(--amber)" }}>
@@ -56,8 +57,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ town: 
           </div>
           <p className="sm mut" style={{ marginBottom: 0 }}>
             {p.firstDate && <>First on record {p.firstDate}. </>}
-            {p.daysToDecision !== null && <>Decision {p.daysToDecision} days later. </>}
-            {p.hearingSessions > 0 && <>{p.hearingSessions} meeting{p.hearingSessions === 1 ? "" : "s"} with hearing activity, {p.continuances} continuance{p.continuances === 1 ? "" : "s"}.</>}
+            {p.daysToDecision !== null && <>Decision <Num town={town} id={`proj:days:${p.key}`}>{p.daysToDecision} days</Num> later. </>}
+            {p.hearingSessions > 0 && <><Num town={town} id={`proj:sessions:${p.key}`}>{p.hearingSessions}</Num> meeting{p.hearingSessions === 1 ? "" : "s"} with hearing activity, <Num town={town} id={`proj:cont:${p.key}`}>{p.continuances}</Num> continuance{p.continuances === 1 ? "" : "s"}.</>}
           </p>
         </div>
       </div>

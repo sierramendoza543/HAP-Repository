@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Stage } from "@/lib/stats";
+import { SET, ratioId, setId } from "@/lib/traceLink";
+import { Num } from "./Num";
 
 export const EvLink = ({ town, id, children }: { town: string; id: string; children?: ReactNode }) => (
   <Link className="ev" href={`/town/${town}/evidence/${id}`} title={`Open the source for ${id}`}>
@@ -8,19 +10,37 @@ export const EvLink = ({ town, id, children }: { town: string; id: string; child
   </Link>
 );
 
-export function BarList({ rows, total, color }: { rows: Array<{ label: ReactNode; n: number; href?: string; note?: string }>; total: number; color?: string }) {
+export function BarList({
+  rows,
+  total,
+  color,
+  town,
+  totalSpec,
+}: {
+  rows: Array<{ label: ReactNode; n: number; spec?: string; note?: string }>;
+  total: number;
+  color?: string;
+  town?: string;
+  /** Query of the record set that `total` counts, so percentages can be traced. */
+  totalSpec?: string;
+}) {
   const max = Math.max(1, ...rows.map((r) => r.n));
   return (
     <div>
       {rows.map((r, i) => (
-        <div key={i} style={{ display: "grid", gridTemplateColumns: "190px 1fr 90px", gap: 12, alignItems: "center", margin: "9px 0" }}>
+        <div key={i} style={{ display: "grid", gridTemplateColumns: "190px 1fr 100px", gap: 12, alignItems: "center", margin: "9px 0" }}>
           <div>{r.label}</div>
           <div className="bar" style={{ height: 16 }}>
             <b style={{ width: `${(r.n / max) * 100}%`, background: color }} />
           </div>
           <div style={{ textAlign: "right" }}>
-            {r.href ? <Link href={r.href}>{r.n}</Link> : r.n}
-            {total > 0 && <span className="mut sm"> · {Math.round((r.n / total) * 100)}%</span>}
+            {town && r.spec ? <Num town={town} id={setId(r.spec)}>{r.n}</Num> : r.n}
+            {total > 0 && (
+              <span className="mut sm">
+                {" "}
+                · {town && r.spec && totalSpec ? <Num town={town} id={ratioId(r.spec, totalSpec)}>{Math.round((r.n / total) * 100)}%</Num> : `${Math.round((r.n / total) * 100)}%`}
+              </span>
+            )}
           </div>
         </div>
       ))}
@@ -28,7 +48,7 @@ export function BarList({ rows, total, color }: { rows: Array<{ label: ReactNode
   );
 }
 
-export function SplitBar({ parts }: { parts: Array<{ label: string; n: number; color: string }> }) {
+export function SplitBar({ parts, town }: { parts: Array<{ label: string; n: number; color: string; spec?: string }>; town?: string }) {
   const total = parts.reduce((a, p) => a + p.n, 0) || 1;
   return (
     <div>
@@ -42,7 +62,7 @@ export function SplitBar({ parts }: { parts: Array<{ label: string; n: number; c
           <span>
             <b style={{ color: p.color }}>■</b> {p.label}
           </span>
-          <span>{p.n}</span>
+          <span>{town && p.spec ? <Num town={town} id={setId(p.spec)}>{p.n}</Num> : p.n}</span>
         </div>
       ))}
     </div>
@@ -84,12 +104,24 @@ export function FunnelBand({ stages, town }: { stages: Stage[]; town: string }) 
       <div style={{ display: "grid", gridTemplateColumns: `repeat(${stages.length}, 1fr)`, textAlign: "center" }}>
         {stages.map((s, i) => {
           const prev = i ? stages[i - 1].keys.length : s.keys.length;
+          const spec = SET[s.id];
+          const prevSpec = i ? SET[stages[i - 1].id] : spec;
           return (
             <div key={s.id} style={{ padding: "4px 6px" }}>
               <div className="sm mut">{s.label}</div>
-              <div style={{ fontSize: 26 }}>{s.keys.length}</div>
+              <div style={{ fontSize: 26 }}>
+                <Num town={town} id={setId(spec)}>{s.keys.length}</Num>
+              </div>
               {i > 0 && s.id !== "decided" && (
-                <div className="sm mut">{prev > 0 ? `${Math.round((s.keys.length / prev) * 100)}% of previous` : ""}</div>
+                <div className="sm mut">
+                  {prev > 0 ? (
+                    <>
+                      <Num town={town} id={ratioId(spec, prevSpec)}>{Math.round((s.keys.length / prev) * 100)}%</Num> of previous
+                    </>
+                  ) : (
+                    ""
+                  )}
+                </div>
               )}
               {s.id === "decided" && <div className="sm mut">decision found in minutes</div>}
               {i === drop && <div className="sm" style={{ color: "var(--red)" }}>largest drop</div>}

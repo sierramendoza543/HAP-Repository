@@ -42,6 +42,16 @@ quote appears word for word in the document's extracted text and records the pag
 page then opens the real PDF and highlights it. For scanned PDFs the text comes from OCR, so the
 viewer shows the page but cannot highlight; compare by eye.
 
+## Click any number to see where it comes from
+
+Numbers with a dotted underline open a **trace page** (`/town/shelton/trace?id=...`). It shows the
+exact equation with the values plugged in, the inputs (each clickable and traced further), the
+records behind it, and full citations. Chains end at one of: a verbatim quote in a source document
+(with page, original URL, file hash and a highlighted-viewer link), a cell in the research team's
+spreadsheet, a cited statute or published source, or a stated tracker rule. Trace ids are built in
+`src/lib/trace.ts`; `npm run trace:check` (with `npm run dev` running) verifies that every
+clickable number equals the value on its trace page and that every trace page cites a source.
+
 ## Known limits
 
 - Concerns are detected by keyword matching on commissioners' sentences. Treat them as leads.

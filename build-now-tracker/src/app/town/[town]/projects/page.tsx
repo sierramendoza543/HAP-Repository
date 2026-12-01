@@ -4,6 +4,7 @@ import { getProjects, projectSlug } from "@/lib/data";
 import { getTown } from "@/lib/towns";
 import { int } from "@/lib/format";
 import { NotReady, PageHead } from "@/components/ui";
+import { Num } from "@/components/Num";
 
 const OUT_CLASS: Record<string, string> = { Approved: "c-green", Denied: "c-red", Withdrawn: "c-amber", Open: "c-blue", Unknown: "c-gray" };
 const TYPES = ["ADU / in-law", "Lot split / subdivision", "Single-family", "2–4 units", "Multifamily (5+)", "Housing, type unclear"];
@@ -84,10 +85,10 @@ export default async function Projects({ params, searchParams }: { params: Promi
                 <td><Link href={`/town/${town}/projects/${projectSlug(p.key)}`}>{p.name.slice(0, 90)}</Link>{p.appNumber && <span className="mut sm"> · #{p.appNumber}</span>}</td>
                 <td className="sm">{p.board === "Zoning Board of Appeals" ? "ZBA" : "P&Z"}</td>
                 <td>{p.type}</td>
-                <td>{p.units === null ? <span className="mut">unknown</span> : int(p.units)}</td>
+                <td>{p.units === null ? <span className="mut">unknown</span> : <Num town={town} id={`proj:units:${p.key}`}>{int(p.units)}</Num>}</td>
                 <td><span className={`chip ${OUT_CLASS[p.outcome]}`}>{p.outcome}</span></td>
-                <td>{p.daysToDecision === null ? "—" : int(p.daysToDecision)}</td>
-                <td>{p.continuances}</td>
+                <td>{p.daysToDecision === null ? "—" : <Num town={town} id={`proj:days:${p.key}`}>{int(p.daysToDecision)}</Num>}</td>
+                <td><Num town={town} id={`proj:cont:${p.key}`}>{p.continuances}</Num></td>
               </tr>
             ))}
           </tbody>

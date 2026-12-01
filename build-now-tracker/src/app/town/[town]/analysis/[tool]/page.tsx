@@ -5,6 +5,7 @@ import { eventsByProject, hadHearing, histogram, isFullProcess, median, outcomeC
 import { getTown } from "@/lib/towns";
 import { NotReady, PageHead } from "@/components/ui";
 import { BarList } from "@/components/viz";
+import { Num } from "@/components/Num";
 import type { Project } from "@/lib/types";
 
 const TOOLS = [
@@ -39,6 +40,7 @@ export default async function AnalysisTool({ params, searchParams }: { params: P
     const who = (q.who as "commission" | "public" | "staff") ?? "commission";
     const outcome = q.outcome;
     const pool = cohort.filter((p) => !outcome || p.outcome === outcome);
+    const poolSpec = `cohort=full${outcome ? `&outcome=${outcome}` : ""}`;
     const tally = reasonTally(pool).filter((x) => x.who === who);
     const href = (o: Record<string, string | undefined>) => {
       const u = new URLSearchParams();
@@ -64,7 +66,9 @@ export default async function AnalysisTool({ params, searchParams }: { params: P
               <summary style={{ cursor: "pointer", display: "grid", gridTemplateColumns: "230px 1fr 110px", gap: 12, alignItems: "center" }}>
                 <span>{x.code}</span>
                 <span className="bar" style={{ height: 14 }}><b style={{ width: `${(x.projects.length / Math.max(1, pool.length)) * 100}%` }} /></span>
-                <span style={{ textAlign: "right" }}>{x.projects.length} of {pool.length}</span>
+                <span style={{ textAlign: "right" }}>
+                  <Num town={town} id={`set:${poolSpec}&reason=${x.code}|${who}`}>{x.projects.length}</Num> of <Num town={town} id={`set:${poolSpec}`}>{pool.length}</Num>
+                </span>
               </summary>
               <div style={{ padding: "8px 0 8px 12px" }}>
                 {x.projects.map((k) => { const p = byKey.get(k) as Project; return <div key={k}><Link href={`/town/${town}/projects/${projectSlug(k)}`}>{p.name.slice(0, 90)}</Link> <span className="mut sm">· {p.outcome}</span></div>; })}
@@ -83,10 +87,10 @@ export default async function AnalysisTool({ params, searchParams }: { params: P
     const med = median(heard.map((p) => p.daysToDecision as number));
     content = (
       <>
-        <div className="ch">Time to decision <span className="r">{heard.length} applications with a hearing and a recorded decision</span></div>
+        <div className="ch">Time to decision <span className="r"><Num town={town} id="set:cohort=full&hearing=1&days=0-">{heard.length}</Num> applications with a hearing and a recorded decision</span></div>
         <div className="cb">
-          <BarList total={heard.length} rows={labels.map((l, i) => ({ label: l, n: h[i] }))} />
-          <p className="sm mut">Median {med === null ? "n/a" : `${Math.round(med)} days`}. Days run from the first minutes mentioning the application, which can be later than the filing date. Connecticut’s statutory clock is 65 days to open the hearing, 35 to close it and 65 to decide (CGS §8-7d), with extensions the applicant may consent to; confirm the current text before relying on it.</p>
+          <BarList town={town} totalSpec="cohort=full&hearing=1&days=0-" total={heard.length} rows={labels.map((l, i) => ({ label: l, n: h[i], spec: `cohort=full&hearing=1&days=${[0, 30, 60, 90, 120, 180, 270, 365][i]}-${[30, 60, 90, 120, 180, 270, 365, ""][i]}` }))} />
+          <p className="sm mut">Median <Num town={town} id="median:days:cohort=full&hearing=1&days=0-">{med === null ? "n/a" : `${Math.round(med)} days`}</Num>. Days run from the first minutes mentioning the application, which can be later than the filing date. Connecticut’s statutory clock is <Num town={town} id="law:8-7d">65 days to open the hearing, 35 to close it and 65 to decide</Num> (CGS §8-7d), with extensions the applicant may consent to; confirm the current text before relying on it.</p>
         </div>
       </>
     );
@@ -100,7 +104,7 @@ export default async function AnalysisTool({ params, searchParams }: { params: P
           <tbody>
             {types.map((ty) => {
               const c = outcomeCounts(all.filter((p) => p.type === ty));
-              return <tr key={ty}><td><Link href={`/town/${town}/projects?type=${encodeURIComponent(ty)}`}>{ty}</Link></td><td>{c.total}</td><td>{c.approved}</td><td>{c.denied}</td><td>{c.withdrawn}</td><td>{c.open}</td><td>{c.unknown}</td></tr>;
+              return <tr key={ty}><td><Link href={`/town/${town}/projects?type=${encodeURIComponent(ty)}`}>{ty}</Link></td><td><Num town={town} id={`set:cohort=all&type=${ty}`}>{c.total}</Num></td><td><Num town={town} id={`set:cohort=all&type=${ty}&outcome=Approved`}>{c.approved}</Num></td><td><Num town={town} id={`set:cohort=all&type=${ty}&outcome=Denied`}>{c.denied}</Num></td><td><Num town={town} id={`set:cohort=all&type=${ty}&outcome=Withdrawn`}>{c.withdrawn}</Num></td><td><Num town={town} id={`set:cohort=all&type=${ty}&outcome=Open`}>{c.open}</Num></td><td><Num town={town} id={`set:cohort=all&type=${ty}&outcome=Unknown`}>{c.unknown}</Num></td></tr>;
             })}
           </tbody>
         </table>

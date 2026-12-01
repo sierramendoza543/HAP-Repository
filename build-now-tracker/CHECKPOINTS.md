@@ -3,6 +3,37 @@
 Honest log of the autonomous build. Each entry: what exists, how I checked it, what is weak.
 Newest first. Branch: `build-now-tracker`. Plan: `../plans/build-phases-shelton.md`.
 
+## CP7: Every number is traceable
+**Built:** a provenance system. Numbers across the Portfolio, town overview, pipeline funnel,
+nine phase pages, projects list, project pages and analysis tools are clickable (dotted underline).
+Each opens a trace page with the equation (values filled in), its inputs (each clickable to a
+deeper node), the records behind it, and full citations; every evidence page now has a copyable
+citation. Score nodes bottom out in spreadsheet cells and published sources; counts bottom out in
+record sets whose records each cite the minutes (application heading and decision motion); days,
+continuances and units bottom out in dated minutes quotes with page, original URL and SHA-256.
+
+**Verified by script (`npm run trace:check`):** 435 distinct clickable numbers, 868 trace pages
+followed, 0 mismatches between the number shown and the traced value, 0 trace pages without a
+citation, 396 evidence pages linked from traces all open and carry a citation block.
+
+**Bugs the check caught in my own work:** "Multifamily (5+)" counted 0 on its trace page ("+" was
+read as a space); several displayed values formatted differently from their trace value; zero-count
+nodes had no citation. All fixed.
+
+**Honest limits (read before relying on "every number"):**
+- Not every digit on screen is traceable: dates in tables, "N of M shown" in the projects subtitle,
+  evidence-index counts, page numbers and the 1-5 access ratings (my own judgment from the Phase 0
+  audit) are plain text.
+- A chain ending at the research team's spreadsheet stops at the spreadsheet. Its own underlying
+  sources (Census address counts, HUD USPS data) are named in its column headers but I did not
+  re-download them, so the numbers below the spreadsheet are unverified by me.
+- Statute and bill citations (CommunityScale, NLC, Himes one-pager, Market Urbanism, CGS 8-7d via
+  Justia 2015 and DEEP) are secondary or dated sources. The enacted text of Section 213 and the
+  current text of 8-7d are not verified. The trace pages say so.
+- The CDBG bonus proration is not reproduced (method unknown); its trace ends at the sheet cell.
+- Concern counts rest on keyword matching; the trace shows every record and quote, but the
+  matching itself is a heuristic.
+
 ## CP6: Bigger audit (40 projects, stratified)
 Sampled 40 records (12 approved, 10 unknown, 8 denied/withdrawn, 4 open, 6 ADU/ZBA) and judged each
 against the raw minutes lines (verdicts in `data/shelton/audit.json`; sheet generator

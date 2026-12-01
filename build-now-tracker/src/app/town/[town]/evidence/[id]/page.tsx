@@ -4,6 +4,7 @@ import { getEvents, getEvidence, getEvidenceList, getProjects, projectSlug } fro
 import { getTown } from "@/lib/towns";
 import { PageHead } from "@/components/ui";
 import PdfEvidence from "@/components/PdfEvidence";
+import { citeDocument } from "@/lib/trace";
 
 export default async function EvidencePage({ params }: { params: Promise<{ town: string; id: string }> }) {
   const { town, id } = await params;
@@ -53,6 +54,13 @@ export default async function EvidencePage({ params }: { params: Promise<{ town:
             <div style={{ marginBottom: 14 }}>Page {e.page ?? "unknown"} of {doc.pages}</div>
             <div className="mut">File</div>
             <div style={{ marginBottom: 14, wordBreak: "break-all" }}>SHA-256 {doc.sha256.slice(0, 16)}…</div>
+            <div className="mut">Cite this</div>
+            <div className="cite" style={{ marginBottom: 14, wordBreak: "break-word" }}>
+              {citeDocument(doc, e.page)}
+              <div className="sm" style={{ marginTop: 6 }}>
+                <a href={doc.url} target="_blank" rel="noopener noreferrer">Original document ↗</a>
+              </div>
+            </div>
             <div className="mut">Used by</div>
             <div>
               {[...usedBy, ...cited].filter((p, i, a) => a.indexOf(p) === i).map((p) => (

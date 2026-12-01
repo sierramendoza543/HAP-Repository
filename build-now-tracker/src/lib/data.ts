@@ -66,3 +66,17 @@ export function getEvidence(town: string, id: string): { evidence: Evidence; doc
   const doc = getDocuments(town).find((d) => d.id === evidence.docId);
   return doc ? { evidence, doc } : undefined;
 }
+
+// ---- entitlement places (for tracing the Carrot / Stick cutoff) --------------------------------
+
+export interface EntitlementPlace {
+  row: number;
+  name: string;
+  state: string;
+  hgir: number | null;
+  label: string;
+  extremelyHgr: boolean;
+}
+export function getEntitlementPlaces(): EntitlementPlace[] {
+  return readJson<{ places: EntitlementPlace[] }>("entitlement.json").places;
+}

@@ -7,6 +7,7 @@ import { funnel, isFinalPlans, isFullProcess } from "@/lib/stats";
 import { getTown } from "@/lib/towns";
 import { NotReady, PageHead } from "@/components/ui";
 import { FunnelBand } from "@/components/viz";
+import { Num, Sentence } from "@/components/Num";
 
 export default async function Pipeline({ params }: { params: Promise<{ town: string }> }) {
   const { town } = await params;
@@ -35,7 +36,11 @@ export default async function Pipeline({ params }: { params: Promise<{ town: str
       <PageHead
         crumbs={[["Portfolio", "/"], [t.name, `/town/${town}`], ["Pipeline"]]}
         title="Housing pipeline"
-        sub={`${t.name} Planning & Zoning Commission and Zoning Board of Appeals · ${cohort.length} housing applications on record, ${first} to ${last}`}
+        sub={
+          <>
+            {t.name} Planning &amp; Zoning Commission and Zoning Board of Appeals · <Num town={town} id="set:cohort=full">{cohort.length}</Num> housing applications on record, {first} to {last}
+          </>
+        }
       />
       <div className="stp">
         {PHASES.map((p) => (
@@ -62,7 +67,7 @@ export default async function Pipeline({ params }: { params: Promise<{ town: str
         <div className="cb" style={{ padding: "4px 16px" }}>
           {fs.map((f, i) => (
             <div className="li" key={i}>
-              {f.text}
+              <Sentence town={town} parts={f.parts} />
               <div className="sm" style={{ marginTop: 3 }}>
                 {f.strength === "small-sample" && <span className="chip c-amber">small sample</span>}{" "}
                 {f.href && <Link href={f.href}>See the {f.keys.length} projects</Link>}
@@ -72,8 +77,8 @@ export default async function Pipeline({ params }: { params: Promise<{ town: str
         </div>
       </div>
       <p className="sm mut">
-        Not counted above: {adu} accessory-unit (in-law / ADU) requests (approved at commission meetings without a hearing), {finals} final-plan records (second approvals for buildings the commission had already approved) and{" "}
-        {getPolicy(town).length} zoning text amendments (see the Rules phase). Stages after the decision (appeal, permit, built) have no data yet.
+        Not counted above: <Num town={town} id="set:cohort=adu">{adu}</Num> accessory-unit (in-law / ADU) requests (approved at commission meetings without a hearing), <Num town={town} id="set:cohort=final">{finals}</Num> final-plan records (second approvals for buildings the commission had already approved) and{" "}
+        <Num town={town} id="set:cohort=policy">{getPolicy(town).length}</Num> zoning text amendments (see the Rules phase). Stages after the decision (appeal, permit, built) have no data yet.
       </p>
     </>
   );
